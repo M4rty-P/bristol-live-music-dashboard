@@ -27,7 +27,7 @@ jobs:
         run: python scripts/refresh_events.py
       - name: Commit updated event database
         run: |
-          if git diff --quiet -- events.json; then
+          if [ -z "$(git status --porcelain -- events.json)" ]; then
             echo "No event database changes."
             exit 0
           fi
