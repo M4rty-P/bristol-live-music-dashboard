@@ -1,0 +1,583 @@
+{
+  "events": [
+    {
+      "name": "A Winter Union",
+      "genres": [
+        "Folk"
+      ],
+      "date": "2026-12-21",
+      "venue": "Bristol Beacon",
+      "tickets": "Not announced",
+      "url": "https://bristolbeacon.org/whats-on/a-winter-union/",
+      "status": ""
+    },
+    {
+      "name": "Up Next, ft. – local band showcase",
+      "genres": [
+        "Local bands",
+        "Indie",
+        "Rock",
+        "Live showcase"
+      ],
+      "date": "2027-01-03",
+      "venue": "The Fleece",
+      "tickets": "£10 advance / £10 on the door; 14:00 doors",
+      "url": "https://thefleece.co.uk/whats-on/gigs/up-next-ft/",
+      "status": "MISSED"
+    },
+    {
+      "name": "Meet Your Feet",
+      "genres": [
+        "Indie",
+        "Alternative"
+      ],
+      "date": "2027-01-09",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.theklabristol.co.uk/gigs/meet-your-feet-3/",
+      "status": ""
+    },
+    {
+      "name": "Punch Brothers",
+      "genres": [
+        "Bluegrass",
+        "Folk"
+      ],
+      "date": "2027-01-14",
+      "venue": "Bristol Beacon",
+      "tickets": "Not announced",
+      "url": "https://bristolbeacon.org/whats-on/punch-brothers-2027/",
+      "status": ""
+    },
+    {
+      "name": "The Milk Carton Kids",
+      "genres": [
+        "Folk"
+      ],
+      "date": "2027-01-15",
+      "venue": "Bristol Beacon",
+      "tickets": "Limited availability previously listed; recheck",
+      "url": "https://bristolbeacon.org/whats-on/the-milk-carton-kids-2027/",
+      "status": ""
+    },
+    {
+      "name": "The Rezillos",
+      "genres": [
+        "Punk",
+        "New wave"
+      ],
+      "date": "2027-01-15",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.theklabristol.co.uk/gigs/the-rezillos-3/",
+      "status": ""
+    },
+    {
+      "name": "Getdown Services",
+      "genres": [
+        "Indie",
+        "Alternative"
+      ],
+      "date": "2027-01-16",
+      "venue": "Bristol Beacon",
+      "tickets": "Limited availability previously listed; recheck",
+      "url": "https://bristolbeacon.org/whats-on/getdown-services/",
+      "status": ""
+    },
+    {
+      "name": "Le Vent du Nord",
+      "genres": [
+        "Folk",
+        "World"
+      ],
+      "date": "2027-01-19",
+      "venue": "Bristol Beacon",
+      "tickets": "£34.16 incl booking fee (previously published)",
+      "url": "https://bristolbeacon.org/whats-on/le-vent-du-nord/",
+      "status": ""
+    },
+    {
+      "name": "Dave Hause & The Mermaid + Sincere Engineer",
+      "genres": [
+        "Punk",
+        "Rock"
+      ],
+      "date": "2027-01-19",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.theklabristol.co.uk/gigs/dave-hause-the-mermaid-sincere-engineer/",
+      "status": ""
+    },
+    {
+      "name": "Too Many Zooz",
+      "genres": [
+        "Jazz",
+        "Funk"
+      ],
+      "date": "2027-01-21",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.theklabristol.co.uk/gigs/too-many-zooz-2/",
+      "status": ""
+    },
+    {
+      "name": "Mechanical Animal",
+      "genres": [
+        "Alternative",
+        "Rock"
+      ],
+      "date": "2027-01-22",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.theklabristol.co.uk/gigs/mechanical-animal/",
+      "status": ""
+    },
+    {
+      "name": "Up Next, ft. – local band showcase",
+      "genres": [
+        "Local bands",
+        "Indie",
+        "Rock",
+        "Live showcase"
+      ],
+      "date": "2027-01-24",
+      "venue": "The Fleece",
+      "tickets": "£10 advance / £10 on the door; 14:00 doors",
+      "url": "https://thefleece.co.uk/whats-on/gigs/up-next-ft-4/",
+      "status": "MISSED"
+    },
+    {
+      "name": "The Psychedelic Furs + The Jesus & Mary Chain",
+      "genres": [
+        "Post-punk",
+        "Alternative"
+      ],
+      "date": "2027-01-25",
+      "venue": "Bristol Beacon",
+      "tickets": "£51.30 incl booking fee (previously published)",
+      "url": "https://bristolbeacon.org/whats-on/the-jesus-and-mary-chain-the-psychedelic-furs/",
+      "status": ""
+    },
+    {
+      "name": "Emeli Sandé",
+      "genres": [
+        "Soul",
+        "R&B",
+        "Pop"
+      ],
+      "date": "2027-01-26",
+      "venue": "Bristol Beacon",
+      "tickets": "£42.75–£153.90 incl booking fee (previously published)",
+      "url": "https://bristolbeacon.org/whats-on/emeli-sande-2027/",
+      "status": ""
+    },
+    {
+      "name": "Almost Monday",
+      "genres": [
+        "Indie",
+        "Pop"
+      ],
+      "date": "2027-01-26",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.theklabristol.co.uk/gigs/almost-monday/",
+      "status": ""
+    },
+    {
+      "name": "This Is The Kit",
+      "genres": [
+        "Folk",
+        "Indie"
+      ],
+      "date": "2027-01-30",
+      "venue": "Bristol Beacon",
+      "tickets": "Not announced",
+      "url": "https://bristolbeacon.org/whats-on/this-is-the-kit-2027/",
+      "status": ""
+    },
+    {
+      "name": "BALTHVS",
+      "genres": [
+        "Psychedelic",
+        "Funk"
+      ],
+      "date": "2027-01-30",
+      "venue": "Thekla",
+      "tickets": "£25.75 incl fees (£22.50 face value; Gigantic)",
+      "url": "https://www.theklabristol.co.uk/gigs/balthvs/",
+      "status": ""
+    },
+    {
+      "name": "José González",
+      "genres": [
+        "Folk",
+        "Alternative"
+      ],
+      "date": "2027-01-31",
+      "venue": "Bristol Beacon",
+      "tickets": "Not announced",
+      "url": "https://bristolbeacon.org/whats-on/jose-gonzalez-2027/",
+      "status": ""
+    },
+    {
+      "name": "Up Next, ft. – local band showcase",
+      "genres": [
+        "Local bands",
+        "Indie",
+        "Rock",
+        "Live showcase"
+      ],
+      "date": "2027-01-31",
+      "venue": "The Fleece",
+      "tickets": "£10 advance / £10 on the door; 14:00 doors",
+      "url": "https://thefleece.co.uk/whats-on/gigs/up-next-ft-2/",
+      "status": "MISSED"
+    },
+    {
+      "name": "Ariel Posen",
+      "genres": [
+        "Blues",
+        "Rock"
+      ],
+      "date": "2027-02-03",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.theklabristol.co.uk/gigs/ariel-posen/",
+      "status": ""
+    },
+    {
+      "name": "Slow Pulp",
+      "genres": [
+        "Indie",
+        "Alternative"
+      ],
+      "date": "2027-02-04",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.theklabristol.co.uk/gigs/slow-pulp/",
+      "status": ""
+    },
+    {
+      "name": "Anthony Gomes",
+      "genres": [
+        "Blues",
+        "Rock"
+      ],
+      "date": "2027-02-05",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.theklabristol.co.uk/gigs/anthony-gomes/",
+      "status": ""
+    },
+    {
+      "name": "Definitely Oasis",
+      "genres": [
+        "Tribute",
+        "Rock"
+      ],
+      "date": "2027-02-06",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.theklabristol.co.uk/gigs/definitely-oasis/",
+      "status": ""
+    },
+    {
+      "name": "Pure Reason Revolution",
+      "genres": [
+        "Progressive",
+        "Rock"
+      ],
+      "date": "2027-02-07",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.theklabristol.co.uk/gigs/pure-reason-revolution/",
+      "status": ""
+    },
+    {
+      "name": "Do Nothing (+ Voka Gentle)",
+      "genres": [
+        "Post-punk",
+        "Indie"
+      ],
+      "date": "2027-02-10",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.theklabristol.co.uk/gigs/do-nothing/",
+      "status": ""
+    },
+    {
+      "name": "Eve Appleton Band",
+      "genres": [
+        "Folk",
+        "Alternative"
+      ],
+      "date": "2027-02-12",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.theklabristol.co.uk/gigs/eve-appleton-band/",
+      "status": ""
+    },
+    {
+      "name": "As Everything Unfolds",
+      "genres": [
+        "Metal",
+        "Alternative"
+      ],
+      "date": "2027-02-14",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.theklabristol.co.uk/gigs/as-everything-unfolds/",
+      "status": ""
+    },
+    {
+      "name": "Jam Baxter",
+      "genres": [
+        "Hip-hop",
+        "Rap"
+      ],
+      "date": "2027-02-19",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.theklabristol.co.uk/gigs/jam-baxter/",
+      "status": ""
+    },
+    {
+      "name": "bis (+ Holy Youth Movement)",
+      "genres": [
+        "Indie",
+        "Pop"
+      ],
+      "date": "2027-02-20",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.theklabristol.co.uk/gigs/bis/",
+      "status": ""
+    },
+    {
+      "name": "Solemn Brigham",
+      "genres": [
+        "Hip-hop",
+        "Rap"
+      ],
+      "date": "2027-03-13",
+      "venue": "Thekla",
+      "tickets": "£15; 18:30 doors",
+      "url": "https://www.theklabristol.co.uk/gigs/solemn-brigham/",
+      "status": "MISSED"
+    },
+    {
+      "name": "The Allergies",
+      "genres": [
+        "Funk",
+        "Hip-hop",
+        "Electronic"
+      ],
+      "date": "2027-04-02",
+      "venue": "Thekla",
+      "tickets": "£22.50; 18:30 doors",
+      "url": "https://www.theklabristol.co.uk/gigs/the-allergies/",
+      "status": "MISSED"
+    },
+    {
+      "name": "BDRMM",
+      "genres": [
+        "Indie",
+        "Post-punk",
+        "Alternative"
+      ],
+      "date": "2027-04-26",
+      "venue": "Thekla",
+      "tickets": "£18.50; 19:00 doors",
+      "url": "https://www.theklabristol.co.uk/gigs/bdrmm-2/",
+      "status": "MISSED"
+    },
+    {
+      "name": "Kosheen",
+      "genres": [
+        "Electronic",
+        "Drum and bass",
+        "Pop"
+      ],
+      "date": "2027-05-01",
+      "venue": "Thekla",
+      "tickets": "Ticket link on venue page; price not shown in retrieved listing",
+      "url": "https://www.theklabristol.co.uk/gigs/kosheen-3/",
+      "status": "MISSED"
+    },
+    {
+      "name": "The Orb",
+      "genres": [
+        "Electronic",
+        "Ambient",
+        "Dub"
+      ],
+      "date": "2027-05-02",
+      "venue": "Thekla",
+      "tickets": "£32; 18:30 doors",
+      "url": "https://www.theklabristol.co.uk/gigs/the-orb-2/",
+      "status": "MISSED"
+    },
+    {
+      "name": "Where We Belong Festival",
+      "genres": [
+        "House",
+        "Disco",
+        "Electronic",
+        "Festival",
+        "Outdoor concert"
+      ],
+      "date": "2027-05-15",
+      "venue": "Bristol Amphitheatre, Canons Marsh",
+      "tickets": "Ticketing announced; 18+; 13:00–23:00",
+      "url": "https://visitbristol.co.uk/event/where-we-belong-festival/389350301/",
+      "status": "MISSED"
+    },
+    {
+      "name": "FEET",
+      "genres": [
+        "Indie",
+        "Alternative",
+        "Rock"
+      ],
+      "date": "2027-05-27",
+      "venue": "Thekla",
+      "tickets": "£16; 18:30 doors",
+      "url": "https://www.theklabristol.co.uk/gigs/feet-4/",
+      "status": "MISSED"
+    },
+    {
+      "name": "Love Saves The Day 2027",
+      "genres": [
+        "Electronic",
+        "Dance",
+        "Drum and bass",
+        "Reggae",
+        "Festival",
+        "Outdoor concert"
+      ],
+      "date": "2027-05-29",
+      "venue": "Ashton Court Estate",
+      "tickets": "Tickets on sale; 29–30 May; 18+",
+      "url": "https://www.lovesavestheday.org/",
+      "status": "MISSED"
+    },
+    {
+      "name": "Dot To Dot Festival 2027",
+      "genres": [
+        "Indie",
+        "Alternative",
+        "Festival"
+      ],
+      "date": "2027-05-29",
+      "venue": "Various Bristol venues",
+      "tickets": "General sale listed from £35 plus booking fees; 14+ (check venue rules)",
+      "url": "https://www.visitbristol.info/whats-on/dot-to-dot-festival-2027-bristol-2027-05-29",
+      "status": "MISSED"
+    },
+    {
+      "name": "Jungle",
+      "genres": [
+        "Electronic",
+        "Soul",
+        "Funk",
+        "Outdoor concert"
+      ],
+      "date": "2027-06-19",
+      "venue": "Queen Square",
+      "tickets": "Ticketmaster general sale listed from 4 Dec 2026, 10:00; availability/pricing subject to change; 14+",
+      "url": "https://www.ticketmaster.co.uk/jungle-bristol-19-06-2027/event/37006577E31F8389",
+      "status": "MISSED"
+    },
+    {
+      "name": "Bastille – Bristol Sounds",
+      "genres": [
+        "Pop",
+        "Rock",
+        "Festival",
+        "Outdoor concert"
+      ],
+      "date": "2027-06-22",
+      "venue": "Canons Marsh Amphitheatre",
+      "tickets": "On sale; age 5+ (under-16s with adult)",
+      "url": "https://www.bristolsounds.co.uk/2027/bastille-bristol-2027-06-22",
+      "status": "MISSED"
+    },
+    {
+      "name": "King Gizzard & The Lizard Wizard – Bristol Sounds",
+      "genres": [
+        "Psychedelic rock",
+        "Rock",
+        "Festival",
+        "Outdoor concert"
+      ],
+      "date": "2027-06-23",
+      "venue": "Canons Marsh Amphitheatre",
+      "tickets": "On sale; age 5+ (under-16s with adult)",
+      "url": "https://www.bristolsounds.co.uk/2027/king-gizzard-the-lizard-wizard-bristol-2027-06-23",
+      "status": "MISSED"
+    },
+    {
+      "name": "Roni Size & Reprazent – Bristol Sounds",
+      "genres": [
+        "Drum and bass",
+        "Electronic",
+        "Festival",
+        "Outdoor concert"
+      ],
+      "date": "2027-06-25",
+      "venue": "Canons Marsh Amphitheatre",
+      "tickets": "On sale; age 5+ (under-16s with adult)",
+      "url": "https://www.bristolsounds.co.uk/2027/roni-size-reprazent-bristol-2027-06-25",
+      "status": "MISSED"
+    },
+    {
+      "name": "The War On Drugs – Bristol Sounds",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Festival",
+        "Outdoor concert"
+      ],
+      "date": "2027-06-26",
+      "venue": "Canons Marsh Amphitheatre",
+      "tickets": "Presale listed; general sale timing on event page; age 5+",
+      "url": "https://www.bristolsounds.co.uk/2027/the-war-on-drugs-bristol-2027-06-26",
+      "status": "MISSED"
+    },
+    {
+      "name": "Paul Heaton – Bristol Sounds",
+      "genres": [
+        "Indie",
+        "Pop",
+        "Festival",
+        "Outdoor concert"
+      ],
+      "date": "2027-06-27",
+      "venue": "Canons Marsh Amphitheatre",
+      "tickets": "Ticketing listed; price/availability may change; age 5+",
+      "url": "https://www.bristolsounds.co.uk/2027/paul-heaton-bristol-2027-06-27",
+      "status": "MISSED"
+    },
+    {
+      "name": "FORWARDS 2027 – BICEP & The Chemical Brothers headline",
+      "genres": [
+        "Electronic",
+        "Dance",
+        "Festival",
+        "Outdoor concert"
+      ],
+      "date": "2027-08-28",
+      "venue": "The Downs",
+      "tickets": "Tickets on sale; two-day festival 28–29 Aug; further lineup to follow",
+      "url": "https://www.forwardsbristol.co.uk/",
+      "status": "MISSED"
+    }
+  ],
+  "refreshedAt": "2026-12-21T16:04:09.995222+00:00",
+  "sourcesChecked": 8,
+  "sourcesFailed": 2,
+  "sourceErrors": [
+    "https://www.theklabristol.co.uk/live/: HTTP Error 403: Forbidden",
+    "https://thefleece.co.uk/whats-on/gigs/: HTTP Error 403: Forbidden"
+  ]
+}
