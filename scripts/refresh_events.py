@@ -4,7 +4,6 @@ import datetime as dt
 import html
 import json
 import re
-import sys
 import time
 import urllib.parse
 import urllib.request
@@ -28,7 +27,7 @@ SOURCES = [
 ]
 ALLOWED_HOSTS = ("gigxchange.app", "theklabristol.co.uk", "gigantic.com",
                  "visitbristol.info", "bristolbeacon.org", "thefleece.co.uk")
-OUTSIDE = re.compile(r"\\b(Bath|Cheltenham|Glastonbury|Weston[- ]super[- ]Mare|Portishead|Keynsham|Yate|Thornbury|Clevedon|Nailsea|Cardiff|Exeter|Gloucester)\\b", re.I)
+OUTSIDE = re.compile(r"\b(Bath|Cheltenham|Glastonbury|Weston[- ]super[- ]Mare|Portishead|Keynsham|Yate|Thornbury|Clevedon|Nailsea|Cardiff|Exeter|Gloucester)\b", re.I)
 UA = "Mozilla/5.0 (compatible; BristolLiveMusicDashboard/1.0; +https://github.com/M4rty-P/bristol-live-music-dashboard)"
 
 def fetch(url):
@@ -53,7 +52,8 @@ def walk_events(value):
 
 def jsonld_events(page):
     found = []
-    for raw in re.findall(r'<script[^>]+type=["\\\']application/ld\\+json["\\\'][^>]*>(.*?)</script>', page, re.I | re.S):
+    pattern = r"""<script[^>]+type=["']application/ld\+json["'][^>]*>(.*?)</script>"""
+    for raw in re.findall(pattern, page, re.I | re.S):
         try:
             found.extend(walk_events(json.loads(html.unescape(raw.strip()))))
         except Exception:
@@ -86,41 +86,40 @@ def event_from(item, source_url):
     host = parsed.netloc.lower().removeprefix("www.")
     if (not name or date.isoformat() < TODAY or not venue or
         not (locality.lower() == "bristol" or "bristol" in (locality + " " + region).lower()) or
-        OUTSIDE.search(venue) or not parsed.scheme == "https" or
+        OUTSIDE.search(venue) or parsed.scheme != "https" or
         not any(host == h or host.endswith("." + h) for h in ALLOWED_HOSTS)):
         return None
     offers = item.get("offers") or {}
-    price = ""
     if isinstance(offers, list):
         offers = offers[0] if offers else {}
-    if isinstance(offers, dict) and offers.get("price") not in (None, ""):
-        price = "£" + str(offers["price"])
-    tickets = price or "Not announced"
+    price = offers.get("price") if isinstance(offers, dict) else None
+    tickets = "£" + str(price) if price not in (None, "") else "Not announced"
     genre = item.get("genre") or []
     genres = [as_text(x) for x in genre] if isinstance(genre, list) else [as_text(genre)]
     genres = [x for x in genres if x][:5] or ["Live music"]
-    venue = re.sub(r"^Bristol\\s+(?!Beacon\\b)", "", venue, flags=re.I)
+    venue = re.sub(r"^Bristol\s+(?!Beacon\b)", "", venue, flags=re.I)
     return {"name": name, "genres": genres, "date": date.isoformat(),
             "venue": venue, "tickets": tickets, "url": url, "status": ""}
 
 def seed_events():
     source = INDEX.read_text(encoding="utf-8")
-    match = re.search(r"const initialData = \\[(.*?)\\n      \\];", source, re.S)
+    match = re.search(r"const initialData = \[(.*?)\n      \];", source, re.S)
     if not match:
         return []
     block = match.group(1)
     rows = []
     pattern = re.compile(
-        r"\\{\\s*name:\\s*'((?:\\\\'|[^'])*)',\\s*genres:\\s*\\[([^]]*)\\],"
-        r"\\s*date:\\s*'([^']+)',\\s*venue:\\s*'((?:\\\\'|[^'])*)',"
-        r"\\s*tickets:\\s*'((?:\\\\'|[^'])*)',\\s*url:\\s*'((?:\\\\'|[^'])*)',"
-        r"\\s*status:\\s*'([^']*)',?\\s*\\}", re.S)
+        r"\{\s*name:\s*'((?:\\'|[^'])*)',\s*genres:\s*\[([^\]]*)\],"
+        r"\s*date:\s*'([^']+)',\s*venue:\s*'((?:\\'|[^'])*)',"
+        r"\s*tickets:\s*'((?:\\'|[^'])*)',\s*url:\s*'((?:\\'|[^'])*)',"
+        r"\s*status:\s*'([^']*)',?\s*\}", re.S)
     for m in pattern.finditer(block):
-        genres = re.findall(r"'((?:\\\\'|[^'])*)'", m.group(2))
-        rows.append({"name": m.group(1).replace("\\\\'", "'"), "genres": genres,
-                     "date": m.group(3), "venue": m.group(4).replace("\\\\'", "'"),
-                     "tickets": m.group(5).replace("\\\\'", "'"),
-                     "url": m.group(6).replace("\\\\'", "'"), "status": m.group(7)})
+        genres = re.findall(r"'((?:\\'|[^'])*)'", m.group(2))
+        unescape = lambda value: value.replace("\\'", "'")
+        rows.append({"name": unescape(m.group(1)), "genres": [unescape(x) for x in genres],
+                     "date": m.group(3), "venue": unescape(m.group(4)),
+                     "tickets": unescape(m.group(5)), "url": unescape(m.group(6)),
+                     "status": m.group(7)})
     return rows
 
 def main():
@@ -144,7 +143,6 @@ def main():
         except Exception as exc:
             failed.append(f"{source}: {exc}")
         time.sleep(0.25)
-    # Only publish a new dataset when at least one source was reachable.
     if checked == 0:
         raise RuntimeError("Every source failed; preserving the previously published event list.")
     merged = {}
@@ -168,7 +166,7 @@ def main():
     payload = {"events": events, "refreshedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
                "sourcesChecked": checked, "sourcesFailed": len(failed),
                "sourceErrors": failed[:10]}
-    OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Published {len(events)} future events; {checked}/{len(SOURCES)} sources responded.")
     if failed:
         print("Source failures: " + " | ".join(failed[:5]))
