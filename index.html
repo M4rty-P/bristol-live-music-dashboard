@@ -1889,11 +1889,31 @@ function mergeEventLists(...lists) {
         );
       }
 
-      function loadSavedEvents() {
-        allEvents = initialData.map(normaliseEventLabels);
+      function showScanTime(value) {
+        if (!value) {
+          $('refreshStatus').textContent = 'Live scan not yet recorded';
+          return;
+        }
+        const date = new Date(value);
+        $('refreshStatus').textContent = Number.isNaN(date.getTime())
+          ? 'Live scan not yet recorded'
+          : 'Last live scan: ' + date.toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' });
+      }
+
+      async function loadSavedEvents(force = false) {
+        try {
+          const response = await fetch('./events.json' + (force ? '?t=' + Date.now() : ''), { cache: 'no-store' });
+          if (!response.ok) throw new Error('Event database unavailable');
+          const saved = await response.json();
+          if (!Array.isArray(saved.events)) throw new Error('Invalid event database');
+          allEvents = saved.events.map(normaliseEventLabels);
+          showScanTime(saved.refreshedAt);
+        } catch (error) {
+          allEvents = initialData.map(normaliseEventLabels);
+          $('refreshStatus').textContent = 'Saved event database unavailable; showing the built-in backup list.';
+        }
         data = allEvents.filter(event => event.date >= localISODate());
         rebuildFilterOptions();
-        $('refreshStatus').textContent = 'Live refresh is being migrated.';
         render();
       }
 
@@ -1901,9 +1921,13 @@ function mergeEventLists(...lists) {
         const button = $('refresh');
         button.disabled = true;
         button.textContent = 'Please wait…';
-        $('refreshStatus').textContent = 'Live refresh is not available in this version yet. Your existing event list is unchanged.';
-        button.disabled = false;
-        button.textContent = '↻ Refresh';
+        $('refreshStatus').textContent = 'Loading the latest published event scan…';
+        try {
+          await loadSavedEvents(true);
+        } finally {
+          button.disabled = false;
+          button.textContent = '↻ Refresh';
+        }
       }
 
       $('refresh').addEventListener('click', refreshDashboard);
