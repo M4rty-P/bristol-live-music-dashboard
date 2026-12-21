@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Collect Bristol live-music events from public structured event data."""
+# Generated event data is committed even when it is a new untracked file.
 import datetime as dt
 import html
 import json
