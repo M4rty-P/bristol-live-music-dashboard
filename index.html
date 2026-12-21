@@ -504,10 +504,7 @@
             />
             <button class="search-clear" id="searchClear" type="button" aria-label="Clear search" title="Clear search">×</button>
           </div>
-          <div class="actions">
-            <button id="clearAll">Clear all filters</button>
-          </div>
-        </div>
+</div>
         <div class="control filter-resize" id="genrePanel">
           <div class="genre-actions">
             <label style="margin: 0">Genres</label>
@@ -1869,16 +1866,7 @@
       });
       syncPanelHeights.observe(genrePanel);
       syncPanelHeights.observe(venuePanel);
-      $('clearAll').onclick = () => {
-        search.value = '';
-        genreList.querySelectorAll('input').forEach(b => (b.checked = true));
-        venueList.querySelectorAll('input').forEach(b => (b.checked = true));
-        priceMin.value = '0';
-        priceMax.value = '200';
-        includeUnpriced.checked = true;
-        render();
-      };
-      function mergeEventLists(...lists) {
+function mergeEventLists(...lists) {
         const merged = new Map();
         for (const list of lists) {
           for (const event of list || []) {
