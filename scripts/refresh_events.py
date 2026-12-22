@@ -2,6 +2,7 @@
 """Collect Bristol live-music events from public structured event data."""
 # Generated event data is committed even when it is a new untracked file.
 import datetime as dt
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from difflib import SequenceMatcher
 import html
 from html.parser import HTMLParser
@@ -56,7 +57,19 @@ ARTIST_GENRE_OVERRIDES = {
 
 # Clear genre clues in event titles are useful when no artist metadata exists.
 EVENT_TITLE_GENRE_HINTS = [
-    (re.compile(r"\bpunk\b", re.I), "Punk"),
+    (re.compile(r"\b(hardcore|metalcore|deathcore|metalheads|doom metal)\b", re.I), "Metal"),
+    (re.compile(r"\b(punk|punks)\b", re.I), "Punk"),
+    (re.compile(r"\b(post-punk)\b", re.I), "Post-punk"),
+    (re.compile(r"\b(indie|shoegaze)\b", re.I), "Indie"),
+    (re.compile(r"\b(jazz|bebop|swing)\b", re.I), "Jazz"),
+    (re.compile(r"\b(blues)\b", re.I), "Blues"),
+    (re.compile(r"\b(reggae|ska|dub)\b", re.I), "Reggae"),
+    (re.compile(r"\b(drum ?& ?bass|dnb|jungle)\b", re.I), "Drum and bass"),
+    (re.compile(r"\b(hip-hop|hip hop|rap)\b", re.I), "Hip-hop"),
+    (re.compile(r"\b(salsa|samba|cumbia|afrobeat)\b", re.I), "World"),
+    (re.compile(r"\b(folk|bluegrass|singer.songwriter|americana)\b", re.I), "Folk"),
+    (re.compile(r"\b(techno)\b", re.I), "Techno"),
+    (re.compile(r"\b(deep house|house music|house DJ|house night)\b", re.I), "House"),
 ]
 
 # Genre vocabulary is applied globally to descriptions extracted from event pages.
@@ -70,7 +83,7 @@ DESCRIPTION_GENRE_HINTS = [
     (re.compile(r"\brock\b", re.I), "Rock"),
     (re.compile(r"\b(electronic|electronica|synth-pop|synthpop)\b", re.I), "Electronic"),
     (re.compile(r"\btechno\b", re.I), "Techno"),
-    (re.compile(r"\bhouse\b", re.I), "House"),
+    (re.compile(r"\b(deep house|house music|house DJ|house night|house set|house party)\b", re.I), "House"),
     (re.compile(r"\b(drum & bass|drum and bass|dnb)\b", re.I), "Drum and bass"),
     (re.compile(r"\b(hip-hop|hip hop|rap)\b", re.I), "Hip-hop"),
     (re.compile(r"\bjazz\b", re.I), "Jazz"),
@@ -697,17 +710,28 @@ def main():
     # retained in events.json so future refreshes continue through the backlog.
     description_queue = [
         event for event in merged.values()
-        if not event.get("eventDescription")
+        if not event.get("eventDescriptionFetched")
         and url_host(event.get("url")) in ("headfirstbristol.co.uk", "theklabristol.co.uk",
                                            "thefleece.co.uk", "thelouisiana.net",
                                            "bristolbeacon.org", "gigantic.com", "skiddle.com")
     ]
-    for event in description_queue[:120]:
+    # Fetch all eligible event pages concurrently. Sequential batches left most
+    # Headfirst pages untouched and repeatedly retried pages with empty metadata.
+    def fetch_description(event):
         try:
-            event["eventDescription"] = event_page_description(fetch(event["url"]))
+            return event, event_page_description(fetch(event["url"])), True
         except Exception as exc:
             print(f"Event description skipped for {event.get('name')!r}: {exc}")
-        time.sleep(0.25)
+            return event, "", False
+
+    with ThreadPoolExecutor(max_workers=10) as executor:
+        futures = [executor.submit(fetch_description, event) for event in description_queue]
+        for future in as_completed(futures):
+            event, description, fetched = future.result()
+            if fetched:
+                event["eventDescription"] = description
+                event["eventDescriptionFetched"] = True
+
 
     # Rebuild artist names from trustworthy performer metadata or the cleaned event title.
     # Do not reuse legacy split results: those caused solo acts to become multi-act events.
@@ -755,6 +779,7 @@ def main():
         else:
             artist_tags = per_act[0] if per_act else []
             title_genres = [genre for pattern, genre in EVENT_TITLE_GENRE_HINTS if pattern.search(event.get("name", ""))]
+            title_genres += [genre for genre in genres_from_description(event.get("name", "")) if genre not in title_genres]
             selected = artist_tags or source_genres or title_genres or ["Uncategorised"]
         event["genres"] = [selected[0]]
         event["otherGenres"] = list(dict.fromkeys(selected[1:]))
