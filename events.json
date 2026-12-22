@@ -2776,7 +2776,7 @@
     {
       "name": "PROMPTER",
       "genres": [
-        "Uncategorised"
+        "Alternative rock"
       ],
       "date": "2027-01-20",
       "venue": "The Louisiana",
@@ -2792,11 +2792,17 @@
       "artists": [
         "PROMPTER"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Alternative rock",
+        "Rock"
+      ],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false,
-      "eventDescriptionAttempts": 1
+      "otherGenres": [
+        "Rock"
+      ],
+      "genreEtAl": true,
+      "eventDescriptionAttempts": 1,
+      "eventDescription": "Bristol alternative rock band Prompter return with an expanded lineup, joined by Bristol-based Palemoon and Anything But That. Doors 20:00. Ages 18+. Prompter + Palemoon + Anything But That"
     },
     {
       "name": "RUSH Night 01 - Leo Hall & The Red Aces + SUPPORT",
@@ -3467,12 +3473,17 @@
         "Chrom"
       ],
       "sourceGenres": [
-        "Electronic"
+        "Electronic",
+        "Punk",
+        "Post-punk"
       ],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false,
-      "eventDescription": "Buy Chrom tickets directly from their Bristol gig promoter for £18+£1.50. Passes valid Sunday 24th January at Exchange in Bristol. Chrom With support from Promenade Cinema 7pm doors £18 Adv CHROM was founded in May 2007 by Christian Marquis and Thomas Winters, who, after years of friendship, discovered their shared passion for catchy, danceable, yet melodic electro sounds. CHROM stands for an effective synthesis of synth-pop, EBM, and club electro, meaning: rich beats, penetrating basslines that can be quite powerful, gar… With support from Promenade Cinema",
+      "otherGenres": [
+        "Punk",
+        "Post-punk"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy Chrom tickets directly from their Bristol gig promoter for £18+£1.50. Passes valid Sunday 24th January at Exchange in Bristol. Chrom With support from Promenade Cinema 7pm doors £18 Adv CHROM was founded in May 2007 by Christian Marquis and Thomas Winters, who, after years of friendship, discovered their shared passion for catchy, danceable, yet melodic electro sounds. CHROM stands for an effective synthesis of synth-pop, EBM, and club electro, meaning: rich beats, penetrating basslines that can be quite powerful, gar… With support from Promenade Cinema The Monochrome Set bring their post-punk catalogue to The Louisiana with Candymouse and The Pure Finders. Sold out according to WeGot",
       "eventDescriptionAttempts": 1
     },
     {
@@ -8018,7 +8029,7 @@
         "Reggae"
       ],
       "genreEtAl": true,
-      "eventDescription": "Buy Scientist tickets at Thekla, Bristol for 27th February 2027, 18:30 at Gigantic Tickets Buy tickets and see event information for Scientist. Home Reggae, Dub & Ska Scientist AGMP Concerts Presents Scientists Rids The World Of The Evil Curse of The Vampires recreated live! Saturday 27th February 2027 Thekla, Bristol Thekla The Grove 2 East Mud Dock Bristol UK BS14RB Doors: 18:30 ENTER YOUR DISCOUNT/PROMO CODE BELOW: Looking to reedem your gift certifcate? Your gift voucher number is needed later during the checkout process. Click here for more information Thekla The Grove 2 East Mud Dock Bristol UK BS14RB Location north_east This event takes place on Saturday 27th February 2027. The event is being held at Thekla in Bristol. Tickets go on sale on Friday 19th June at 1:00pm. Availability is subject to demand. Ticket availability is shown in real time on this page. If tickets are available, you can book securely online through Gigantic. A maximum of 6 tickets can be purchased per customer for this event. This event takes place on Saturday 27th February 2027. \"}},{\"@type\":\"Question\",\"name\":\"Where is this event being held?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" The event is being held at Thekla in Bristol. \"}},{\"@type\":\"Question\",\"name\":\"When do tickets go on sale?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" Tickets go on sale on Friday 19th June at 1:00pm. Availability is subject to demand. \"}},{\"@type\":\"Question\",\"name\":\"Are tickets still available?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" Ticket availability is shown in real time on this page. If tickets are available, you can book securely online through Gigantic. \"}},{\"@type\":\"Question\",\"name\":\"What is the ticket limit?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" A maximum of 6 tickets can be purchased per customer for this event. \"}}]} Buying Tickets Events near you Events on sale today Events on sale this week Events by location Events by genre Buy gift vouchers Buy VIP experiences Customer support Help centre Buying tickets safely Protect your tickets Sell your tickets Helping charities Track your order Login to your account Keep up to date Blog X Instagram Facebook TikTok Linkedin Subscribe to our newsletter Create & Ticket your event Whether you're a promoter, a venue, a musician, or a festival organiser, we’re the ticket agency that’s always on your side. Rest assured, there's no event too big or too small for us, whether it's an intimate event to a room of 50, or an outdoor festival for tens of thousands.",
+      "eventDescription": "Buy Scientist tickets at Thekla, Bristol for 27th February 2027, 18:30 at Gigantic Tickets Buy tickets and see event information for Scientist. Home Reggae, Dub & Ska Scientist AGMP Concerts Presents Scientists Rids The World Of The Evil Curse of The Vampires recreated live! Saturday 27th February 2027 Thekla, Bristol Thekla The Grove 2 East Mud Dock Bristol UK BS14RB Doors: 18:30 ENTER YOUR DISCOUNT/PROMO CODE BELOW: Looking to reedem your gift certifcate? Your gift voucher number is needed later during the checkout process. Click here for more information Thekla The Grove 2 East Mud Dock Bristol UK BS14RB Location north_east This event takes place on Saturday 27th February 2027. The event is being held at Thekla in Bristol. Tickets go on sale on Friday 19th June at 1:00pm. Availability is subject to demand. Ticket availability is shown in real time on this page. If tickets are available, you can book securely online through Gigantic. A maximum of 6 tickets can be purchased per customer for this event. This event takes place on Saturday 27th February 2027. \"}},{\"@type\":\"Question\",\"name\":\"Where is this event being held?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" The event is being held at Thekla in Bristol. \"}},{\"@type\":\"Question\",\"name\":\"When do tickets go on sale?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" Tickets go on sale on Friday 19th June at 1:00pm. Availability is subject to demand. \"}},{\"@type\":\"Question\",\"name\":\"Are tickets still available?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" Ticket availability is shown in real time on this page. If tickets are available, you can book securely online through Gigantic. \"}},{\"@type\":\"Question\",\"name\":\"What is the ticket limit?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" A maximum of 6 tickets can be purchased per customer for this event. \"}}]} Buying Tickets Events near you Events on sale today Events on sale this week Events by location Events by genre Buy gift vouchers Buy VIP experiences Customer support Help centre Buying tickets safely Protect your tickets Sell your tickets Helping charities Track your order Login to your account Keep up to date Blog X Instagram Facebook TikTok Linkedin Subscribe to our newsletter Create & Ticket your event Whether you're a promoter, a venue, a musician, or a festival organiser, we’re the ticket agency that’s always on your side. Rest assured, there's no event too big or too small for us, whether it's an intimate event to a room of 50, or an outdoor festival for tens of thousands. We Are Scientists. With support from Eaves Wilder.",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 3
     },
@@ -13060,7 +13071,7 @@
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
-      "eventDescription": "Buy Glasvegas tickets at Thekla, Bristol for 13th May 2027, 18:30 at Gigantic Tickets Buy tickets and see event information for Glasvegas. Home Indie & Alternative Glasvegas DHP Presents Airy Fairy 2027 UK Tour Thursday 13th May 2027 Thekla, Bristol Thekla The Grove 2 East Mud Dock Bristol UK BS14RB Doors: 18:30 ENTER YOUR DISCOUNT/PROMO CODE BELOW: Looking to reedem your gift certifcate? Your gift voucher number is needed later during the checkout process. Click here for more information Thekla The Grove 2 East Mud Dock Bristol UK BS14RB Location north_east This event takes place on Thursday 13th May 2027. The event is being held at Thekla in Bristol. Tickets go on sale on Friday 30th October at 10:00am. Availability is subject to demand. Ticket availability is shown in real time on this page. If tickets are available, you can book securely online through Gigantic. A maximum of 6 tickets can be purchased per customer for this event. This event takes place on Thursday 13th May 2027. \"}},{\"@type\":\"Question\",\"name\":\"Where is this event being held?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" The event is being held at Thekla in Bristol. \"}},{\"@type\":\"Question\",\"name\":\"When do tickets go on sale?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" Tickets go on sale on Friday 30th October at 10:00am. Availability is subject to demand. \"}},{\"@type\":\"Question\",\"name\":\"Are tickets still available?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" Ticket availability is shown in real time on this page. If tickets are available, you can book securely online through Gigantic. \"}},{\"@type\":\"Question\",\"name\":\"What is the ticket limit?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" A maximum of 6 tickets can be purchased per customer for this event. \"}}]} Buying Tickets Events near you Events on sale today Events on sale this week Events by location Events by genre Buy gift vouchers Buy VIP experiences Customer support Help centre Buying tickets safely Protect your tickets Sell your tickets Helping charities Track your order Login to your account Keep up to date Blog X Instagram Facebook TikTok Linkedin Subscribe to our newsletter Create & Ticket your event Whether you're a promoter, a venue, a musician, or a festival organiser, we’re the ticket agency that’s always on your side. Rest assured, there's no event too big or too small for us, whether it's an intimate event to a room of 50, or an outdoor festival for tens of thousands.",
+      "eventDescription": "Buy Glasvegas tickets at Thekla, Bristol for 13th May 2027, 18:30 at Gigantic Tickets Buy tickets and see event information for Glasvegas. Home Indie & Alternative Glasvegas DHP Presents Airy Fairy 2027 UK Tour Thursday 13th May 2027 Thekla, Bristol Thekla The Grove 2 East Mud Dock Bristol UK BS14RB Doors: 18:30 ENTER YOUR DISCOUNT/PROMO CODE BELOW: Looking to reedem your gift certifcate? Your gift voucher number is needed later during the checkout process. Click here for more information Thekla The Grove 2 East Mud Dock Bristol UK BS14RB Location north_east This event takes place on Thursday 13th May 2027. The event is being held at Thekla in Bristol. Tickets go on sale on Friday 30th October at 10:00am. Availability is subject to demand. Ticket availability is shown in real time on this page. If tickets are available, you can book securely online through Gigantic. A maximum of 6 tickets can be purchased per customer for this event. This event takes place on Thursday 13th May 2027. \"}},{\"@type\":\"Question\",\"name\":\"Where is this event being held?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" The event is being held at Thekla in Bristol. \"}},{\"@type\":\"Question\",\"name\":\"When do tickets go on sale?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" Tickets go on sale on Friday 30th October at 10:00am. Availability is subject to demand. \"}},{\"@type\":\"Question\",\"name\":\"Are tickets still available?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" Ticket availability is shown in real time on this page. If tickets are available, you can book securely online through Gigantic. \"}},{\"@type\":\"Question\",\"name\":\"What is the ticket limit?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" A maximum of 6 tickets can be purchased per customer for this event. \"}}]} Buying Tickets Events near you Events on sale today Events on sale this week Events by location Events by genre Buy gift vouchers Buy VIP experiences Customer support Help centre Buying tickets safely Protect your tickets Sell your tickets Helping charities Track your order Login to your account Keep up to date Blog X Instagram Facebook TikTok Linkedin Subscribe to our newsletter Create & Ticket your event Whether you're a promoter, a venue, a musician, or a festival organiser, we’re the ticket agency that’s always on your side. Rest assured, there's no event too big or too small for us, whether it's an intimate event to a room of 50, or an outdoor festival for tens of thousands. Glasvegas return to Bristol on their Airy Fairy 2027 UK & Ireland tour. New single Degüello introduces their first album in six years, due in April 2027, alongside a catalogue that includes Geraldine, Daddy’s Gone and Flowers & Football Tops. Expect the band’s expansive, distorted guitar sound in Thekla’s close quarters. General sale opens at 10am on 30 October 2026. Glasvegas — Airy Fairy Tour",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 3
     },
@@ -13795,7 +13806,8 @@
       ],
       "performerNames": [],
       "otherGenres": [],
-      "genreEtAl": false
+      "genreEtAl": false,
+      "eventDescription": "A full live band celebration of 30 years of New Forms at Bristol Sounds, with special guests Fabio & Grooverider. General sale starts at 10am BST on Friday 9 October 2026;"
     },
     {
       "name": "The War On Drugs – Bristol Sounds",
@@ -14535,7 +14547,7 @@
       "comedy rock"
     ]
   },
-  "refreshedAt": "2026-12-22T20:43:59.382741+00:00",
+  "refreshedAt": "2026-12-22T20:46:26.037760+00:00",
   "sourcesChecked": 21,
   "sourcesFailed": 3,
   "sourceErrors": [
