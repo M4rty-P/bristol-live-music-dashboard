@@ -482,6 +482,31 @@
         font: inherit;
         font-size: 0.78rem;
       }
+      .back-to-top {
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+        z-index: 1000;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border: 0;
+        border-radius: 50%;
+        background: #172b4d;
+        color: #fff;
+        box-shadow: 0 3px 12px #17203355;
+        font-size: 1.45rem;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .back-to-top.visible { display: flex; }
+      .back-to-top:hover { background: #24518a; }
+      .back-to-top:focus-visible { outline: 3px solid #e49a00; outline-offset: 3px; }
+      @media (max-width: 520px) {
+        .back-to-top { right: 13px; bottom: 13px; width: 44px; height: 44px; }
+      }
     </style>
   </head>
   <body>
@@ -630,6 +655,7 @@
         Source coverage varies, and prices and availability can change.
       </footer>
     </main>
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">↑</button>
     <script type="module">
 
       const initialData = [
@@ -2014,6 +2040,16 @@ function mergeEventLists(...lists) {
           button.textContent = '↻ Refresh';
         }
       }
+
+      const backToTop = $('backToTop');
+      function updateBackToTop() {
+        backToTop.classList.toggle('visible', window.scrollY > 400);
+      }
+      window.addEventListener('scroll', updateBackToTop, { passive: true });
+      backToTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+      updateBackToTop();
 
       $('refresh').addEventListener('click', refreshDashboard);
       await loadSavedEvents();
