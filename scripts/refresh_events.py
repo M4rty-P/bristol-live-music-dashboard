@@ -323,17 +323,25 @@ def canonical_venue(value):
         "louisianabristol": "The Louisiana",
         "thelouisianabristol": "The Louisiana",
         "thelouisiana": "The Louisiana",
-        "exchang ebristol": "Exchange",
         "exchangebristol": "Exchange",
         "strangebrew": "Strange Brew",
         "losthorizonhq": "Lost Horizon",
         "thetrinitycentre": "Trinity Centre",
+        "cranetheprospectbuilding": "The Prospect Building",
+        "theprospectbuilding": "The Prospect Building",
+        "thelantern": "The Lantern Hall",
+        "thelanternhall": "The Lantern Hall",
         "thecro ft": "The Croft",
     }
     return aliases.get(key, venue)
 
 def title_key(value):
     return re.sub(r"[^a-z0-9]", "", str(value or "").casefold())
+
+def artist_key(value):
+    value = str(value or "").casefold()
+    value = re.sub(r"\\b(live|in|bristol|tickets?|tour|legacy)\\b", " ", value)
+    return re.sub(r"[^a-z0-9]", "", value)
 
 def main():
     previous = []
@@ -376,7 +384,7 @@ def main():
         key = (title_key(event["name"]), event["date"], title_key(event["venue"]))
         similar_key = next((k for k in merged
             if k[1] == key[1] and k[2] == key[2]
-            and SequenceMatcher(None, k[0], key[0]).ratio() >= 0.90), None)
+            and SequenceMatcher(None, artist_key(merged[k]["name"]), artist_key(event["name"])).ratio() >= 0.94), None)
         if key not in merged and similar_key is None:
             merged[key] = event
         else:
