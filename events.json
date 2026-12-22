@@ -3882,17 +3882,6 @@
       "status": ""
     },
     {
-      "name": "Andy Irvine at Bristol Folk House",
-      "genres": [
-        "Live music"
-      ],
-      "date": "2027-03-19",
-      "venue": "Gigs And Live Music",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/the-folk-house/fri-19-mar-andy-irvine-163648",
-      "status": ""
-    },
-    {
       "name": "Snayx + special guests in Bristol",
       "genres": [
         "Live music"
@@ -4129,17 +4118,6 @@
         "Live music"
       ],
       "date": "2027-03-27",
-      "venue": "Gigs And Live Music",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/losthorizon/sat-27-mar-acid-mothers-temple-japanese-television-barbican-estate-168091",
-      "status": ""
-    },
-    {
-      "name": "Acid Mothers Temple / Japanese Television / Barbican Estate at Lost Horizon",
-      "genres": [
-        "Live music"
-      ],
-      "date": "2027-03-27",
       "venue": "Lost Horizon",
       "tickets": "Not announced",
       "url": "https://www.headfirstbristol.co.uk/whats-on/losthorizon/sat-27-mar-acid-mothers-temple-japanese-television-barbican-estate-168091",
@@ -4311,17 +4289,6 @@
       "status": ""
     },
     {
-      "name": "Saccade, April 2-4 at Various Venues, Bristol",
-      "genres": [
-        "Live music"
-      ],
-      "date": "2027-04-02",
-      "venue": "Gigs And Live Music",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/various-venues-bristol/fri-2-apr-accidental-meetings-saccade-april-2-4-168507",
-      "status": ""
-    },
-    {
       "name": "The Allergies",
       "genres": [
         "Funk",
@@ -4432,17 +4399,6 @@
       "venue": "Exchange",
       "tickets": "Not announced",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-6-apr-hallan-165881",
-      "status": ""
-    },
-    {
-      "name": "Apes of the State + Pigeon Pit at Loco Klub",
-      "genres": [
-        "Live music"
-      ],
-      "date": "2027-04-06",
-      "venue": "Gigs And Live Music",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/loco-klub/tue-6-apr-apes-of-the-state-pigeon-pit-165577",
       "status": ""
     },
     {
@@ -4809,17 +4765,6 @@
       "status": ""
     },
     {
-      "name": "GENITAL SHAME at Exchange",
-      "genres": [
-        "Live music"
-      ],
-      "date": "2027-04-20",
-      "venue": "Gigs And Live Music",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-20-apr-genital-shame-166655",
-      "status": ""
-    },
-    {
       "name": "IRON LUNG / SARSOUR / GILDED CAGE / BYFORD DOLPHIN INCIDENT in Bristol",
       "genres": [
         "Live music"
@@ -4927,17 +4872,6 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/john-power-tickets/bristol-thekla/2027-04-23-18-30",
-      "status": ""
-    },
-    {
-      "name": "Stick in The Wheel at Strange Brew",
-      "genres": [
-        "Live music"
-      ],
-      "date": "2027-04-24",
-      "venue": "Gigs And Live Music",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-24-apr-stick-in-the-wheel-166995",
       "status": ""
     },
     {
@@ -5339,17 +5273,6 @@
       "status": "MISSED"
     },
     {
-      "name": "ICHI at The Cube",
-      "genres": [
-        "Live music"
-      ],
-      "date": "2027-05-15",
-      "venue": "Gigs And Live Music",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/the-cube/sat-15-may-ichi-166977",
-      "status": ""
-    },
-    {
       "name": "Sam Amidon + special guests in Bristol",
       "genres": [
         "Live music"
@@ -5391,17 +5314,6 @@
       "venue": "Strange Brew",
       "tickets": "Not announced",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/tue-18-may-the-grogans-special-guests-167035",
-      "status": ""
-    },
-    {
-      "name": "Cerys Hafana - Greenbank Folk Club at St Anne's Church Eastville",
-      "genres": [
-        "Live music"
-      ],
-      "date": "2027-05-21",
-      "venue": "Gigs And Live Music",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/st-anne-s-church-eastville/fri-21-may-cerys-hafana-greenbank-folk-club-166423",
       "status": ""
     },
     {
@@ -5920,7 +5832,7 @@
       "status": ""
     }
   ],
-  "refreshedAt": "2026-12-22T18:17:48.032490+00:00",
+  "refreshedAt": "2026-12-22T18:19:19.463276+00:00",
   "sourcesChecked": 20,
   "sourcesFailed": 3,
   "sourceErrors": [
