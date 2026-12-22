@@ -235,6 +235,40 @@ def seed_events():
                      "status": m.group(7)})
     return rows
 
+def valid_event_record(event):
+    """Reject navigation labels and malformed legacy Gigantic records."""
+    name = " ".join(str(event.get("name") or "").split()).strip()
+    if not name or name.casefold() in {
+        "on sale soon", "register", "gift cards", "music", "genre", "home",
+        "tickets", "book tickets", "the grove, bristol, bs14rb",
+        "12 st. thomas street, bristol, bs16jj",
+    }:
+        return False
+    if re.fullmatch(
+        r"(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\.?\s+\d{1,2}(?:st|nd|rd|th)?\s+"
+        r"(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+20\d{2}",
+        name, re.I
+    ):
+        return False
+    url = str(event.get("url") or "")
+    parsed = urllib.parse.urlparse(url)
+    host = parsed.netloc.lower().removeprefix("www.")
+    if host == "gigantic.com":
+        match = re.search(
+            r"/[a-z0-9][a-z0-9-]*?-tickets/bristol-(?:thekla|the-fleece)/"
+            r"(20\d{2})-(\d{2})-(\d{2})(?:-\d{2}-\d{2})?(?:/|$)",
+            parsed.path, re.I
+        )
+        if not match:
+            return False
+        try:
+            url_date = dt.date(int(match.group(1)), int(match.group(2)), int(match.group(3))).isoformat()
+        except ValueError:
+            return False
+        if url_date != str(event.get("date") or ""):
+            return False
+    return True
+
 def main():
     previous = []
     if OUTPUT.exists():
@@ -262,6 +296,8 @@ def main():
         raise RuntimeError("Every source failed; preserving the previously published event list.")
     merged = {}
     for event in previous + discovered:
+        if not isinstance(event, dict) or not valid_event_record(event):
+            continue
         try:
             date = dt.date.fromisoformat(event.get("date", ""))
         except Exception:
