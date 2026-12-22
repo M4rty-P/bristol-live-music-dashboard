@@ -54,6 +54,11 @@ ARTIST_GENRE_OVERRIDES = {
     "marcusjames": ["Electronic", "Alternative electronic", "Jazz"],
 }
 
+# Clear genre clues in event titles are useful when no artist metadata exists.
+EVENT_TITLE_GENRE_HINTS = [
+    (re.compile(r"\bpunk\b", re.I), "Punk"),
+]
+
 
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/ld+json"})
@@ -573,6 +578,7 @@ def main():
         if date.isoformat() < TODAY or not event.get("name") or not event.get("venue") or not event.get("url"):
             continue
         event["venue"] = canonical_venue(event["venue"])
+        event["name"] = re.sub(r"\s+in Bristol\s*$", "", str(event.get("name") or ""), flags=re.I).strip()
         event["sourceGenres"] = credible_genres(event.get("sourceGenres") or event.get("genres"))
         event["performerNames"] = list(dict.fromkeys(event.get("performerNames") or []))
         parsed_url = urllib.parse.urlparse(str(event.get("url") or ""))
@@ -654,7 +660,8 @@ def main():
                 selected = ["Various"]
         else:
             artist_tags = per_act[0] if per_act else []
-            selected = artist_tags or source_genres or ["Uncategorised"]
+            title_genres = [genre for pattern, genre in EVENT_TITLE_GENRE_HINTS if pattern.search(event.get("name", ""))]
+            selected = artist_tags or source_genres or title_genres or ["Uncategorised"]
         event["genres"] = [selected[0]]
         event["otherGenres"] = list(dict.fromkeys(selected[1:]))
         event["genreEtAl"] = bool(event["otherGenres"])
