@@ -79,7 +79,19 @@ DESCRIPTION_GENRE_HINTS = [
     (re.compile(r"\b(reggae|ska|dub)\b", re.I), "Reggae"),
     (re.compile(r"\bsoul\b", re.I), "Soul"),
     (re.compile(r"\bfunk\b", re.I), "Funk"),
-    (re.compile(r"\b(country|bluegrass)\b", re.I), "Country"),
+    (re.compile(r"\b(country|bluegrass|americana)\b", re.I), "Country"),
+    (re.compile(r"\b(swing|jump jive|jive)\b", re.I), "Swing"),
+    (re.compile(r"\b(afrobeat|afrobeats)\b", re.I), "Afrobeat"),
+    (re.compile(r"\b(samba|salsa|cumbia|latin)\b", re.I), "Latin"),
+    (re.compile(r"\bdisco\b", re.I), "Disco"),
+    (re.compile(r"\b(ambient|drone)\b", re.I), "Ambient"),
+    (re.compile(r"\b(shoegaze|dream pop)\b", re.I), "Shoegaze"),
+    (re.compile(r"\b(emo|emocore)\b", re.I), "Emo"),
+    (re.compile(r"\b(math rock|post-rock)\b", re.I), "Post-rock"),
+    (re.compile(r"\b(experimental|noise rock)\b", re.I), "Experimental"),
+    (re.compile(r"\b(choral|choir|gospel)\b", re.I), "Gospel"),
+    (re.compile(r"\b(classical|chamber music|orchestral)\b", re.I), "Classical"),
+    (re.compile(r"\b(acoustic|singer-songwriter)\b", re.I), "Acoustic"),
 ]
 
 
@@ -108,10 +120,10 @@ def event_page_description(page):
             clean.append(value)
     # Headfirst pages put the useful event copy in the visible body, not the
     # meta description. Strip site chrome and collect the remaining page text.
-    body_match = re.search(r"<body\\b[^>]*>(.*?)</body>", page, re.I | re.S)
+    body_match = re.search(r"<body\b[^>]*>(.*?)</body>", page, re.I | re.S)
     if body_match:
         body = body_match.group(1)
-        body = re.sub(r"<(script|style|svg|nav|footer|header|form)\\b[^>]*>.*?</\\1>", " ", body, flags=re.I | re.S)
+        body = re.sub(r"<(script|style|svg|nav|footer|header|form)\b[^>]*>.*?</\1>", " ", body, flags=re.I | re.S)
         body = re.sub(r"<[^>]+>", " ", body)
         body = html.unescape(body)
         body = " ".join(body.split())
