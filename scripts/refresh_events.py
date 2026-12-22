@@ -84,6 +84,7 @@ DESCRIPTION_GENRE_HINTS = [
     (re.compile(r"\b(post-punk)\b", re.I), "Post-punk"),
     (re.compile(r"\b(heavy metal|metalcore|deathcore|metal)\b", re.I), "Metal"),
     (re.compile(r"\b(alternative rock)\b", re.I), "Alternative rock"),
+    (re.compile(r"\b(prog(?:ressive)? rock)\b", re.I), "Rock"),
     (re.compile(r"\b(indie rock|indie pop|indie)\b", re.I), "Indie"),
     (re.compile(r"\brock\b", re.I), "Rock"),
     (re.compile(r"\b(electronic|electronica|synth-pop|synthpop)\b", re.I), "Electronic"),
@@ -145,6 +146,14 @@ def event_page_description(page):
         paragraph = " ".join(paragraph.split())
         if paragraph and paragraph not in clean:
             clean.append(paragraph)
+    # Headfirst labels its related-event rail with the current event's broad
+    # category, e.g. "Other rock gigs". This is useful when no blurb is supplied.
+    headings = re.findall(r"<h[1-3]\b[^>]*>(.*?)</h[1-3]>", page, re.I | re.S)
+    for heading in headings:
+        heading = html.unescape(re.sub(r"<[^>]+>", " ", heading))
+        heading = " ".join(heading.split())
+        if re.match(r"Other .+ gigs?$", heading, re.I) and heading not in clean:
+            clean.append(heading)
     return " ".join(clean)[:5000]
 
 
@@ -721,7 +730,7 @@ def main():
     # retained in events.json so future refreshes continue through the backlog.
     description_queue = [
         event for event in merged.values()
-        if event.get("eventDescriptionVersion") != 2
+        if event.get("eventDescriptionVersion") != 3
         and url_host(event.get("url")) in ("headfirstbristol.co.uk", "theklabristol.co.uk",
                                            "thefleece.co.uk", "thelouisiana.net",
                                            "bristolbeacon.org", "gigantic.com", "skiddle.com")
@@ -742,7 +751,7 @@ def main():
             if fetched:
                 event["eventDescription"] = description
                 event["eventDescriptionFetched"] = True
-                event["eventDescriptionVersion"] = 2
+                event["eventDescriptionVersion"] = 3
 
 
     # Rebuild artist names from trustworthy performer metadata or the cleaned event title.
