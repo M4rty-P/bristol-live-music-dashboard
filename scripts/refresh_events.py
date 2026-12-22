@@ -755,6 +755,7 @@ def main():
     description_queue = [
         event for event in merged.values()
         if event.get("eventDescriptionVersion") != 3
+        and int(event.get("eventDescriptionAttempts", 0) or 0) < 2
         and url_host(event.get("url")) in ("headfirstbristol.co.uk", "theklabristol.co.uk",
                                            "thefleece.co.uk", "thelouisiana.net",
                                            "bristolbeacon.org", "gigantic.com", "skiddle.com")
@@ -772,6 +773,7 @@ def main():
         futures = [executor.submit(fetch_description, event) for event in description_queue]
         for future in as_completed(futures):
             event, description, fetched = future.result()
+            event["eventDescriptionAttempts"] = int(event.get("eventDescriptionAttempts", 0) or 0) + 1
             if fetched:
                 event["eventDescription"] = description
                 event["eventDescriptionFetched"] = True
