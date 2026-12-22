@@ -176,10 +176,14 @@ def event_from(item, source_url):
     tickets = "£" + str(price) if price not in (None, "") else "Not announced"
     genre = item.get("genre") or []
     genres = [as_text(x) for x in genre] if isinstance(genre, list) else [as_text(genre)]
-    genres = [x for x in genres if x][:5] or ["Live music"]
+    genres = [x for x in genres if x and x.casefold() not in {"live music", "music", "uncategorised", "various"}][:5]
+    performers = item.get("performer") or []
+    performers = performers if isinstance(performers, list) else [performers]
+    artists = [as_text(x.get("name") if isinstance(x, dict) else x) for x in performers]
+    artists = [x for x in artists if x]
     venue = re.sub(r"^Bristol\s+(?!Beacon\b)", "", venue, flags=re.I)
     pages = event_page_candidates(item, event_url, source_url)
-    return {"name": name, "genres": genres, "date": date.isoformat(),
+    return {"name": name, "artists": artists, "genres": genres, "date": date.isoformat(),
             "venue": venue, "tickets": tickets, "url": event_url,
             "eventPages": pages, "status": ""}
 
@@ -281,7 +285,8 @@ def gigantic_events(page, source_url):
         seen.add(key)
         results.append({
             "name": name,
-            "genres": ["Live music"],
+            "genres": [],
+            "artists": split_event_artists(name),
             "date": date.isoformat(),
             "venue": venue,
             "tickets": "Not announced",
@@ -361,12 +366,13 @@ def headfirst_events(page, source_url):
         non_music = re.search(r"\b(comedy|theatre|theater|stand-up|poetry|workshops?|classes|yoga|film|talks?|discussion|art fair|visual art|markets?|exhibition)\b", tag_line)
         if non_music and not music_tags:
             continue
-        genres = [x for x in re.split(r"\s+", tag_line) if x][:6] or ["Live music"]
+        genres = [x for x in re.split(r"\s+", tag_line) if x and x.casefold() not in {"live", "music"}][:6]
+        artists = split_event_artists(title)
         key = (artist_key(title), event_date.isoformat(), title_key(venue))
         if key in seen:
             continue
         seen.add(key)
-        results.append({"name": title, "genres": genres, "date": event_date.isoformat(),
+        results.append({"name": title, "artists": artists, "genres": genres, "date": event_date.isoformat(),
                         "venue": venue, "tickets": "Not announced", "url": href, "status": ""})
     return results
 def seed_events():
@@ -467,11 +473,60 @@ def artist_key(value):
     value = re.sub(r"\b(live|in|bristol|tickets?|tour|legacy)\b", " ", value)
     return re.sub(r"[^a-z0-9]", "", value)
 
+def split_event_artists(title):
+    """Split common multi-act title formats without over-splitting ordinary names."""
+    value = " ".join(str(title or "").split())
+    parts = re.split(r"\s+(?:\+|&|/|with|w/)\s+", value, flags=re.I)
+    if len(parts) == 1:
+        parts = re.split(r"\s+present(?:s|ing)\s+", value, maxsplit=1, flags=re.I)
+    return [x.strip(" -–—") for x in parts if x.strip(" -–—")]
+
+
+def mb_key(value):
+    return re.sub(r"[^a-z0-9]", "", str(value or "").casefold())
+
+
+def musicbrainz_artist_genres(name):
+    """Return community genre tags for an exact MusicBrainz artist match."""
+    query = urllib.parse.urlencode({"query": f'artist:"{name}"', "fmt": "json", "limit": 5})
+    search_url = "https://musicbrainz.org/ws/2/artist/?" + query
+    req = urllib.request.Request(search_url, headers={"User-Agent": UA, "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=15) as response:
+        matches = json.loads(response.read().decode("utf-8", "replace")).get("artists", [])
+    exact = [x for x in matches if mb_key(x.get("name")) == mb_key(name)]
+    if not exact:
+        return []
+    chosen = max(exact, key=lambda x: int(x.get("score", 0) or 0))
+    mbid = chosen.get("id")
+    if not mbid:
+        return []
+    time.sleep(1.1)
+    lookup_url = f"https://musicbrainz.org/ws/2/artist/{mbid}?inc=genres&fmt=json"
+    req = urllib.request.Request(lookup_url, headers={"User-Agent": UA, "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=15) as response:
+        record = json.loads(response.read().decode("utf-8", "replace"))
+    genres = sorted(record.get("genres", []), key=lambda x: int(x.get("count", 0) or 0), reverse=True)
+    return [x.get("name", "").strip() for x in genres if x.get("name")][:8]
+
+
+def credible_genres(values):
+    ignored = {"live music", "music", "uncategorised", "various", "gig", "gigs"}
+    result = []
+    for value in values or []:
+        genre = " ".join(str(value or "").split()).strip(" ,;")
+        if genre and genre.casefold() not in ignored and genre.casefold() not in {x.casefold() for x in result}:
+            result.append(genre)
+    return result
+
+
 def main():
     previous = []
+    artist_genres = {}
     if OUTPUT.exists():
         try:
-            previous = json.loads(OUTPUT.read_text(encoding="utf-8")).get("events", [])
+            previous_payload = json.loads(OUTPUT.read_text(encoding="utf-8"))
+            previous = previous_payload.get("events", [])
+            artist_genres = previous_payload.get("artistGenres", {}) or {}
         except Exception:
             previous = []
     if not previous:
@@ -528,7 +583,10 @@ def main():
             merged[key] = event
         else:
             old = merged.get(key) or merged[similar_key]
-            old["genres"] = list(dict.fromkeys((old.get("genres") or []) + (event.get("genres") or [])))
+            old["genres"] = list(dict.fromkeys(
+                credible_genres(old.get("genres")) + credible_genres(event.get("genres"))
+            ))
+            old["artists"] = list(dict.fromkeys((old.get("artists") or []) + (event.get("artists") or [])))
             if old.get("tickets") in ("", "Not announced") and event.get("tickets"):
                 old["tickets"] = event["tickets"]
             combined = list(old.get("eventPages") or [])
@@ -539,8 +597,51 @@ def main():
                     combined.append(candidate)
             old["eventPages"] = combined
             old["url"] = sorted(combined, key=lambda x: PAGE_PRIORITY.get(x.get("type"), 9))[0]["url"]
+    # Resolve a small batch of new artists per refresh and persist the cache in events.json.
+    unresolved = []
+    for event in merged.values():
+        artists = event.get("artists") or split_event_artists(event.get("name"))
+        event["artists"] = artists
+        for artist in artists:
+            key = mb_key(artist)
+            if key and key not in artist_genres and artist not in unresolved:
+                unresolved.append(artist)
+    for artist in unresolved[:20]:
+        try:
+            artist_genres[mb_key(artist)] = musicbrainz_artist_genres(artist)
+        except Exception as exc:
+            print(f"MusicBrainz lookup skipped for {artist!r}: {exc}")
+            artist_genres[mb_key(artist)] = []
+        time.sleep(1.1)
+
+    for event in merged.values():
+        acts = event.get("artists") or []
+        source_genres = credible_genres(event.get("genres"))
+        act_genres = []
+        for act in acts:
+            known = credible_genres(artist_genres.get(mb_key(act), []))
+            if known:
+                act_genres.append(known[0])
+        if len(acts) > 1:
+            if source_genres:
+                selected = [source_genres[0]]
+            elif act_genres and len({x.casefold() for x in act_genres}) == 1:
+                selected = [act_genres[0]]
+            elif len(acts) == 2 and act_genres:
+                selected = [act_genres[0]]
+            else:
+                selected = ["Various"]
+        elif act_genres:
+            selected = [act_genres[0]]
+        elif source_genres:
+            selected = [source_genres[0]]
+        else:
+            selected = ["Uncategorised"]
+        event["genres"] = selected
+
     events = sorted(merged.values(), key=lambda x: (x["date"], x["venue"], x["name"]))
-    payload = {"events": events, "refreshedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
+    payload = {"events": events, "artistGenres": artist_genres,
+               "refreshedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
                "sourcesChecked": checked, "sourcesFailed": len(failed),
                "sourceErrors": failed[:10]}
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
