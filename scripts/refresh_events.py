@@ -21,6 +21,10 @@ SOURCES = [
     "https://gigxchange.app/gigs/directory/bristol?page=3",
     "https://gigxchange.app/gigs/directory/bristol?page=4",
     "https://gigxchange.app/gigs/directory/bristol?page=5",
+    "https://gigxchange.app/gigs/venues/bristol/exchange",
+    "https://www.headfirstbristol.co.uk/gigs-and-live-music",
+    "https://www.thelouisiana.net/events",
+    "https://www.skiddle.com/gigs/Bristol-/",
     "https://www.theklabristol.co.uk/live/",
     "https://www.gigantic.com/venue/bristol/thekla",
     "https://www.gigantic.com/venue/bristol/fleece",
@@ -33,7 +37,8 @@ SOURCES = [
 ]
 ALLOWED_HOSTS = ("gigxchange.app", "theklabristol.co.uk", "gigantic.com",
                  "visitbristol.info", "bristolbeacon.org", "thefleece.co.uk",
-                 "songkick.com", "ticketmaster.co.uk", "livenation.co.uk")
+                 "songkick.com", "ticketmaster.co.uk", "livenation.co.uk",
+                 "headfirstbristol.co.uk", "thelouisiana.net", "skiddle.com")
 OUTSIDE = re.compile(r"\b(Bath|Cheltenham|Glastonbury|Weston[- ]super[- ]Mare|Portishead|Keynsham|Yate|Thornbury|Clevedon|Nailsea|Cardiff|Exeter|Gloucester)\b", re.I)
 UA = "Mozilla/5.0 (compatible; BristolLiveMusicDashboard/1.0; +https://github.com/M4rty-P/bristol-live-music-dashboard)"
 
