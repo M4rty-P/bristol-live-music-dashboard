@@ -2,6 +2,7 @@
 """Collect Bristol live-music events from public structured event data."""
 # Generated event data is committed even when it is a new untracked file.
 import datetime as dt
+from difflib import SequenceMatcher
 import html
 from html.parser import HTMLParser
 import json
@@ -231,7 +232,7 @@ def headfirst_events(page, source_url):
         parsed = urllib.parse.urlparse(href)
         if (parsed.netloc.lower().removeprefix("www.") == "headfirstbristol.co.uk"
                 and parsed.path.startswith("/whats-on/")
-                and re.search(r"-\\d{5,}/?$", parsed.path)):
+                and re.search(r"-\d{5,}/?$", parsed.path)):
             links.append(href)
     results, seen = [], set()
     for href in links[:50]:
@@ -304,6 +305,25 @@ def valid_event_record(event):
             return False
     return True
 
+def canonical_venue(value):
+    venue = " ".join(str(value or "").split()).strip(" ,")
+    key = re.sub(r"[^a-z0-9]", "", venue.casefold())
+    aliases = {
+        "louisianabristol": "The Louisiana",
+        "thelouisianabristol": "The Louisiana",
+        "thelouisiana": "The Louisiana",
+        "exchang ebristol": "Exchange",
+        "exchangebristol": "Exchange",
+        "strangebrew": "Strange Brew",
+        "losthorizonhq": "Lost Horizon",
+        "thetrinitycentre": "Trinity Centre",
+        "thecro ft": "The Croft",
+    }
+    return aliases.get(key, venue)
+
+def title_key(value):
+    return re.sub(r"[^a-z0-9]", "", str(value or "").casefold())
+
 def main():
     previous = []
     if OUTPUT.exists():
@@ -341,12 +361,15 @@ def main():
             continue
         if date.isoformat() < TODAY or not event.get("name") or not event.get("venue") or not event.get("url"):
             continue
-        key = (re.sub(r"[^a-z0-9]", "", event["name"].lower()),
-               event["date"], re.sub(r"[^a-z0-9]", "", event["venue"].lower()))
-        if key not in merged:
+        event["venue"] = canonical_venue(event["venue"])
+        key = (title_key(event["name"]), event["date"], title_key(event["venue"]))
+        similar_key = next((k for k in merged
+            if k[1] == key[1] and k[2] == key[2]
+            and SequenceMatcher(None, k[0], key[0]).ratio() >= 0.90), None)
+        if key not in merged and similar_key is None:
             merged[key] = event
         else:
-            old = merged[key]
+            old = merged.get(key) or merged[similar_key]
             old["genres"] = list(dict.fromkeys((old.get("genres") or []) + (event.get("genres") or [])))
             if old.get("tickets") in ("", "Not announced") and event.get("tickets"):
                 old["tickets"] = event["tickets"]
