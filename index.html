@@ -1649,10 +1649,13 @@
         priceMin = $('priceMin'),
         priceMax = $('priceMax'),
         includeUnpriced = $('includeUnpriced');
-      const eventPrices = e =>
-        [...String(e.tickets || '').matchAll(/£\s*([\d,]+(?:\.\d{1,2})?)/g)]
+      const eventPrices = e => {
+        const ticketText = String(e.tickets || '').trim();
+        if (/^(?:free(?:\s+(?:entry|admission))?|no cover)$/i.test(ticketText)) return [0];
+        return [...ticketText.matchAll(/£\s*([\d,]+(?:\.\d{1,2})?)/g)]
           .map(match => Number(match[1].replace(/,/g, '')))
           .filter(Number.isFinite);
+      };
       const formatPrice = value => {
         const amount = Number(value);
         return '£' + (Number.isInteger(amount) ? amount.toFixed(0) : amount.toFixed(2));
@@ -1672,7 +1675,7 @@
           priceBoundsInitialized = true;
           return;
         }
-        const minimum = prices[0];
+        const minimum = 0; // Free events are a real £0 price, not unpriced.
         const maximum = prices[prices.length - 1];
         const oldMin = Number(priceMin.value);
         const oldMax = Number(priceMax.value);
