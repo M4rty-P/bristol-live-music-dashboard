@@ -829,7 +829,10 @@ def main():
         source_genres = credible_genres(event.get("sourceGenres"))
         description_genres = genres_from_description(event.get("eventDescription", ""))
         if description_genres:
-            source_genres = list(dict.fromkeys(description_genres + source_genres))
+            # Event-specific editorial copy is stronger evidence than inherited
+            # category tags, which can be stale or overly broad. Use it as the
+            # authoritative event-level genre set rather than carrying conflicts.
+            source_genres = description_genres
         per_act = [credible_genres(artist_genres.get(mb_key(act), [])) for act in acts]
         primary_act_genres = [tags[0] for tags in per_act if tags]
         if len(acts) > 1:
