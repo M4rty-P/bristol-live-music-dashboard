@@ -117,8 +117,9 @@ class ListingParser(HTMLParser):
     """Capture visible text and links so ticket pages without JSON-LD can be read."""
     BLOCKS = {"br", "p", "div", "li", "h1", "h2", "h3", "h4", "section", "article"}
 
-    def __init__(self):
+    def __init__(self, base_url="https://www.gigantic.com"):
         super().__init__()
+        self.base_url = base_url
         self.parts, self.links, self.active, self.length = [], [], None, 0
 
     def handle_starttag(self, tag, attrs):
@@ -126,7 +127,7 @@ class ListingParser(HTMLParser):
         if tag in self.BLOCKS:
             self._append("\n")
         if tag == "a" and attrs.get("href"):
-            self.active = {"href": urllib.parse.urljoin("https://www.gigantic.com", attrs["href"]),
+            self.active = {"href": urllib.parse.urljoin(self.base_url, attrs["href"]),
                            "start": self.length, "text": ""}
 
     def handle_endtag(self, tag):
@@ -219,6 +220,35 @@ def gigantic_events(page, source_url):
         })
     return results
 
+
+def headfirst_events(page, source_url):
+    """Follow Headfirst's event links and read structured data from event pages."""
+    parser = ListingParser(source_url)
+    parser.feed(page)
+    links = []
+    for link in parser.links:
+        href = link.get("href", "")
+        parsed = urllib.parse.urlparse(href)
+        if (parsed.netloc.lower().removeprefix("www.") == "headfirstbristol.co.uk"
+                and parsed.path.startswith("/whats-on/")
+                and re.search(r"-\\d{5,}/?$", parsed.path)):
+            links.append(href)
+    results, seen = [], set()
+    for href in links[:50]:
+        if href in seen:
+            continue
+        seen.add(href)
+        try:
+            detail = fetch(href)
+            for item in jsonld_events(detail):
+                event = event_from(item, href)
+                if event:
+                    results.append(event)
+        except Exception:
+            pass
+        time.sleep(0.15)
+    return results
+
 def seed_events():
     source = INDEX.read_text(encoding="utf-8")
     match = re.search(r"const initialData = \[(.*?)\n      \];", source, re.S)
@@ -294,6 +324,8 @@ def main():
                     discovered.append(event)
             if "gigantic.com/venue/bristol/" in source:
                 discovered.extend(gigantic_events(page, source))
+            if "headfirstbristol.co.uk/gigs-and-live-music" in source:
+                discovered.extend(headfirst_events(page, source))
         except Exception as exc:
             failed.append(f"{source}: {exc}")
         time.sleep(0.25)
