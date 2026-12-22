@@ -792,7 +792,7 @@ def main():
             print(f"Event description skipped for {event.get('name')!r}: {exc}")
             return event, "", False
 
-    with ThreadPoolExecutor(max_workers=10) as executor:
+    with ThreadPoolExecutor(max_workers=2) as executor:
         futures = [executor.submit(fetch_description, event) for event in description_queue]
         for future in as_completed(futures):
             event, description, fetched = future.result()
