@@ -287,7 +287,7 @@ def valid_event_record(event):
     name = " ".join(str(event.get("name") or "").split()).strip()
     if not name or name.casefold() in {
         "on sale soon", "register", "gift cards", "music", "genre", "home",
-        "tickets", "book tickets", "the grove, bristol, bs14rb",
+        "tickets", "book tickets", "last few tickets", "the grove, bristol, bs14rb",
         "12 st. thomas street, bristol, bs16jj",
     }:
         return False
@@ -340,7 +340,8 @@ def title_key(value):
 
 def artist_key(value):
     value = str(value or "").casefold()
-    value = re.sub(r"\b(live|in|bristol|tickets?|tour|legacy)\b", " ", value)
+    value = re.split(r"\\s+\\+\\s+|\\s+\\(|\\s+-\\s+", value, maxsplit=1)[0]
+    value = re.sub(r"\\b(live|in|bristol|tickets?|tour|legacy)\\b", " ", value)
     return re.sub(r"[^a-z0-9]", "", value)
 
 def main():
@@ -381,7 +382,7 @@ def main():
         if date.isoformat() < TODAY or not event.get("name") or not event.get("venue") or not event.get("url"):
             continue
         event["venue"] = canonical_venue(event["venue"])
-        key = (title_key(event["name"]), event["date"], title_key(event["venue"]))
+        key = (artist_key(event["name"]), event["date"], title_key(event["venue"]))
         similar_key = next((k for k in merged
             if k[1] == key[1] and k[2] == key[2]
             and SequenceMatcher(None, artist_key(merged[k]["name"]), artist_key(event["name"])).ratio() >= 0.94), None)
