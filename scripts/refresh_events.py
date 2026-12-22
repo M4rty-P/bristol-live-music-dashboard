@@ -259,6 +259,33 @@ def event_page_candidates(item, event_url, source_url):
     return candidates
 
 
+def ticket_details_from_description(description):
+    """Recover explicit ticket prices and free/PWYC status from event copy."""
+    text = html.unescape(str(description or ""))
+    clean = " ".join(text.split())
+    lower = clean.casefold()
+    if re.search(r"\\b(?:free entry|free admission|admission is free|no cover charge)\\b", lower):
+        return "Free"
+    if re.search(r"\\b(?:pay what you can|pay what you want|pwyc|pay-what-you-can)\\b", lower):
+        suggested = re.search(r"(?:suggested donation|suggested price|from)\\s*£\\s*(\\d+(?:\\.\\d{1,2})?)", clean, re.I)
+        return "Pay what you can" + (f" (suggested £{suggested.group(1)})" if suggested else "")
+    # Match pound-denominated prices only; avoid interpreting dates, times or
+    # incidental numbers as ticket prices.
+    range_match = re.search(r"£\\s*(\\d+(?:\\.\\d{1,2})?)\\s*(?:-|–|to)\\s*£\\s*(\\d+(?:\\.\\d{1,2})?)", clean, re.I)
+    if range_match:
+        return f"£{range_match.group(1)}–£{range_match.group(2)}"
+    price_match = re.search(r"£\\s*(\\d+(?:\\.\\d{1,2})?)", clean, re.I)
+    if price_match:
+        amount = price_match.group(1)
+        fee = re.search(r"£\\s*" + re.escape(amount) + r"\\s*\\+\\s*(\\d+)p", clean, re.I)
+        if fee:
+            return f"£{amount} + {fee.group(1)}p booking fee"
+        return f"£{amount}"
+    if re.search(r"\\bfree (?:gig|event|show)\\b", lower):
+        return "Free"
+    return "Not announced"
+
+
 def event_from(item, source_url):
     name = as_text(item.get("name"))
     start = as_text(item.get("startDate"))[:10]
@@ -797,6 +824,16 @@ def main():
                     ))
 
 
+
+    # Recover ticket details from event-specific page copy where JSON-LD offers
+    # omit the price. Only replace missing/unknown values; preserve explicit
+    # ticketing information already collected from ticket providers.
+    for event in merged.values():
+        current = str(event.get("tickets") or "").strip()
+        if current in ("", "Not announced"):
+            recovered = ticket_details_from_description(event.get("eventDescription", ""))
+            if recovered != "Not announced":
+                event["tickets"] = recovered
 
     # Rebuild artist names from trustworthy performer metadata or the cleaned event title.
     # Do not reuse legacy split results: those caused solo acts to become multi-act events.
