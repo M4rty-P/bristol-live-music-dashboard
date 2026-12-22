@@ -142,7 +142,7 @@ class ListingParser(HTMLParser):
             self.active["text"] += value
 
     def text(self):
-        return html.unescape(" ".join("".join(self.parts).split()))
+        return html.unescape("".join(self.parts))
 
 
 def gigantic_events(page, source_url):
