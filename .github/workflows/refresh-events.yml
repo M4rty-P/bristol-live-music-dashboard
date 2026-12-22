@@ -35,10 +35,6 @@ jobs:
             echo "No event database changes."
             exit 0
           fi
-          if [ -z "$(git status --porcelain -- events.json)" ]; then
-          echo "No event database changes."
-          exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add events.json
