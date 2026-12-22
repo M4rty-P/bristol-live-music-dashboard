@@ -32,7 +32,7 @@
     {
       "name": "Eliza & the Pinstripes",
       "genres": [
-        "Uncategorised"
+        "Swing"
       ],
       "date": "2026-12-22",
       "venue": "The Canteen",
@@ -116,7 +116,7 @@
     {
       "name": "Winter Whine 9: Handstand Papi B2B Yusuf Suave",
       "genres": [
-        "Various"
+        "Techno"
       ],
       "date": "2026-12-27",
       "venue": "Strange Brew",
@@ -135,13 +135,21 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "House",
+        "Drum and bass",
+        "Reggae",
+        "Soul",
+        "Afrobeat",
+        "Disco"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy Winter Whine 9: Handstand Papi B2B Yusuf Suave tickets directly from their Bristol clubnight promoter for £12+90p. Passes valid Sunday 27th December at Strange Brew in Bristol. To all friends and family, prepare for another round of xmas mayhem and misbehaviour with the best carnival selectors this side of the Atlantic. Dancehall // Reggaeton // RnB // Afrobeat // UK Funky // UK Garage // Carnival Anthems. You know the deal by now - 9 years in the game as Bristol What's On / Bristol Nightlife / Strange Brew / Winter Whine 9: Handstand Papi B2B Yusuf Suave Winter Whine 9: Handstand Papi B2B Yusuf Suave --> Headfirst Editor's Pick \"Sell out warning! Fiery reggaeton riddims, low-slung afrobeats and non-stop clurrrb festive mayhem; get ready to dust off those winter cobwebs for a pre NYE workout with Winter Whine. Yusef Suave and Handstand Papi, butt-2-butt all night long!\" Join the Headfirst mailing list for our unbiased recommendations. Buy tickets A clubnight held at Strange Brew on Sunday 27th December . The event starts at 22:30 . To all friends and family, prepare for another round of xmas mayhem and misbehaviour with the best carnival selectors this side of the Atlantic. Dancehall // Reggaeton // RnB // Afrobeat // UK Funky // UK Garage // Carnival Anthems. You know the deal by now - 9 years in the game as Bristol's \"party of the year\" - the perfect opportunity to shake off that christmas dinner. Lineup: Winter Whine residents Handstand Papi & Yusuf Suave b2b all night long. As always, this sells out well in advance. Monday is a bank holiday x Entry requirements: 18+ Tickets for other house clubnights Mungo's Hi Fi x Time To Move Summer Day Party 2027 tickets — The Prospect Building drum and bass dub dubstep jungle uk garage Eminent | Dan Ghenacia tickets — Moon Club deep house house techno Cirque Du Soul: Welcome To The Circus tickets — Lakota disco drum and bass house trance uk garage Sawmills x afterthought tickets — Sawmills house techno Gorgon City: Enter The Realm tickets — The Prospect Building deep house house"
     },
     {
       "name": "Xmas Gooch DJ Night - Rubba",
       "genres": [
-        "Uncategorised"
+        "Punk"
       ],
       "date": "2026-12-29",
       "venue": "The Canteen",
@@ -159,8 +167,17 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Alternative rock",
+        "Indie",
+        "Rock",
+        "Electronic",
+        "Jazz",
+        "Reggae",
+        "Experimental"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Event information for the Xmas Gooch DJ Night - Rubba gig at The Canteen on Tuesday 29th December. Includes set times, videos of the bands & musicians, flyers and ticket prices. Free entry! DJ Rubba on The Canteen DJ night at The Canteen What's On / Bristol Gigs / The Canteen / Xmas Gooch DJ Night - Rubba Xmas Gooch DJ Night - Rubba --> Tickets & event info A gig held at The Canteen on Tuesday 29th December . The event starts at 21:00 . Free entry! DJ Rubba on The Canteen's decks with reggae, rocksteady, lovers rock, dancehall and dub - all on vinyl! Entry requirements: 18+ Other rock gigs Iceage in Bristol — Thekla punk rock Ishmael Ensemble in Bristol — Bristol Beacon contemporary jazz dub electronic experimental jazz BALTHVS in Bristol — Thekla indie rock psych rock Slate + Support TBC in Bristol — The Louisiana alternative rock indie rock punk rock The Gorillaz Experience in Bristol — Lakota alternative rock electronic rock"
     },
     {
       "name": "Xmas Gooch DJ Night - Paulo Fernandez",
@@ -506,7 +523,7 @@
     {
       "name": "The Singer/Songwriter Sessions",
       "genres": [
-        "Uncategorised"
+        "Indie"
       ],
       "date": "2027-01-04",
       "venue": "The Canteen",
@@ -524,8 +541,15 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Rock",
+        "Folk",
+        "Ambient",
+        "Experimental",
+        "Acoustic"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Event information for the Singer/Songwriter Sessions gig at The Canteen on Monday 4th January. Includes set times, videos of the bands & musicians, flyers and ticket prices. Free entry! The Singer Songwriter Sessions: A cosy night of contemporary folk &amp; singer-songwriter music. Stripped-back acoustic sets, warm atmosphere, and a rotating line up of Bristol-based artists. Curated live music from 8:30pm–10pm Open Mic 10pm-10.30pm Line up to come! What's On / Bristol Gigs / The Canteen / The Singer/Songwriter Sessions The Singer/Songwriter Sessions --> Tickets & event info A gig held at The Canteen on Monday 4th January . The event starts at 21:00 . Free entry! The Singer Songwriter Sessions: A cosy night of contemporary folk & singer-songwriter music. Stripped-back acoustic sets, warm atmosphere, and a rotating line up of Bristol-based artists. Curated live music from 8:30pm–10pm Open Mic 10pm-10.30pm Line up to come! Entry requirements: 18+ Other ambient gigs Hurray for the Riff Raff in Bristol — Bristol Beacon folk folk rock indie rock A Hawk and a Hacksaw in Bristol — Strange Brew experimental folk indie folk Scott Lavene + Support TBC in Bristol — Strange Brew indie rock singer-songwriter spoken word Burns Night Ceilidh Featuring BEARPIT in Bristol — Bristol Beacon folk traditional folk Ex:Re in Bristol — The Trinity Centre indie folk indie rock"
     },
     {
       "name": "Roots, Reggae and Dub Jam",
@@ -546,7 +570,9 @@
       "artists": [
         "Roots, Reggae and Dub Jam"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "House"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Reggae"
@@ -938,7 +964,7 @@
     {
       "name": "Cool Hair Cuts for Boys",
       "genres": [
-        "Uncategorised"
+        "Alternative rock"
       ],
       "date": "2027-01-09",
       "venue": "The Louisiana",
@@ -956,8 +982,18 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Indie",
+        "Rock",
+        "Electronic",
+        "Hip-hop",
+        "Jazz",
+        "Reggae",
+        "Funk",
+        "Experimental"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy Cool Hair Cuts for Boys tickets directly from their Bristol gig promoter for £7.50+65p. Passes valid Saturday 9th January at The Louisiana in Bristol. COOL HAIRCUTS FOR BOYS Cool Haircuts for Boys are a London-based duo, made up of Bexley and Tommy. Together, they create what they call electrotwee, a buzzy sound that smashes it Cellar Door: Cool Hair Cuts for Boys What's On / Bristol Gigs / The Louisiana / Cool Hair Cuts for Boys Cool Hair Cuts for Boys --> Buy tickets A gig held at The Louisiana on Saturday 9th January . The event starts at 20:00 . COOL HAIRCUTS FOR BOYS Cool Haircuts for Boys are a London-based duo, made up of Bexley and Tommy. Together, they create what they call electrotwee, a buzzy sound that smashes it's way through the irony and hedonism of today via theatrical performances and catchy melodies. With support from doefriends “Blending digital dreams and distorted guitars, doefriends is a Bath based noise-pop and indietronica artist. The one doe show is the music/art project of Jess T, talking about complicated and messy feelings while holding on to love and hope. She is currently working on a follow up to her 2024 debut album ‘I WANT TO LOVE AGAIN’.” Entry requirements: 18+ Other experimental pop gigs Mr Fantasy in Bristol — The Trinity Centre funk indie pop pop Ishmael Ensemble in Bristol — Bristol Beacon contemporary jazz dub electronic experimental jazz Lynks + Support TBC in Bristol — Thekla electronic pop lgbtq+ The Gorillaz Experience in Bristol — Lakota alternative rock electronic rock PTS ϟ CYST, Jazz Lambaux & apollo bitrate in Bristol — Rough Trade Bristol alternative hip hop electronic experimental experimental pop hyperpop"
     },
     {
       "name": "Meet Your Feet",
@@ -1845,7 +1881,9 @@
       "artists": [
         "Catfishing the Bottlemen"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Indie"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -1952,7 +1990,7 @@
     {
       "name": "Amalfi",
       "genres": [
-        "Uncategorised"
+        "Punk"
       ],
       "date": "2027-01-17",
       "venue": "Exchange",
@@ -1970,8 +2008,18 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Alternative rock",
+        "Indie",
+        "Rock",
+        "Electronic",
+        "Folk",
+        "Country",
+        "Shoegaze",
+        "Emo"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy Amalfi tickets directly from their Bristol gig promoter for £7+60p. Passes valid Sunday 17th January at Exchange in Bristol. Amalfi With Liizzaarrd + more TBA 7pm doors £7/10 Adv Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email access@exchangebristol.com With Liizzaarrd + more TBA What's On / Bristol Gigs / Exchange / Amalfi Amalfi --> Buy tickets A gig held at Exchange on Sunday 17th January . The event starts at 19:15 . Amalfi With Liizzaarrd + more TBA 7pm doors £7/10 Adv Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email [email protected] Entry requirements: 14+, any under 18s accompanied by an adult Other alternative rock gigs Chuck Prophet in Bristol — Bristol Beacon alternative rock country rock psychedelic rock The Brian Jonestown Massacre in Bristol — Crane - The Prospect Building alternative rock folk rock garage rock psychedelic rock shoegaze Slate + Support TBC in Bristol — The Louisiana alternative rock indie rock punk rock The Gorillaz Experience in Bristol — Lakota alternative rock electronic rock Scene Queen in Bristol — Electric Bristol alternative rock emo pop punk"
     },
     {
       "name": "JUNIOR + Guests",
@@ -2231,7 +2279,7 @@
     {
       "name": "Marcel Lucont’s Whine List",
       "genres": [
-        "Uncategorised"
+        "Experimental"
       ],
       "date": "2027-01-19",
       "venue": "Strange Brew",
@@ -2254,7 +2302,8 @@
       "sourceGenres": [],
       "performerNames": [],
       "otherGenres": [],
-      "genreEtAl": false
+      "genreEtAl": false,
+      "eventDescription": "Buy Marcel Lucont’s Whine List tickets directly from their Bristol event promoter for £16+£1.25. Passes valid Tuesday 19th January at Strange Brew in Bristol. The multi-award-deserving deadpan Frenchman serves up a unique Whine List of the audience’s past gripes, moans and misdemeanours, while also dishing out some of his premier erotic poetry. The show has played to packed audiences all around the world, including Soho Theatre (London), SoHo Playhouse (New York City) and.Malthouse Theatre (Melbourne) Expect louche musings, dry wit and Gallic superior… What's On / Bristol Concerts, Theatre & Dance / Strange Brew / Marcel Lucont’s Whine List Marcel Lucont’s Whine List --> Buy tickets An event held at Strange Brew on Tuesday 19th January . The event starts at 20:00 . The multi-award-deserving deadpan Frenchman serves up a unique Whine List of the audience’s past gripes, moans and misdemeanours, while also dishing out some of his premier erotic poetry. The show has played to packed audiences all around the world, including Soho Theatre (London), SoHo Playhouse (New York City) and.Malthouse Theatre (Melbourne) Expect louche musings, dry wit and Gallic superiority. Winner: Best Comedy Show – Fringe World Awards As seen on Live At The Comedy Store (Comedy Central), Set List (Sky Atlantic), The John Bishop Show (BBC1) and Live At The Electric (BBC3). “Fresh, accessible and hilarious” - The Guardian “Exceptionally dry… superb” - The Times “His elegant, sardonic turns of phrase are an utter joy… superb stuff\" - Time Out “Uniquely funny\" - ★★★★ The Scotsman, Edinburgh Fringe “A masterpiece of timing and improvisation… certainly one of the highlights of this Fringe” - ★★★★ EdFringe Review “Hilarious… Comedy doesn’t get much better than this” N.B. This show will be recorded for the Marcel Lucont’s Whine List podcast (winner: Golden Lobes Awards 2026). • Please arrive at least 30 minutes before showtime if you wish to participate. Useful details about the show; This event is held at Strange Brew ● Doors 19:00 ● Show 20:00-22:00 (including interval) ● Please note that last entry is 20:00 Entry will not be permitted after 20:00pm and tickets will be resold to people waiting on the door ● 18+ only Information about the venue ### Strange Brew Strange Brew is an independent music and arts venue located in Bristol’s city centre. Renowned for its experimental programming and creative spirit, the venue provides a distinctive and contemporary setting for live comedy, music and alternative performances. Location: 10–12 Fairfax Street, Bristol, BS1 3DB. Our chosen fundraising charity, you can add donation at checkout, all money raised in donations is going to our chosen charity TAP for Bristol TAP for Bristol is a charitable initiative dedicated to tackling homelessness across the city. Through contactless donation points and fundraising activities, TAP supports both homelessness prevention and emergency assistance, helping vulnerable individuals access the resources and support they need. The initiative brings together local businesses, charities and the wider Bristol community to make a meaningful and lasting difference to people's lives. Got a question about our venue or your tickets? See our FAQs about The Gaffe Never been to a comedy show before? We’ve got a handy guide for you [ https://www.thebristolcomedyfestival.com/faq ] Entry requirements: 18+ Tickets for similar Bristol events. Milk Poetry Presents: myndstate: deep breath — The Wardrobe Theatre spoken word lgbtq+ lgbtq+ poetry"
     },
     {
       "name": "Mario Bakuna Band perform Getz / Gilberto",
@@ -2301,7 +2350,9 @@
         "Silhouette",
         "supports"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Rock"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Soul",
@@ -2593,7 +2644,7 @@
     {
       "name": "MASH ☻ Leo Alys + Marta-Liisa + Seb Waters",
       "genres": [
-        "Various"
+        "Indie"
       ],
       "date": "2027-01-22",
       "venue": "Strange Brew",
@@ -2613,8 +2664,18 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Rock",
+        "Electronic",
+        "Jazz",
+        "Blues",
+        "Folk",
+        "Reggae",
+        "Ambient",
+        "Experimental"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy MASH ☻ Leo Alys + Marta-Liisa + Seb Waters tickets directly from their Bristol gig promoter for 0p+0p. Passes valid Friday 22nd January at Strange Brew in Bristol. Mash presents a Friday night gig at the Strangest Brew. Warm up for The Bug vs Ghost Dubs, cure ur Blues. Leo Alys Leo Alys is a musician &amp; sound designer composing entirely with an extensive library of sounds all synthesised by hand. Her live sets draw heavily from indeterminacy &amp; improvised musics within computer music, often encouraging audience members to disrupt the show or employi… What's On / Bristol Gigs / Strange Brew / MASH ☻ Leo Alys + Marta-Liisa + Seb Waters MASH ☻ Leo Alys + Marta-Liisa + Seb Waters --> Buy tickets A gig held at Strange Brew on Friday 22nd January . The event starts at 19:00 . Mash presents a Friday night gig at the Strangest Brew. Warm up for The Bug vs Ghost Dubs, cure ur Blues. Leo Alys Leo Alys is a musician & sound designer composing entirely with an extensive library of sounds all synthesised by hand. Her live sets draw heavily from indeterminacy & improvised musics within computer music, often encouraging audience members to disrupt the show or employing rappers to join the set at random points. This show will feature a variety of guest collaborations and a completely new selection of sounds. Marta-Liisa Marta-Liisa is an Estonian musician based in Berlin. With a background in contemporary music composition, she now weaves more personal soundscapes of field recordings and lo-fi sounds from which songs occasionally emerge. Somewhere between experimental, folk and ambient music, Marta-Liisa’s songs allow space for sonic and lyrical exploration. Seb Waters Seb Waters is a multi-instrumentalist, producer and performer with an interest in storytelling and worldbuilding. Their live gigs are eclectic. Babealicious sometimes makes an appearance, along with other friends, collaborators and band members. Their latest EP ‘Glamlin’ is a peek into the world inhabited by an autobiographical glamorous gremlin. FF0: Cindy Lee, Robert Ashley, Marina Herlop, Mark Fell, Broadcast, Laurel Halo, Linda Perhacs Entry requirements: 14+, any under 18s accompanied by 21+ adult 1:1 ratio Other hyperpop gigs Hurray for the Riff Raff in Bristol — Bristol Beacon folk folk rock indie rock A Hawk and a Hacksaw in Bristol — Strange Brew experimental folk indie folk Ishmael Ensemble in Bristol — Bristol Beacon contemporary jazz dub electronic experimental jazz Burns Night Ceilidh Featuring BEARPIT in Bristol — Bristol Beacon folk traditional folk Lynks + Support TBC in Bristol — Thekla electronic pop lgbtq+"
     },
     {
       "name": "The Bug vs Ghost Dubs, i-sha, lifeisfeedback vs Monika Badly & CGC",
@@ -3013,13 +3074,17 @@
       "artists": [
         "Rahul Suntah"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Metal"
+      ],
       "performerNames": [
         "Rahul Suntah"
       ],
       "otherGenres": [
         "Rock",
-        "Drum and bass"
+        "Drum and bass",
+        "Latin",
+        "Emo"
       ],
       "genreEtAl": true,
       "eventDescription": "width=device-width\" data-next-head=\"\"/> Bristol Gigs & Concerts - Upcoming Live Music <meta content= Gigs and live music in Bristol: Bristol Gigs, Bristol gig guide, Club Nights, Theatre and more. Buy your tickets from an official outlet. Mosh Spice is the world's first metal tribute to the Spice Girls, a high energy mashup of pop anthems and headbanging metal attitude. SCIENTIST performs 'Scientists Rids The World Of The Evil Curse of The Vampires' 𝗞𝗲𝗲𝗻𝗼 & 𝗩𝗶𝗯𝗿𝗲 𝗦𝘁𝗿𝗶𝗻𝗴𝘀 bring LIVE Drum & Bass featuring Grand Piano + String Quartet to the iconic Lantern Hall. [standing event] Chris Helme (The Seahorses) brings an evening of solo cuts and Seahorses classics to The Louisiana - always a great evening. An immersive live tribute experience to one of the most innovative bands of all time. Signs of The Swarm at The Fleece, Bristol Slamming brutal death metal quartet PeelingFlesh go full throttle into business this Spring when they stop off in Bristol Definitely Oasis the world's best Oasis tribute are bringing their sell out Live show to back to Bristol and will perform all Oasis hits & B Sides 4am Kru bring the From The Ground Up Tour to Electric, Bristol on Saturday, 13th March 2027! Loveletter live w/support from Monochrome & Formaldehyde Fred Wesley & The New J.B.'s are back to celebrate the 50th anniversary of the leegendary 'A Blow For Me, A Toot To You' Welsh Awen Rock band 'Holy Coves' return to the tour circuit for their brand new album 'Hiraeth' full band rock tour. Next Summer for the first time in 10 years, Two Door Cinema Club return to Bristol! Thousands already secured their place. Tickets live now!! McFly live on the Clifton Downs, Bristol - Thursday 5 August 2027. First Bristol show in four years. All tickets sold out, join the waitlist. As heard on BBC Radio 1 and Kerrang! Radio, downcast is an emo four-piece from the United Kingdom. Fat Freddy's Drop's biggest solo headline Bristol show to date next Summer! Presale sold out! Remaining tickets now live - thousands locked in. Obie Trice comes to Bristol for the first time live at Lost Horizon! The UK's #1 Amy Winehouse Tribute - Live In Bristol for one unmissable night only. Sambroso Noda's 7-piece all star Cuban band come to Strange Brew for a night of traditional Latin music. One of the defining voices of Jamaica's new generation, the Grammy-nominated Lila Iké has announced her first-ever UK headline tour Geestar Empire presents Original Koffee Live in Concert at O2 Academy Bristol on Thursday 11th March 2027"
@@ -3043,7 +3108,9 @@
       "artists": [
         "Chrom"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Electronic"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -3093,10 +3160,14 @@
       "artists": [
         "Ambient Transmissions"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Electronic"
+      ],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false,
+      "otherGenres": [
+        "Ambient"
+      ],
+      "genreEtAl": true,
       "eventDescription": "Event information for the Ambient Transmissions gig at The Canteen on Sunday 24th January. Includes set times, videos of the bands & musicians, flyers and ticket prices. Free entry! STEVE DAVIS (snooker ace, modular synth explorer) and VEL ILIC (Electronic Sound) return for another DJ set of ambient and downtempo music from the outer reaches. Expect haunted frequencies, atmospheric electronics, hypnotic drones, radiophonic echoes, cosmic signals, slow-motion grooves, subtle beats, sonic esoterica and strange vibrations. Turn on, tune in, zone out. STEVE DAVIS [SNOOKER LEGEND] AND VEL ILIC [ELECTRONIC SOUND] PRESENT A NIGHT OF AMBIENT TRANSMISSIONS"
     },
     {
@@ -3222,13 +3293,20 @@
         "Post-punk"
       ],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Punk",
+        "Indie",
+        "Rock",
+        "Hip-hop",
+        "Shoegaze"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "A music charity, renowned venue and award-winning music education hub. We're here to help make space for music every day, with everyone. A music charity, renowned venue and award-winning music education hub. We&#039;re here to help make space for music every day, with everyone. Skip to main content Menu Close Account Login Basket 0 £ 0.00 Search Explore Mon 25 Jan 2027 19:45 The Psychedelic Furs + The Jesus & Mary Chain Beacon Hall General sale opens in Members priority booking opens in Days Hours Mins Secs Access priority booking Buy Membership Already a member? Login Book Tickets Limited availability £51.30 Incl. booking fee Close Access priority booking… Get unique deals , great benefits and priority booking on your favourite shows, and support music in the city. Bristol Beacon Memberships are £45 a year and include these benefits . Buy Membership Already a member? Login Membership added to basket Error adding membership, please visit the membership page to add your membership Navigate this page Jump To: Watch & listen About the venue Getting here Book Tickets Limited availability Two defining forces of alternative music, The Jesus & Mary Chain and The Psychedelic Furs, join forces for a co-headline show at Bristol Beacon. Formed by brothers Jim and William Reid in 1983, The Jesus & Mary Chain helped shape the sound of shoegaze with their feedback-heavy, melodic take on rock, from landmark debut Psychocandy to 2024’s Top 10 album Glasgow Eyes . The Psychedelic Furs emerged from the late-’70s punk and art-rock scene, fronted by Richard Butler’s unmistakable vocals and known for classics including Pretty in Pink. Two influential bands, one night of post-punk, noise and melody. Presented by AEG Format: Standing in stalls, reserved seating in tiers Age: 14+ (Under 18s to be accompanied by an adult) Performance times Bars open: 18.45 Doors: 19.00 Start: 19.45 All timings are approximate and subject to change The Jesus and Mary Chain an extraordinary band The Guardian The Psychedelic Furs The most delightful of surprises Pitchfork About Beacon Hall Our flagship venue at Bristol Beacon Seating plans Seating plans Beacon Hall has three levels that can be used in a seated or standing format. View seating plans, auditorium entrances and exits and accessible viewing areas. More info Venue information Venue information Take a closer look at our beautifully restored venue, see what’s on and view detailed information about the performance space. More info The venue Beacon Hall at Bristol Beacon Getting to the venue Location: Beacon Hall is located within Bristol Beacon. Head to Level 1 and follow signs to find the auditorium. Address: Bristol Beacon, Trenchard Street, Bristol, BS1 5AR Bicycle Bicycle racks can be found in front of the main entrance on Trenchard Street, Colston Street, and on the city centre promenade. Find your nearest cycle routes using Cycle Planner . Car parking Trenchard Street multi-storey car park is 200m away, directly behind Bristol Beacon. Bristol Clean Air Zone Bristol Beacon is inside the Bristol Clean Air Zone. Check if your vehicle will be charged and how much you’ll have to pay. Bus Most bus services stop in and around the city centre promenade, 250m from Bristol Beacon. View detailed travel information Access Mobility Spaces for wheelchair users are in: row S in the centre of the rear Stalls (10 spaces) row Z in the left and right wings at the back of Lower Tier (4 spaces, 2 on each side), row Z on the right only at the back of Upper Tier (2 spaces) Assistance Dogs Assistance dogs and emotional support animals are allowed in the performance space. Seats in row F are most suitable. If you prefer, you can leave your animal with a member of staff during the performance. Hearing Facility A Sennheiser MobileConnect assistive listening system is installed in the venue. Download the free App and use your own mobile device and headphones to listen to the performance. (Devices are available on request.) View detailed access information Eat & Drink Eat & Drink We’ve got plenty of places for you to relax and refill. From coffee and cake, to delicious sharing boards, to full menus. View places to eat & drink You may also like Event Ticket Coverage Protect yourself against unforeseen circumstances with Booking Protect and get a full refund if you’re unable to attend. Find out more (9 events) Platform & Platform Ensemble: Music Sessions for Disabled Adults Fridays in term-time Community Rock and Pop Platform & Platform Ensemble: Music Sessions for Disabled Adults Beacon Music Centre Sign up More info Info The Classic Rock Show 2027 Wed 13 Jan 2027 19:30 Rock and Pop The Classic Rock Show 2027 Beacon Hall Book Tickets Limited availability More info Info Open Mic Showcase Sat 16 Jan 2027 19:00 Hip hop R&B Rap Rock and Pop Big Team Open Mic Showcase Plus Special Guest Addi P Weston Stage Book Tickets Limited availability More info Info Getdown Services Sat 16 Jan–Sun 17 Jan 2027 Alternative Indie Rock a"
     },
     {
       "name": "Slap Rash",
       "genres": [
-        "Uncategorised"
+        "Hardcore"
       ],
       "date": "2027-01-25",
       "venue": "Exchange",
@@ -3246,8 +3324,17 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Punk",
+        "Post-punk",
+        "Metal",
+        "Alternative rock",
+        "Indie",
+        "Rock",
+        "Experimental"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy Slap Rash tickets directly from their Bristol gig promoter for £12+90p. Passes valid Monday 25th January at Exchange in Bristol. JOY. Present Slap Rash + support £12 Adv 7pm doors Made up of siblings Amelia (Drums/Vocals) and Huw Lloyd (Bass), and citing influences METZ, 7 Year Bitch, Lightning Bolt and TOOL, the duo sustain their deft uncompromising and experimental blend of punk and hardcore on their latest single Chokeheld, where cannoning riffs explode and splutter via doom-laden intros and a jazzed-up leftfield, syn… Deft uncompromising and experimental blend of punk and hardcore What's On / Bristol Gigs / Exchange / Slap Rash Slap Rash --> Buy tickets A gig held at Exchange on Monday 25th January . The event starts at 19:15 . JOY. Present Slap Rash + support £12 Adv 7pm doors Made up of siblings Amelia (Drums/Vocals) and Huw Lloyd (Bass), and citing influences METZ, 7 Year Bitch, Lightning Bolt and TOOL, the duo sustain their deft uncompromising and experimental blend of punk and hardcore on their latest single Chokeheld , where cannoning riffs explode and splutter via doom-laden intros and a jazzed-up leftfield, synth-wrangling breakdowns. An incessant live fixture too, the duo have toured the UK with Mandy, Indiana, sold out Manchester’s White Hotel (250 Cap), opening all the while for various like-minded noisemongers - DITZ, The Psychotic Monks, Maruja, Show Me The Body and Humour, and performed at Manchester Psych Fest two years running. “Please go see SLAP RASH live... their songs are so full of energy, but it takes it to another level seeing the duo performing live. Recommended highly” Nathan Shepherd (BBC Radio 6Music) Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email [email protected] Entry requirements: 14+, any under 18s accompanied by an adult Other doom metal gigs Iceage in Bristol — Thekla punk rock Split Dogs in Bristol — Thekla punk rock-and-roll PISS in Bristol — Electric Bristol noise rock post-hardcore post-punk punk hardcore-punk Slate + Support TBC in Bristol — The Louisiana alternative rock indie rock punk rock Ritual Union 2027 in Bristol — Various alternative rock post-punk punk rock pop"
     },
     {
       "name": "Foli - Bristol Djembe Players",
@@ -3300,8 +3387,13 @@
         "Soul"
       ],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Indie",
+        "Rock",
+        "Hip-hop"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "A music charity, renowned venue and award-winning music education hub. We're here to help make space for music every day, with everyone. A music charity, renowned venue and award-winning music education hub. We&#039;re here to help make space for music every day, with everyone. Skip to main content Menu Close Account Login Basket 0 £ 0.00 Search Explore Tue 26 Jan 2027 19:00 Celebrating 15 Years of ‘Our Version of Events’ Emeli Sande Beacon Hall General sale opens in Members priority booking opens in Days Hours Mins Secs Access priority booking Buy Membership Already a member? Login Book Tickets Limited availability £42.75 - £153.90 Incl. booking fee Close Access priority booking… Get unique deals , great benefits and priority booking on your favourite shows, and support music in the city. Bristol Beacon Memberships are £45 a year and include these benefits . Buy Membership Already a member? Login Membership added to basket Error adding membership, please visit the membership page to add your membership Navigate this page Jump To: Watch & listen About the venue Getting here Book Tickets Limited availability Emeli Sandé comes to Bristol Beacon to celebrate 15 years of her landmark debut album, Our Version of Events. The multi-platinum record became one of the defining albums of the 2010s, packed with huge songs including Next to Me, Read All About It (Pt. III) and Clown . For this special tour, Sandé will perform the album in full alongside greatest hits from across her remarkable career. Expect soaring vocals, powerful songwriting and the emotional intensity that has made her one of Britain’s most acclaimed singer-songwriters. With four BRIT Awards , an MBE and millions of records sold worldwide, this is a chance to hear a truly iconic voice live at Bristol Beacon. Presented by SJM Concerts Format: Reserved seating Age: Under 14s to be accompanied by an adult Performance times Doors: 19.00 All timings are approximate and subject to change Emeli Sandé’s vocal prowess is truly immaculate! Album of the Year About Lantern Hall Bristol’s home of dazzling new music Seating plans Seating plans Lantern Hall is a performance space with a flat floor that can be used in a seated or standing format. To find out more detail about our seating plans, auditorium entrances and exits and accessible viewing areas, view our seating plan page. More info Venue information Venue information Take a closer look at our beautifully restored venue, see what’s on and view detailed information about the performance space. More info The venue Lantern Hall at Bristol Beacon Getting to the venue Location: Lantern Hall is located within Bristol Beacon. Head to Level 1 and follow signs to find the auditorium. Address: Bristol Beacon, Trenchard Street, Bristol, BS1 5AR Bicycle Bicycle racks can be found in front of the main entrance on Trenchard Street, Colston Street, and on the city centre promenade. Find your nearest cycle routes using Cycle Planner . Car parking Trenchard Street multi-storey car park is 200m away, directly behind Bristol Beacon. Bristol Clean Air Zone Bristol Beacon is inside the Bristol Clean Air Zone. Check if your vehicle will be charged and how much you’ll have to pay. Bus Most bus services stop in and around the city centre promenade, 250m from Bristol Beacon. View detailed travel information Access Mobility Spaces for wheelchair users are available within the first 10 rows on the flat floor of the Hall. Assistance Dogs Assistance dogs and emotional support animals are allowed in the performance space. Seats in rows AA-J on the flat floor are most suitable. If you prefer, you can leave your animal with a member of staff during the performance. Hearing Facility A Sennheiser MobileConnect assistive listening system is installed in the venue. Download the free App and use your own mobile device and headphones to listen to the performance. (Devices are available on request.) View detailed access information Eat & Drink Eat & Drink We’ve got plenty of places for you to relax and refill. From coffee and cake, to delicious sharing boards, to full menus. View places to eat & drink You may also like Event Ticket Coverage Protect yourself against unforeseen circumstances with Booking Protect and get a full refund if you’re unable to attend. Find out more (9 events) Platform & Platform Ensemble: Music Sessions for Disabled Adults Fridays in term-time Community Rock and Pop Platform & Platform Ensemble: Music Sessions for Disabled Adults Beacon Music Centre Sign up More info Info The Classic Rock Show 2027 Wed 13 Jan 2027 19:30 Rock and Pop The Classic Rock Show 2027 Beacon Hall Book Tickets Limited availability More info Info Open Mic Showcase Sat 16 Jan 2027 19:00 Hip hop R&B Rap Rock and Pop Big Team Open Mic Showcase Plus Special Guest Addi P Weston Stage Book Tickets Limited availability More info Info Getdown Services Sat 16 Jan–Sun 17 Jan 2027 Alternative Indie Rock and Pop Getdown Services Plus support TBC Beacon Hall So"
     },
     {
       "name": "OK Ewan",
@@ -13118,7 +13210,7 @@
       "comedy rock"
     ]
   },
-  "refreshedAt": "2026-12-22T20:09:25.259421+00:00",
+  "refreshedAt": "2026-12-22T20:11:54.118901+00:00",
   "sourcesChecked": 20,
   "sourcesFailed": 3,
   "sourceErrors": [
