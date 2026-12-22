@@ -130,7 +130,7 @@
     {
       "name": "Winter Whine 9: Handstand Papi B2B Yusuf Suave",
       "genres": [
-        "Afrobeat"
+        "Dancehall"
       ],
       "date": "2026-12-27",
       "venue": "Strange Brew",
@@ -152,6 +152,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
+        "Afrobeat",
         "Techno"
       ],
       "genreEtAl": true,
@@ -163,7 +164,7 @@
     {
       "name": "Xmas Gooch DJ Night - Rubba",
       "genres": [
-        "Rock"
+        "Reggae"
       ],
       "date": "2026-12-29",
       "venue": "The Canteen",
@@ -184,7 +185,8 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Reggae",
+        "Dancehall",
+        "Dub",
         "Punk"
       ],
       "genreEtAl": true,
@@ -352,6 +354,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
+        "Dancehall",
         "Soul",
         "Funk",
         "Latin",
@@ -512,6 +515,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
+        "Dancehall",
         "Soul",
         "Funk",
         "Afrobeat",
@@ -1066,7 +1070,7 @@
         "Indie",
         "Electronic",
         "Jazz",
-        "Reggae",
+        "Dub",
         "Soul",
         "Funk",
         "Experimental"
@@ -1216,7 +1220,7 @@
         "Electronic",
         "Hip-hop",
         "Jazz",
-        "Reggae",
+        "Dub",
         "Funk",
         "Experimental"
       ],
@@ -3024,7 +3028,7 @@
         "Jazz",
         "Blues",
         "Folk",
-        "Reggae",
+        "Dub",
         "Ambient",
         "Experimental"
       ],
@@ -8066,6 +8070,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
+        "Dub",
         "Jazz"
       ],
       "genreEtAl": true,
@@ -8604,6 +8609,38 @@
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
       "eventDescriptionAttempts": 1
+    },
+    {
+      "name": "Slapin' South! - Get Your March On!",
+      "artists": [
+        "Slapin' South! - Get Your March On!"
+      ],
+      "performerNames": [],
+      "sourceGenres": [],
+      "genres": [
+        "Uncategorised"
+      ],
+      "date": "2027-03-06",
+      "venue": "After Dark Bristol",
+      "tickets": "£10.00",
+      "url": "https://www.skiddle.com/whats-on/Bristol/After-Dark-Bristol/Slapin-South---Get-Your-March-On/43238462/",
+      "eventPages": [
+        {
+          "url": "https://www.skiddle.com/whats-on/Bristol/After-Dark-Bristol/Slapin-South---Get-Your-March-On/43238462/",
+          "type": "ticket"
+        },
+        {
+          "url": "https://www.skiddle.com/gigs/Bristol-/",
+          "type": "ticket"
+        }
+      ],
+      "status": "",
+      "eventDescriptionAttempts": 1,
+      "eventDescription": "",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 4,
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "CLATTERS FEST '27",
@@ -14322,6 +14359,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
+        "Dub",
         "Jazz"
       ],
       "genreEtAl": true,
@@ -14671,13 +14709,12 @@
       "comedy rock"
     ]
   },
-  "refreshedAt": "2026-12-22T21:15:13.450948+00:00",
-  "sourcesChecked": 20,
-  "sourcesFailed": 4,
+  "refreshedAt": "2026-12-22T21:17:38.825956+00:00",
+  "sourcesChecked": 21,
+  "sourcesFailed": 3,
   "sourceErrors": [
     "https://www.theklabristol.co.uk/live/: HTTP Error 403: Forbidden",
     "https://www.ticketmaster.co.uk/venue/254650: HTTP Error 403: Forbidden",
-    "https://www.visitbristol.info/whats-on/: HTTP Error 403: Forbidden",
     "https://thefleece.co.uk/whats-on/gigs/: HTTP Error 403: Forbidden"
   ]
 }
