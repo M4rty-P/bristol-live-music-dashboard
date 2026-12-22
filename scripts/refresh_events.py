@@ -228,20 +228,20 @@ def headfirst_events(page, source_url):
     parser.feed(page)
     body = parser.text()
     results, seen = [], set()
-    date_re = re.compile(r"(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)?\\s*(\\d{1,2})(?:st|nd|rd|th)?\\s+(January|February|March|April|May|June|July|August|September|October|November|December)", re.I)
+    date_re = re.compile(r"(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)?\s*(\d{1,2})(?:st|nd|rd|th)?\s+(January|February|March|April|May|June|July|August|September|October|November|December)", re.I)
     for link in parser.links:
         href = link.get("href", "")
         parsed = urllib.parse.urlparse(href)
         if parsed.netloc.lower().removeprefix("www.") != "headfirstbristol.co.uk" or not parsed.path.startswith("/whats-on/"):
             continue
-        if not re.search(r"-\\d{5,}/?$", parsed.path):
+        if not re.search(r"-\d{5,}/?$", parsed.path):
             continue
-        title = re.sub(r"\\s+in Bristol Tickets?$", "", " ".join(link.get("text", "").split()), flags=re.I).strip()
+        title = re.sub(r"\s+in Bristol Tickets?$", "", " ".join(link.get("text", "").split()), flags=re.I).strip()
         if not title or title.casefold() in seen:
             continue
         before = body[:link.get("start", 0)]
         date_matches = list(date_re.finditer(before[-900:]))
-        venue_matches = list(re.finditer(r"—\\s*([^\\n]+)", before[-500:]))
+        venue_matches = list(re.finditer(r"—\s*([^\n]+)", before[-500:]))
         if not date_matches or not venue_matches:
             continue
         dm = date_matches[-1]
