@@ -210,14 +210,14 @@
       "status": ""
     },
     {
-      "name": "Slow Fashion Social - Visible Mending",
+      "name": "Sunday Sessions Live Bristol",
       "genres": [
         "Live music"
       ],
       "date": "2027-01-03",
       "venue": "The Canteen",
-      "tickets": "£8.65",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sun-3-jan-slow-fashion-social-visible-mending-169230",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sun-3-jan-sunday-sessions-live-bristol-168565",
       "status": ""
     },
     {
@@ -4314,17 +4314,6 @@
       "status": ""
     },
     {
-      "name": "Heavy Metal Yoga Retreat",
-      "genres": [
-        "Live music"
-      ],
-      "date": "2027-04-03",
-      "venue": "Exchange",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-3-apr-heavy-metal-yoga-retreat-168901",
-      "status": ""
-    },
-    {
       "name": "downcast - Exchange Basement, Bristol",
       "genres": [
         "Live music"
@@ -5442,7 +5431,7 @@
         "Festival"
       ],
       "date": "2027-05-29",
-      "venue": "Various Bristol venues",
+      "venue": "Various venues",
       "tickets": "General sale listed from £35 plus booking fees; 14+ (check venue rules)",
       "url": "https://www.visitbristol.info/whats-on/dot-to-dot-festival-2027-bristol-2027-05-29",
       "status": "MISSED"
@@ -5832,7 +5821,7 @@
       "status": ""
     }
   ],
-  "refreshedAt": "2026-12-22T18:20:09.235718+00:00",
+  "refreshedAt": "2026-12-22T18:21:07.015640+00:00",
   "sourcesChecked": 20,
   "sourcesFailed": 3,
   "sourceErrors": [
