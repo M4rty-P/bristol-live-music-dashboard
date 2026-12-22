@@ -258,8 +258,8 @@ def headfirst_events(page, source_url):
             continue
         if not re.search(r"-\d{5,}/?$", parsed.path):
             continue
-        title = re.sub(r"\s+in Bristol Tickets?$", "", " ".join(link.get("text", "").split()), flags=re.I).strip()
-        if not title or title.casefold() in seen:
+        title = re.sub(r"(?:\s+in Bristol)?\s+Tickets?$", "", " ".join(link.get("text", "").split()), flags=re.I).strip()
+        if not title:
             continue
         before = body[:link.get("start", 0)]
         date_matches = list(date_re.finditer(before[-900:]))
@@ -287,11 +287,19 @@ def headfirst_events(page, source_url):
             event_date = dt.date(year + 1, month, int(day))
         if not venue or OUTSIDE.search(venue):
             continue
-        key = (title_key(title), event_date.isoformat(), title_key(venue))
+        after = body[link.get("end", link.get("start", 0)):link.get("end", link.get("start", 0)) + 260]
+        tag_match = re.search(r"—\\s*[^\\n]+\\n+([^\\n]+)", after)
+        tag_line = tag_match.group(1).casefold() if tag_match else ""
+        music_tags = re.search(r"\\b(rock|indie|pop|folk|jazz|metal|punk|blues|reggae|soul|funk|electronic|techno|house|disco|drum and bass|dnb|hip hop|rap|ska|world|afrobeat|ambient|country|classical|opera|singer-songwriter|r&b|gospel|dub|ska|grime|garage|psych|shoegaze|post-punk|hardcore|latin|salsa|cumbia|brass|bluegrass)\\b", tag_line)
+        non_music = re.search(r"\\b(comedy|theatre|theater|stand-up|poetry|workshops?|classes|yoga|film|talks?|discussion|art fair|visual art|markets?|exhibition)\\b", tag_line)
+        if non_music and not music_tags:
+            continue
+        genres = [x for x in re.split(r"\\s+", tag_line) if x][:6] or ["Live music"]
+        key = (artist_key(title), event_date.isoformat(), title_key(venue))
         if key in seen:
             continue
         seen.add(key)
-        results.append({"name": title, "genres": ["Live music"], "date": event_date.isoformat(),
+        results.append({"name": title, "genres": genres, "date": event_date.isoformat(),
                         "venue": venue, "tickets": "Not announced", "url": href, "status": ""})
     return results
 def seed_events():
@@ -415,6 +423,11 @@ def main():
         if date.isoformat() < TODAY or not event.get("name") or not event.get("venue") or not event.get("url"):
             continue
         event["venue"] = canonical_venue(event["venue"])
+        parsed_url = urllib.parse.urlparse(str(event.get("url") or ""))
+        if parsed_url.netloc.lower().removeprefix("www.") == "headfirstbristol.co.uk":
+            parts = parsed_url.path.strip("/").split("/")
+            if len(parts) >= 3 and parts[0] == "whats-on":
+                event["venue"] = headfirst_venue_name(parts[1])
         key = (artist_key(event["name"]), event["date"], title_key(event["venue"]))
         similar_key = next((k for k in merged
             if k[1] == key[1] and k[2] == key[2]
