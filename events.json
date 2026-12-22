@@ -51,7 +51,7 @@
     {
       "name": "Marcus James in Bristol",
       "genres": [
-        "Uncategorised"
+        "Electronic"
       ],
       "date": "2026-12-22",
       "venue": "The Louisiana",
@@ -69,8 +69,11 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Alternative electronic",
+        "Jazz"
+      ],
+      "genreEtAl": true
     },
     {
       "name": "Punk Rock Stars in Their Eyes in Bristol",
@@ -2102,7 +2105,7 @@
     {
       "name": "Le Vent du Nord",
       "genres": [
-        "Folk"
+        "folk"
       ],
       "date": "2027-01-19",
       "venue": "Bristol Beacon",
@@ -2122,8 +2125,10 @@
         "Folk"
       ],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "néo-trad"
+      ],
+      "genreEtAl": true
     },
     {
       "name": "Beatallica in Bristol",
@@ -2952,10 +2957,12 @@
         }
       ],
       "artists": [
-        "RAHUL SUNTAH: Piano Fantasia"
+        "Rahul Suntah"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Rahul Suntah"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -4560,7 +4567,7 @@
     {
       "name": "Sambroso All Stars: The Buena Vista - Bristol",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-02-05",
       "venue": "Strange Brew",
@@ -4578,10 +4585,14 @@
         }
       ],
       "artists": [
-        "Sambroso All Stars: The Buena Vista - Bristol"
+        "Sambroso All Stars",
+        "sambrososambroso"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Sambroso All Stars",
+        "sambrososambroso"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -4770,7 +4781,9 @@
       "sourceGenres": [
         "Tribute"
       ],
-      "performerNames": [],
+      "performerNames": [
+        "Definitely Oasis"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -5335,10 +5348,12 @@
         }
       ],
       "artists": [
-        "Holy Coves Spring Tour 2027 - Bristol"
+        "Holy Coves"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Holy Coves"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -5650,10 +5665,12 @@
         }
       ],
       "artists": [
-        "Obie Trice Live At Lost Horizon!"
+        "Obie Trice"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Obie Trice"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -6046,7 +6063,7 @@
     {
       "name": "Bexblu & Paul Stephan World Tour - Bristol",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-02-19",
       "venue": "Strange Brew",
@@ -6064,10 +6081,14 @@
         }
       ],
       "artists": [
-        "Bexblu & Paul Stephan World Tour - Bristol"
+        "BexBlu",
+        "Paul Stephan"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "BexBlu",
+        "Paul Stephan"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -6319,11 +6340,16 @@
         }
       ],
       "artists": [
-        "Keeno LIVE ft. Vibre Strings",
-        "Bristol Beacon"
+        "Vibre Strings",
+        "Vio.let",
+        "Keeno"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Vibre Strings",
+        "Vio.let",
+        "Keeno"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -7898,7 +7924,7 @@
     {
       "name": "PeelingFlesh",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-03-10",
       "venue": "The Prospect Building",
@@ -7916,10 +7942,16 @@
         }
       ],
       "artists": [
-        "PeelingFlesh"
+        "Corpse Pile",
+        "Snuffed On Sight",
+        "Peelingflesh"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Corpse Pile",
+        "Snuffed On Sight",
+        "Peelingflesh"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -7968,10 +8000,12 @@
         }
       ],
       "artists": [
-        "Original Koffee Live in Concert"
+        "Original Koffee"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Original Koffee"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -8142,10 +8176,12 @@
         }
       ],
       "artists": [
-        "Chris Helme (The Seahorses)"
+        "Chris Helme"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Chris Helme"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -8220,10 +8256,12 @@
         }
       ],
       "artists": [
-        "4am Kru From The Ground Up Tour"
+        "4am Kru"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "4am Kru"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -9625,10 +9663,12 @@
         }
       ],
       "artists": [
-        "downcast - Exchange Basement, Bristol"
+        "Downcast"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Downcast"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -9899,10 +9939,12 @@
         }
       ],
       "artists": [
-        "Mosh Spice (Spice Girls Metal Tribute) - Exchange, Bristol"
+        "Mosh Spice"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Mosh Spice"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -10026,7 +10068,9 @@
         "Lila Ike"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Lila Ike"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -11404,10 +11448,12 @@
         }
       ],
       "artists": [
-        "Fred Wesley and the New JB's"
+        "Fred Wesley"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Fred Wesley"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -12150,13 +12196,14 @@
         }
       ],
       "artists": [
-        "Culture & Cedric Myton",
-        "Sun 6th June",
-        "The Fleece",
-        "Bristol"
+        "The Congos",
+        "Culture"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "The Congos",
+        "Culture"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -12457,12 +12504,14 @@
         }
       ],
       "artists": [
-        "Fat Freddy's Drop",
-        "more [LIVE] on Bristol Amphitheatre",
-        "Siren"
+        "Fat Freddys Drop",
+        "FAT FREDDY'S DROP"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Fat Freddys Drop",
+        "FAT FREDDY'S DROP"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -12487,18 +12536,21 @@
         }
       ],
       "artists": [
-        "Two Door Cinema Club [LIVE] on Bristol Amphitheatre",
-        "Siren"
+        "Two Door Cinema Club",
+        "Biig Piig"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Two Door Cinema Club",
+        "Biig Piig"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
     {
       "name": "McFly - Clifton Downs, Bristol | Sold out - Join waitlist",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-08-05",
       "venue": "Clifton Downs",
@@ -12516,11 +12568,12 @@
         }
       ],
       "artists": [
-        "McFly - Clifton Downs, Bristol",
-        "Sold out - Join waitlist"
+        "McFly"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "McFly"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -12545,11 +12598,16 @@
         }
       ],
       "artists": [
-        "Nile Rodgers & CHIC",
-        "Special Guest Folamour"
+        "Nile Rodgers & Chic",
+        "Folamour",
+        "Nile Rodgers"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Nile Rodgers & Chic",
+        "Folamour",
+        "Nile Rodgers"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -12630,7 +12688,7 @@
     {
       "name": "Absolute Amy / Legacy Tour",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-08-29",
       "venue": "Lakota",
@@ -12652,11 +12710,12 @@
         }
       ],
       "artists": [
-        "Absolute Amy",
-        "Legacy Tour"
+        "Absolute Amy"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Absolute Amy"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -12961,9 +13020,18 @@
       "electronic",
       "electronica",
       "pop"
+    ],
+    "marcusjames": [
+      "Electronic",
+      "Alternative electronic",
+      "Jazz"
+    ],
+    "leventdunord": [
+      "folk",
+      "néo-trad"
     ]
   },
-  "refreshedAt": "2026-12-22T19:22:58.625161+00:00",
+  "refreshedAt": "2026-12-22T19:37:44.689025+00:00",
   "sourcesChecked": 20,
   "sourcesFailed": 3,
   "sourceErrors": [
