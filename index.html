@@ -1605,10 +1605,44 @@
         priceMin = $('priceMin'),
         priceMax = $('priceMax'),
         includeUnpriced = $('includeUnpriced');
-      const eventPrice = e => {
-        const m = e.tickets.match(/£([\d,]+(?:\.\d{1,2})?)/);
-        return m ? Number(m[1].replace(/,/g, '')) : null;
-      };
+      const eventPrices = e =>
+        [...String(e.tickets || '').matchAll(/£\s*([\d,]+(?:\.\d{1,2})?)/g)]
+          .map(match => Number(match[1].replace(/,/g, '')))
+          .filter(Number.isFinite);
+      const formatPrice = value =>
+        '£' + Number(value).toLocaleString('en-GB', { maximumFractionDigits: 2 });
+      let priceBoundsInitialized = false;
+      function updatePriceBounds() {
+        const prices = data.flatMap(eventPrices).sort((a, b) => a - b);
+        if (!prices.length) {
+          priceMin.disabled = true;
+          priceMax.disabled = true;
+          priceMin.min = priceMax.min = '0';
+          priceMin.max = priceMax.max = '1';
+          priceMin.value = '0';
+          priceMax.value = '1';
+          $('priceMinText').textContent = 'No prices';
+          $('priceMaxText').textContent = 'No prices';
+          priceBoundsInitialized = true;
+          return;
+        }
+        const minimum = prices[0];
+        const maximum = prices[prices.length - 1];
+        const oldMin = Number(priceMin.value);
+        const oldMax = Number(priceMax.value);
+        const useFullRange = !priceBoundsInitialized ||
+          (oldMin === 0 && oldMax === 200);
+        [priceMin, priceMax].forEach(input => {
+          input.disabled = false;
+          input.min = String(minimum);
+          input.max = String(maximum);
+          input.step = '0.01';
+        });
+        priceMin.value = String(useFullRange ? minimum : Math.max(minimum, Math.min(maximum, oldMin)));
+        priceMax.value = String(useFullRange ? maximum : Math.max(minimum, Math.min(maximum, oldMax)));
+        if (Number(priceMin.value) > Number(priceMax.value)) priceMin.value = priceMax.value;
+        priceBoundsInitialized = true;
+      }
       let genres = [];
       let venues = [];
       let filtersInitialized = false;
@@ -1670,15 +1704,17 @@
           q = search.value.toLowerCase().trim(),
           lo = Number(priceMin.value),
           hi = Number(priceMax.value);
-        $('priceMinText').textContent = '£' + lo;
-        $('priceMaxText').textContent = '£' + hi;
-        $('priceRangeFill').style.left = (lo / 200) * 100 + '%';
-        $('priceRangeFill').style.width = ((hi - lo) / 200) * 100 + '%';
+        $('priceMinText').textContent = formatPrice(lo);
+        $('priceMaxText').textContent = formatPrice(hi);
+        const rangeMin = Number(priceMin.min);
+        const rangeMax = Number(priceMin.max);
+        const rangeSpan = Math.max(0.01, rangeMax - rangeMin);
+        $('priceRangeFill').style.left = ((lo - rangeMin) / rangeSpan) * 100 + '%';
+        $('priceRangeFill').style.width = ((hi - lo) / rangeSpan) * 100 + '%';
         $('priceSummary').textContent =
-          '£' +
-          lo +
-          '–£' +
-          hi +
+          formatPrice(lo) +
+          '–' +
+          formatPrice(hi) +
           (includeUnpriced.checked
             ? ' · unpriced events included'
             : ' · unpriced events hidden');
@@ -1705,8 +1741,10 @@
               e.genres.some(g => I.includes(g))) &&
             (V.length === 0 || V.length === venues.length || V.includes(e.venue)) &&
             (() => {
-              const p = eventPrice(e);
-              return p === null ? includeUnpriced.checked : p >= lo && p <= hi;
+              const prices = eventPrices(e);
+              return prices.length === 0
+                ? includeUnpriced.checked
+                : prices.some(price => price >= lo && price <= hi);
             })() &&
             (!q ||
               [e.name, e.genres.join(' '), e.date, e.venue, e.tickets, e.url]
@@ -1908,6 +1946,7 @@ function mergeEventLists(...lists) {
           $('refreshStatus').textContent = 'Saved event database unavailable; showing the built-in backup list.';
         }
         data = allEvents.filter(event => event.date >= localISODate());
+        updatePriceBounds();
         rebuildFilterOptions();
         render();
       }
