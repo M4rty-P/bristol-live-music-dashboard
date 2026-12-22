@@ -19,7 +19,9 @@
       "artists": [
         "Point Zero"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Indie"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Rock"
@@ -79,7 +81,8 @@
         "Alternative electronic",
         "Jazz"
       ],
-      "genreEtAl": true
+      "genreEtAl": true,
+      "eventDescription": "Buy Marcus James tickets directly from their Bristol gig promoter for £10+80p. Passes valid Tuesday 22nd December at The Louisiana in Bristol. Bristol-born artist Marcus James returns to his hometown for a one-off live show at the Louisiana this Christmas. Following the release of his debut album Messenger earlier this year, Marcus will perform a selection of tracks from the album alongside several new releases, bringing his atmospheric blend of electronic production and piano-led songwriting back to where it all began. Drawing compari… Bristol-born artist Marcus James returns to his hometown for a one-off live show at the Louisiana this Christmas."
     },
     {
       "name": "Punk Rock Stars in Their Eyes",
@@ -104,8 +107,11 @@
         "Punk"
       ],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Rock"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy Punk Rock Stars in Their Eyes tickets directly from their Bristol gig promoter for £10+80p. Passes valid Wednesday 23rd December at Exchange in Bristol. DEADPUNK PROMOTIONS PRESENTS: PUNK ROCK STARS IN THEIR EYES! If you Best night of the year"
     },
     {
       "name": "Winter Whine 9: Handstand Papi B2B Yusuf Suave",
@@ -524,7 +530,7 @@
     {
       "name": "Roots, Reggae and Dub Jam",
       "genres": [
-        "Uncategorised"
+        "House"
       ],
       "date": "2027-01-05",
       "venue": "The Canteen",
@@ -542,8 +548,11 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Reggae"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Event information for the Roots, Reggae and Dub Jam gig at The Canteen on Tuesday 5th January. Includes set times, videos of the bands & musicians, flyers and ticket prices. Free entry! Monthly live Roots Reggae and Dub session hosted by legendary drummer Alex Dawson (Hotsteppas/Run Come Down). Special guests will be invited to jam with the house band opening up the stage for Singers, MCs and musicians to show off their skills in true Bristol fashion. Instagram: riddim_sessions And, in collaboration with Bristol Beer Factory, our Tuesday jam nights come with £5 pi… Monthly live Roots Reggae and Dub session hosted by legendary drummer Alex Dawson"
     },
     {
       "name": "Black Math",
@@ -886,7 +895,9 @@
       "artists": [
         "Hot Chip"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "alternative dance"
+      ],
       "performerNames": [],
       "otherGenres": [
         "indietronica",
@@ -1182,7 +1193,8 @@
       "sourceGenres": [],
       "performerNames": [],
       "otherGenres": [],
-      "genreEtAl": false
+      "genreEtAl": false,
+      "eventDescription": "Buy Foli - Bristol Djembe Players tickets directly from their Bristol event promoter for £10+80p. Passes valid Monday 11th January at The Jam Jar in Bristol. Come &amp; join us in playing soulful West African rhythms together. Weekly West African Drumming Group on Mondays 8:00-10:00pm at the Jam Jar, Little Ann Street, Bristol BS2 9EB Bring your djembes, Bring your duns, Bring you! £10 if you bring your own drum; £15 with drum hire Email: foliplayers@gmail.com West African Drumming Group"
     },
     {
       "name": "5AM FIRE ALARM",
@@ -1600,7 +1612,8 @@
       "otherGenres": [
         "folk"
       ],
-      "genreEtAl": true
+      "genreEtAl": true,
+      "eventDescription": "A music charity, renowned venue and award-winning music education hub. We're here to help make space for music every day, with everyone. A music charity, renowned venue and award-winning music education hub. We&#039;re here to help make space for music every day, with everyone."
     },
     {
       "name": "Bristol Urban Wassail feat. Skimmity Hitchers + Guests",
@@ -1810,12 +1823,13 @@
         "art pop",
         "disco"
       ],
-      "genreEtAl": true
+      "genreEtAl": true,
+      "eventDescription": "A music charity, renowned venue and award-winning music education hub. We're here to help make space for music every day, with everyone. A music charity, renowned venue and award-winning music education hub. We&#039;re here to help make space for music every day, with everyone."
     },
     {
       "name": "Catfishing the Bottlemen",
       "genres": [
-        "Uncategorised"
+        "Indie"
       ],
       "date": "2027-01-16",
       "venue": "Exchange",
@@ -1834,7 +1848,8 @@
       "sourceGenres": [],
       "performerNames": [],
       "otherGenres": [],
-      "genreEtAl": false
+      "genreEtAl": false,
+      "eventDescription": "Buy Catfishing the Bottlemen tickets directly from their Bristol gig promoter for £12+90p. Passes valid Saturday 16th January at Exchange in Bristol. Catfishing the Bottlemen With Sam Pretender 7pm doors £12 Adv Taking the best tracks from The Balcony, The Ride and the Balance, get ready for a massive night of indie anthems with Catfishing The Bottlemen, the ultimate UK Catfish and The Bottlemen tribute bringing you the raw energy of we’ve been missing. THEY NEVER SKIP ON TYRANTS! Also joined by the brilliant Sam Pretender, paying tribute… With Sam Pretender"
     },
     {
       "name": "Pilot Scheme album launch + Aether Valentine & The One Time Séance Band",
@@ -2160,7 +2175,8 @@
       "otherGenres": [
         "néo-trad"
       ],
-      "genreEtAl": true
+      "genreEtAl": true,
+      "eventDescription": "A music charity, renowned venue and award-winning music education hub. We're here to help make space for music every day, with everyone. A music charity, renowned venue and award-winning music education hub. We&#039;re here to help make space for music every day, with everyone."
     },
     {
       "name": "Beatallica",
@@ -2181,7 +2197,9 @@
       "artists": [
         "Beatallica"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "comedy rock"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false
@@ -2266,7 +2284,7 @@
     {
       "name": "Silhouette + supports",
       "genres": [
-        "Various"
+        "Rock"
       ],
       "date": "2027-01-19",
       "venue": "The Louisiana",
@@ -2285,8 +2303,12 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Soul",
+        "Funk"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy Silhouette + supports tickets directly from their Bristol gig promoter for £6+55p. Passes valid Tuesday 19th January at The Louisiana in Bristol. Join us for a funk and pop night at the Louisiana, 19/01/27. 3 incredible bath based bands are making their way to Bristol, to get you on the dancefloor! Tickets £6 In advance £7 On the door Silhouette We are silhouette!! Blending funk and soul with the grit and punchiness of rock from the 1970s, we are here to show you a good time with infectiously fun music that makes you want to dance. Af… Silhouette, Afterhours and George Humphries"
     },
     {
       "name": "Dave Hause & The Mermaid + Sincere Engineer",
@@ -2971,7 +2993,7 @@
     {
       "name": "RAHUL SUNTAH: Piano Fantasia Live",
       "genres": [
-        "Uncategorised"
+        "Metal"
       ],
       "date": "2027-01-23",
       "venue": "Victoria Rooms",
@@ -2995,13 +3017,17 @@
       "performerNames": [
         "Rahul Suntah"
       ],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Rock",
+        "Drum and bass"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "width=device-width\" data-next-head=\"\"/> Bristol Gigs & Concerts - Upcoming Live Music <meta content= Gigs and live music in Bristol: Bristol Gigs, Bristol gig guide, Club Nights, Theatre and more. Buy your tickets from an official outlet. Mosh Spice is the world's first metal tribute to the Spice Girls, a high energy mashup of pop anthems and headbanging metal attitude. SCIENTIST performs 'Scientists Rids The World Of The Evil Curse of The Vampires' 𝗞𝗲𝗲𝗻𝗼 & 𝗩𝗶𝗯𝗿𝗲 𝗦𝘁𝗿𝗶𝗻𝗴𝘀 bring LIVE Drum & Bass featuring Grand Piano + String Quartet to the iconic Lantern Hall. [standing event] Chris Helme (The Seahorses) brings an evening of solo cuts and Seahorses classics to The Louisiana - always a great evening. An immersive live tribute experience to one of the most innovative bands of all time. Signs of The Swarm at The Fleece, Bristol Slamming brutal death metal quartet PeelingFlesh go full throttle into business this Spring when they stop off in Bristol Definitely Oasis the world's best Oasis tribute are bringing their sell out Live show to back to Bristol and will perform all Oasis hits & B Sides 4am Kru bring the From The Ground Up Tour to Electric, Bristol on Saturday, 13th March 2027! Loveletter live w/support from Monochrome & Formaldehyde Fred Wesley & The New J.B.'s are back to celebrate the 50th anniversary of the leegendary 'A Blow For Me, A Toot To You' Welsh Awen Rock band 'Holy Coves' return to the tour circuit for their brand new album 'Hiraeth' full band rock tour. Next Summer for the first time in 10 years, Two Door Cinema Club return to Bristol! Thousands already secured their place. Tickets live now!! McFly live on the Clifton Downs, Bristol - Thursday 5 August 2027. First Bristol show in four years. All tickets sold out, join the waitlist. As heard on BBC Radio 1 and Kerrang! Radio, downcast is an emo four-piece from the United Kingdom. Fat Freddy's Drop's biggest solo headline Bristol show to date next Summer! Presale sold out! Remaining tickets now live - thousands locked in. Obie Trice comes to Bristol for the first time live at Lost Horizon! The UK's #1 Amy Winehouse Tribute - Live In Bristol for one unmissable night only. Sambroso Noda's 7-piece all star Cuban band come to Strange Brew for a night of traditional Latin music. One of the defining voices of Jamaica's new generation, the Grammy-nominated Lila Iké has announced her first-ever UK headline tour Geestar Empire presents Original Koffee Live in Concert at O2 Academy Bristol on Thursday 11th March 2027"
     },
     {
       "name": "Chrom",
       "genres": [
-        "Uncategorised"
+        "Electronic"
       ],
       "date": "2027-01-24",
       "venue": "Exchange",
@@ -3020,7 +3046,8 @@
       "sourceGenres": [],
       "performerNames": [],
       "otherGenres": [],
-      "genreEtAl": false
+      "genreEtAl": false,
+      "eventDescription": "Buy Chrom tickets directly from their Bristol gig promoter for £18+£1.50. Passes valid Sunday 24th January at Exchange in Bristol. Chrom With support from Promenade Cinema 7pm doors £18 Adv CHROM was founded in May 2007 by Christian Marquis and Thomas Winters, who, after years of friendship, discovered their shared passion for catchy, danceable, yet melodic electro sounds. CHROM stands for an effective synthesis of synth-pop, EBM, and club electro, meaning: rich beats, penetrating basslines that can be quite powerful, gar… With support from Promenade Cinema"
     },
     {
       "name": "City Lake",
@@ -3044,12 +3071,13 @@
       "sourceGenres": [],
       "performerNames": [],
       "otherGenres": [],
-      "genreEtAl": false
+      "genreEtAl": false,
+      "eventDescription": "Buy City Lake tickets directly from their Bristol gig promoter for £5+50p. Passes valid Sunday 24th January at Exchange in Bristol. City Lake With support from Mutant Menace and Spin Class 7pm doors £5 Adv Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email access@exchangebristol.com With support from Mutant Menace and Spin Class"
     },
     {
       "name": "Ambient Transmissions",
       "genres": [
-        "Uncategorised"
+        "Electronic"
       ],
       "date": "2027-01-24",
       "venue": "The Canteen",
@@ -3068,7 +3096,8 @@
       "sourceGenres": [],
       "performerNames": [],
       "otherGenres": [],
-      "genreEtAl": false
+      "genreEtAl": false,
+      "eventDescription": "Event information for the Ambient Transmissions gig at The Canteen on Sunday 24th January. Includes set times, videos of the bands & musicians, flyers and ticket prices. Free entry! STEVE DAVIS (snooker ace, modular synth explorer) and VEL ILIC (Electronic Sound) return for another DJ set of ambient and downtempo music from the outer reaches. Expect haunted frequencies, atmospheric electronics, hypnotic drones, radiophonic echoes, cosmic signals, slow-motion grooves, subtle beats, sonic esoterica and strange vibrations. Turn on, tune in, zone out. STEVE DAVIS [SNOOKER LEGEND] AND VEL ILIC [ELECTRONIC SOUND] PRESENT A NIGHT OF AMBIENT TRANSMISSIONS"
     },
     {
       "name": "Swamp Puppies",
@@ -6730,7 +6759,7 @@
     {
       "name": "Signs Of The Swarm",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-02-25",
       "venue": "The Fleece",
@@ -6752,10 +6781,18 @@
         }
       ],
       "artists": [
-        "Signs Of The Swarm"
+        "Oceans ate alaska",
+        "Ten56",
+        "Signs Of The Swarm",
+        "Face yourself"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "Oceans ate alaska",
+        "Ten56",
+        "Signs Of The Swarm",
+        "Face yourself"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -7671,19 +7708,25 @@
       "date": "2027-03-06",
       "venue": "The Croft",
       "tickets": "£10.00",
-      "url": "https://www.skiddle.com/whats-on/Bristol/The-Croft/Loveletter/43122833/",
+      "url": "https://www.skiddle.com/gigs/Bristol-/",
       "status": "",
       "eventPages": [
         {
           "url": "https://www.skiddle.com/whats-on/Bristol/The-Croft/Loveletter/43122833/",
           "type": "ticket"
+        },
+        {
+          "url": "https://www.skiddle.com/gigs/Bristol-/",
+          "type": "artist"
         }
       ],
       "artists": [
-        "Loveletter"
+        "LOVELETTER"
       ],
       "sourceGenres": [],
-      "performerNames": [],
+      "performerNames": [
+        "LOVELETTER"
+      ],
       "otherGenres": [],
       "genreEtAl": false
     },
@@ -13018,26 +13061,6 @@
     }
   ],
   "artistGenres": {
-    "pointzeroinbristol": [],
-    "eliza": [],
-    "thepinstripesinbristol": [],
-    "marcusjamesinbristol": [],
-    "punkrockstarsintheireyesinbristol": [],
-    "winterwhine9handstandpapib2byusufsuave": [],
-    "xmasgoochdjnightrubbainbristol": [],
-    "xmasgoochdjnightpaulofernandezinbristol": [],
-    "newyearseveblowoutinbristol": [],
-    "newyearseve2627paradiscodjs": [],
-    "specialguests": [],
-    "nyethecanteendjhiphoppapotamustakeoverinbristol": [],
-    "thejamjarnyetropicalheatwave": [],
-    "breakfast": [],
-    "nyeatthelouisatthelouisiana": [],
-    "nyeatthelouisinbristol": [],
-    "strangebrewxnewyearsday": [],
-    "boogabilitydjnighttil2aminbristol": [],
-    "labombasalternativenye": [],
-    "newyearopenmicinbristol": [],
     "traitors": [
       "deathcore",
       "downtempo",
@@ -13095,13 +13118,12 @@
       "comedy rock"
     ]
   },
-  "refreshedAt": "2026-12-22T19:50:04.054346+00:00",
-  "sourcesChecked": 19,
-  "sourcesFailed": 4,
+  "refreshedAt": "2026-12-22T20:09:25.259421+00:00",
+  "sourcesChecked": 20,
+  "sourcesFailed": 3,
   "sourceErrors": [
     "https://www.theklabristol.co.uk/live/: HTTP Error 403: Forbidden",
     "https://www.ticketmaster.co.uk/venue/254650: HTTP Error 403: Forbidden",
-    "https://www.visitbristol.info/whats-on/: HTTP Error 403: Forbidden",
     "https://thefleece.co.uk/whats-on/gigs/: HTTP Error 403: Forbidden"
   ]
 }
