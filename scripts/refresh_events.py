@@ -365,6 +365,10 @@ def valid_event_record(event):
 def canonical_venue(value):
     venue = " ".join(str(value or "").split()).strip(" ,")
     key = re.sub(r"[^a-z0-9]", "", venue.casefold())
+    # BS1 5LL is the postcode for the waterfront amphitheatre site.
+    # Treat address-based and name-based variants as the same venue.
+    if "bs15ll" in key:
+        return "Lloyds Amphitheatre"
     aliases = {
         "louisianabristol": "The Louisiana",
         "thelouisianabristol": "The Louisiana",
@@ -381,7 +385,11 @@ def canonical_venue(value):
         "variousvenues": "Various venues",
         "thecroft": "The Croft",
         "harboursideamphitheatre": "Lloyds Amphitheatre",
+        "bristolharboursideamphitheatre": "Lloyds Amphitheatre",
         "canonsmarsh": "Lloyds Amphitheatre",
+        "canonsmarshamphitheatre": "Lloyds Amphitheatre",
+        "bristolamphitheatre": "Lloyds Amphitheatre",
+        "bristolamphitheatrecanonsmarsh": "Lloyds Amphitheatre",
         "lloydsamphitheatre": "Lloyds Amphitheatre",
     }
     return aliases.get(key, venue)
