@@ -380,6 +380,9 @@ def canonical_venue(value):
         "variousbristolvenues": "Various venues",
         "variousvenues": "Various venues",
         "thecroft": "The Croft",
+        "harboursideamphitheatre": "Lloyds Amphitheatre",
+        "canonsmarsh": "Lloyds Amphitheatre",
+        "lloydsamphitheatre": "Lloyds Amphitheatre",
     }
     return aliases.get(key, venue)
 
