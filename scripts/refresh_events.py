@@ -223,33 +223,44 @@ def gigantic_events(page, source_url):
 
 
 def headfirst_events(page, source_url):
-    """Follow Headfirst's event links and read structured data from event pages."""
+    """Extract dated event cards from Headfirst's visible Bristol gig guide."""
     parser = ListingParser(source_url)
     parser.feed(page)
-    links = []
+    body = parser.text()
+    results, seen = [], set()
+    date_re = re.compile(r"(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)?\\s*(\\d{1,2})(?:st|nd|rd|th)?\\s+(January|February|March|April|May|June|July|August|September|October|November|December)", re.I)
     for link in parser.links:
         href = link.get("href", "")
         parsed = urllib.parse.urlparse(href)
-        if (parsed.netloc.lower().removeprefix("www.") == "headfirstbristol.co.uk"
-                and parsed.path.startswith("/whats-on/")
-                and re.search(r"-\d{5,}/?$", parsed.path)):
-            links.append(href)
-    results, seen = [], set()
-    for href in links[:50]:
-        if href in seen:
+        if parsed.netloc.lower().removeprefix("www.") != "headfirstbristol.co.uk" or not parsed.path.startswith("/whats-on/"):
             continue
-        seen.add(href)
-        try:
-            detail = fetch(href)
-            for item in jsonld_events(detail):
-                event = event_from(item, href)
-                if event:
-                    results.append(event)
-        except Exception:
-            pass
-        time.sleep(0.15)
+        if not re.search(r"-\\d{5,}/?$", parsed.path):
+            continue
+        title = re.sub(r"\\s+in Bristol Tickets?$", "", " ".join(link.get("text", "").split()), flags=re.I).strip()
+        if not title or title.casefold() in seen:
+            continue
+        before = body[:link.get("start", 0)]
+        date_matches = list(date_re.finditer(before[-900:]))
+        venue_matches = list(re.finditer(r"—\\s*([^\\n]+)", before[-500:]))
+        if not date_matches or not venue_matches:
+            continue
+        dm = date_matches[-1]
+        day, month_name = dm.groups()
+        month = dt.datetime.strptime(month_name, "%B").month
+        year = dt.datetime.now(dt.timezone.utc).year
+        event_date = dt.date(year, month, int(day))
+        if event_date.isoformat() < TODAY:
+            event_date = dt.date(year + 1, month, int(day))
+        venue = venue_matches[-1].group(1).strip(" -—")
+        if not venue or OUTSIDE.search(venue):
+            continue
+        key = (title_key(title), event_date.isoformat(), title_key(venue))
+        if key in seen:
+            continue
+        seen.add(key)
+        results.append({"name": title, "genres": ["Live music"], "date": event_date.isoformat(),
+                        "venue": venue, "tickets": "Not announced", "url": href, "status": ""})
     return results
-
 def seed_events():
     source = INDEX.read_text(encoding="utf-8")
     match = re.search(r"const initialData = \[(.*?)\n      \];", source, re.S)
