@@ -85,6 +85,53 @@ def as_text(value):
         return ", ".join(as_text(x) for x in value if as_text(x))
     return str(value or "").strip()
 
+def url_host(value):
+    parsed = urllib.parse.urlparse(str(value or ""))
+    return parsed.netloc.lower().removeprefix("www.") if parsed.scheme == "https" else ""
+
+
+def page_type(url, performer_host="", organiser_host=""):
+    host = url_host(url)
+    path = urllib.parse.urlparse(str(url or "")).path.strip("/")
+    if not host:
+        return ""
+    if performer_host and host == performer_host and path:
+        return "artist"
+    if organiser_host and host == organiser_host and path:
+        return "promoter"
+    if any(host == h or host.endswith("." + h) for h in (
+        "theklabristol.co.uk", "thefleece.co.uk", "thelouisiana.net", "bristolbeacon.org"
+    )):
+        return "venue"
+    if any(host == h or host.endswith("." + h) for h in (
+        "gigantic.com", "ticketmaster.co.uk", "livenation.co.uk", "skiddle.com"
+    )):
+        return "ticket"
+    return "listing"
+
+
+PAGE_PRIORITY = {"artist": 0, "promoter": 1, "venue": 2, "ticket": 3, "listing": 4}
+
+
+def event_page_candidates(item, event_url, source_url):
+    performer = item.get("performer") or {}
+    organiser = item.get("organizer") or item.get("organiser") or {}
+    if isinstance(performer, list):
+        performer = performer[0] if performer else {}
+    if isinstance(organiser, list):
+        organiser = organiser[0] if organiser else {}
+    performer_host = url_host(performer.get("url")) if isinstance(performer, dict) else ""
+    organiser_host = url_host(organiser.get("url")) if isinstance(organiser, dict) else ""
+    candidates = []
+    for candidate in (event_url, source_url):
+        if not candidate or not url_host(candidate):
+            continue
+        kind = page_type(candidate, performer_host, organiser_host)
+        if kind and not any(x["url"] == candidate for x in candidates):
+            candidates.append({"url": candidate, "type": kind})
+    return candidates
+
+
 def event_from(item, source_url):
     name = as_text(item.get("name"))
     start = as_text(item.get("startDate"))[:10]
@@ -93,19 +140,34 @@ def event_from(item, source_url):
     address = loc.get("address", {}) if isinstance(loc, dict) else {}
     locality = as_text(address.get("addressLocality")) if isinstance(address, dict) else ""
     region = as_text(address.get("addressRegion")) if isinstance(address, dict) else ""
-    url = as_text(item.get("url")) or source_url
-    if url.startswith("/"):
-        url = urllib.parse.urljoin(source_url, url)
+    event_url = as_text(item.get("url")) or source_url
+    if event_url.startswith("/"):
+        event_url = urllib.parse.urljoin(source_url, event_url)
+    performer = item.get("performer") or {}
+    organiser = item.get("organizer") or item.get("organiser") or {}
+    if isinstance(performer, list):
+        performer = performer[0] if performer else {}
+    if isinstance(organiser, list):
+        organiser = organiser[0] if organiser else {}
+    performer_host = url_host(performer.get("url")) if isinstance(performer, dict) else ""
+    organiser_host = url_host(organiser.get("url")) if isinstance(organiser, dict) else ""
+    parsed = urllib.parse.urlparse(event_url)
+    host = url_host(event_url)
+    allowed = any(host == h or host.endswith("." + h) for h in ALLOWED_HOSTS)
+    artist_or_promoter_event_page = bool(
+        parsed.scheme == "https" and parsed.path.strip("/") and
+        host and host in (performer_host, organiser_host)
+    )
+    if not allowed and not artist_or_promoter_event_page:
+        event_url = source_url
+        parsed = urllib.parse.urlparse(event_url)
     try:
         date = dt.date.fromisoformat(start)
-        parsed = urllib.parse.urlparse(url)
     except Exception:
         return None
-    host = parsed.netloc.lower().removeprefix("www.")
     if (not name or date.isoformat() < TODAY or not venue or
         not (locality.lower() == "bristol" or "bristol" in (locality + " " + region).lower()) or
-        OUTSIDE.search(venue) or parsed.scheme != "https" or
-        not any(host == h or host.endswith("." + h) for h in ALLOWED_HOSTS)):
+        OUTSIDE.search(venue) or parsed.scheme != "https"):
         return None
     offers = item.get("offers") or {}
     if isinstance(offers, list):
@@ -116,8 +178,10 @@ def event_from(item, source_url):
     genres = [as_text(x) for x in genre] if isinstance(genre, list) else [as_text(genre)]
     genres = [x for x in genres if x][:5] or ["Live music"]
     venue = re.sub(r"^Bristol\s+(?!Beacon\b)", "", venue, flags=re.I)
+    pages = event_page_candidates(item, event_url, source_url)
     return {"name": name, "genres": genres, "date": date.isoformat(),
-            "venue": venue, "tickets": tickets, "url": url, "status": ""}
+            "venue": venue, "tickets": tickets, "url": event_url,
+            "eventPages": pages, "status": ""}
 
 class ListingParser(HTMLParser):
     """Capture visible text and links so ticket pages without JSON-LD can be read."""
@@ -455,13 +519,26 @@ def main():
         similar_key = next((k for k in merged
             if k[1] == key[1] and k[2] == key[2]
             and SequenceMatcher(None, artist_key(merged[k]["name"]), artist_key(event["name"])).ratio() >= 0.94), None)
+        incoming_pages = event.get("eventPages") or []
+        if not incoming_pages:
+            incoming_pages = [{"url": event["url"], "type": page_type(event["url"])}]
         if key not in merged and similar_key is None:
+            event["eventPages"] = incoming_pages
+            event["url"] = sorted(incoming_pages, key=lambda x: PAGE_PRIORITY.get(x.get("type"), 9))[0]["url"]
             merged[key] = event
         else:
             old = merged.get(key) or merged[similar_key]
             old["genres"] = list(dict.fromkeys((old.get("genres") or []) + (event.get("genres") or [])))
             if old.get("tickets") in ("", "Not announced") and event.get("tickets"):
                 old["tickets"] = event["tickets"]
+            combined = list(old.get("eventPages") or [])
+            if not combined:
+                combined.append({"url": old["url"], "type": page_type(old["url"])})
+            for candidate in incoming_pages:
+                if candidate.get("url") and not any(x.get("url") == candidate["url"] for x in combined):
+                    combined.append(candidate)
+            old["eventPages"] = combined
+            old["url"] = sorted(combined, key=lambda x: PAGE_PRIORITY.get(x.get("type"), 9))[0]["url"]
     events = sorted(merged.values(), key=lambda x: (x["date"], x["venue"], x["name"]))
     payload = {"events": events, "refreshedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
                "sourcesChecked": checked, "sourcesFailed": len(failed),
