@@ -257,6 +257,9 @@ def headfirst_events(page, source_url):
                 continue
             day, month_abbr = slug_date.group(2), slug_date.group(3).lower()
             month = dt.datetime.strptime(month_abbr.title(), "%b").month
+            today = dt.date.fromisoformat(TODAY)
+            if (month == today.month and int(day) < today.day) or (month < today.month and month > 6):
+                continue
             venue_slug = urllib.parse.urlparse(source_url).path.rstrip("/").split("/")[-1]
             venue_names = {"exchange": "Exchange", "strange-brew": "Strange Brew",
                            "the-louisiana": "The Louisiana", "the-canteen": "The Canteen",
