@@ -544,6 +544,17 @@
       "status": ""
     },
     {
+      "name": "PISS",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-23",
+      "venue": "Electric Bristol",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/electric-bristol/tue-23-feb-joy-presents-piss-168413",
+      "status": ""
+    },
+    {
       "name": "Corella",
       "genres": [
         "Live music"
@@ -854,6 +865,17 @@
       "status": ""
     },
     {
+      "name": "Mr Fantasy",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-20",
+      "venue": "Trinity Centre",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-trinity-centre/sat-20-mar-mr-fantasy-169026",
+      "status": ""
+    },
+    {
       "name": "Dirty Sound Magnet",
       "genres": [
         "Live music"
@@ -884,6 +906,17 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/wille-the-bandits-tickets/bristol-thekla/2027-03-26-18-30",
+      "status": ""
+    },
+    {
+      "name": "She Keeps Bees + Support TBC",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-28",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sun-28-mar-she-keeps-bees-support-tbc-168010",
       "status": ""
     },
     {
@@ -975,6 +1008,17 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/jack-kays-tickets/bristol-thekla/2027-04-06-18-30",
+      "status": ""
+    },
+    {
+      "name": "The Brian Jonestown Massacre",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-09",
+      "venue": "Crane - The Prospect Building",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/crane-the-prospect-building/fri-9-apr-the-brian-jonestown-massacre-168357",
       "status": ""
     },
     {
@@ -1077,6 +1121,17 @@
       "status": ""
     },
     {
+      "name": "Hurray for the Riff Raff",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-18",
+      "venue": "Bristol Beacon",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/bristol-beacon/sun-18-apr-hurray-for-the-riff-raff-168900",
+      "status": ""
+    },
+    {
       "name": "Focus",
       "genres": [
         "Live music"
@@ -1154,6 +1209,17 @@
       "status": ""
     },
     {
+      "name": "A Hawk and a Hacksaw",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-26",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/mon-26-apr-a-hawk-and-a-hacksaw-168863",
+      "status": ""
+    },
+    {
       "name": "BDRMM",
       "genres": [
         "Indie",
@@ -1209,6 +1275,17 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/lanterns-on-the-lake-tickets/bristol-thekla/2027-04-30-18-30",
+      "status": ""
+    },
+    {
+      "name": "Scott Lavene + Support TBC",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-01",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-1-may-scott-lavene-support-tbc-167836",
       "status": ""
     },
     {
@@ -1463,6 +1540,17 @@
       "status": ""
     },
     {
+      "name": "Chuck Prophet",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-06-19",
+      "venue": "Bristol Beacon",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/bristol-beacon/sat-19-jun-chuck-prophet-168862",
+      "status": ""
+    },
+    {
       "name": "Jungle",
       "genres": [
         "Electronic",
@@ -1660,6 +1748,17 @@
       "status": "MISSED"
     },
     {
+      "name": "Absolute Amy / Legacy Tour",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-08-29",
+      "venue": "Lakota",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/lakota/sun-29-aug-absolute-amy-legacy-tour-167953",
+      "status": ""
+    },
+    {
       "name": "AbsoluteAmy: Live In Bristol",
       "genres": [
         "Live music"
@@ -1715,6 +1814,17 @@
       "status": ""
     },
     {
+      "name": "Imarhan",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-10-07",
+      "venue": "Trinity Centre",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-trinity-centre/thu-7-oct-imarhan-167969",
+      "status": ""
+    },
+    {
       "name": "The Ruts",
       "genres": [
         "Live music"
@@ -1723,6 +1833,17 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/the-ruts-tickets/bristol-thekla/2027-10-15-19-00",
+      "status": ""
+    },
+    {
+      "name": "MIKE + SUPPORT",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-10-26",
+      "venue": "Trinity Centre",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-trinity-centre/tue-26-oct-mike-support-169111",
       "status": ""
     },
     {
@@ -1757,9 +1878,20 @@
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/avralize-tickets/bristol-thekla/2027-11-15-19-00",
       "status": ""
+    },
+    {
+      "name": "Ishmael Ensemble",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-12-05",
+      "venue": "Bristol Beacon",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/bristol-beacon/sun-5-dec-ishmael-ensemble-168812",
+      "status": ""
     }
   ],
-  "refreshedAt": "2026-12-22T18:09:37.108861+00:00",
+  "refreshedAt": "2026-12-22T18:11:03.399125+00:00",
   "sourcesChecked": 15,
   "sourcesFailed": 3,
   "sourceErrors": [
