@@ -1011,17 +1011,6 @@
       "status": ""
     },
     {
-      "name": "The Brian Jonestown Massacre",
-      "genres": [
-        "Live music"
-      ],
-      "date": "2027-04-09",
-      "venue": "Crane - The Prospect Building",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/crane-the-prospect-building/fri-9-apr-the-brian-jonestown-massacre-168357",
-      "status": ""
-    },
-    {
       "name": "Mosh Spice (Spice Girls Metal Tribute) - Exchange, Bristol",
       "genres": [
         "Live music"
@@ -1030,6 +1019,17 @@
       "venue": "Exchange",
       "tickets": "£15.00",
       "url": "https://www.skiddle.com/whats-on/Bristol/Exchange-Bristol/Mosh-Spice-Spice-Girls-Metal-Tribute---Exchange-Bristol/42461167/",
+      "status": ""
+    },
+    {
+      "name": "The Brian Jonestown Massacre",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-09",
+      "venue": "The Prospect Building",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/crane-the-prospect-building/fri-9-apr-the-brian-jonestown-massacre-168357",
       "status": ""
     },
     {
@@ -1754,19 +1754,8 @@
       ],
       "date": "2027-08-29",
       "venue": "Lakota",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/lakota/sun-29-aug-absolute-amy-legacy-tour-167953",
-      "status": ""
-    },
-    {
-      "name": "AbsoluteAmy: Live In Bristol",
-      "genres": [
-        "Live music"
-      ],
-      "date": "2027-08-29",
-      "venue": "Lakota",
       "tickets": "£17.50",
-      "url": "https://www.skiddle.com/whats-on/Bristol/Lakota/AbsoluteAmy-Live-In-Bristol/43237055/",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/lakota/sun-29-aug-absolute-amy-legacy-tour-167953",
       "status": ""
     },
     {
@@ -1891,7 +1880,7 @@
       "status": ""
     }
   ],
-  "refreshedAt": "2026-12-22T18:11:42.938478+00:00",
+  "refreshedAt": "2026-12-22T18:12:32.412274+00:00",
   "sourcesChecked": 15,
   "sourcesFailed": 3,
   "sourceErrors": [
