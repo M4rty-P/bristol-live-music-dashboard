@@ -369,7 +369,9 @@
       "artists": [
         "Breakfast Presents NYE"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Indie"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Rock"
@@ -398,7 +400,9 @@
       "artists": [
         "Breakfast Presents NYE"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Indie"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Rock"
@@ -667,13 +671,14 @@
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
-      "eventDescription": "Event information for the Roots, Reggae and Dub Jam gig at The Canteen on Tuesday 5th January. Includes set times, videos of the bands & musicians, flyers and ticket prices. Free entry! Monthly live Roots Reggae and Dub session hosted by legendary drummer Alex Dawson (Hotsteppas/Run Come Down). Special guests will be invited to jam with the house band opening up the stage for Singers, MCs and musicians to show off their skills in true Bristol fashion. Instagram: riddim_sessions And, in collaboration with Bristol Beer Factory, our Tuesday jam nights come with £5 pi… Monthly live Roots Reggae and Dub session hosted by legendary drummer Alex Dawson What's On / Bristol Gigs / The Canteen / Roots, Reggae and Dub Jam Roots, Reggae and Dub Jam --> Tickets & event info A gig held at The Canteen on Tuesday 5th January . The event starts at 21:00 . Free entry! Monthly live Roots Reggae and Dub session hosted by legendary drummer Alex Dawson (Hotsteppas/Run Come Down). Special guests will be invited to jam with the house band opening up the stage for Singers, MCs and musicians to show off their skills in true Bristol fashion. Instagram: riddim_sessions And, in collaboration with Bristol Beer Factory, our Tuesday jam nights come with £5 pints of Gravity Pilsners. Rock on stage, shake your hips and clink your glasses of cheap, cheap beer. Entry requirements: 18+ Other dub gigs Ishmael Ensemble in Bristol — Bristol Beacon contemporary jazz dub electronic experimental jazz TOOTS AND THE MAYTALS featuring LEBA in Bristol — The Trinity Centre reggae roots reggae ska",
-      "eventDescriptionFetched": true
+      "eventDescription": "Event information for the Roots, Reggae and Dub Jam gig at The Canteen on Tuesday 5th January. Includes set times, videos of the bands & musicians, flyers and ticket prices. Free entry! Monthly live Roots Reggae and Dub session hosted by legendary drummer Alex Dawson (Hotsteppas/Run Come Down). Special guests will be invited to jam with the house band opening up the stage for Singers, MCs and musicians to show off their skills in true Bristol fashion. Instagram: riddim_sessions And, in collaboration with Bristol Beer Factory, our Tuesday jam nights come with £5 pi… Monthly live Roots Reggae and Dub session hosted by legendary drummer Alex Dawson A gig held at The Canteen on Tuesday 5th January . The event starts at 21:00 . Free entry! Monthly live Roots Reggae and Dub session hosted by legendary drummer Alex Dawson (Hotsteppas/Run Come Down). Special guests will be invited to jam with the house band opening up the stage for Singers, MCs and musicians to show off their skills in true Bristol fashion. Instagram: riddim_sessions And, in collaboration with Bristol Beer Factory, our Tuesday jam nights come with £5 pints of Gravity Pilsners. Rock on stage, shake your hips and clink your glasses of cheap, cheap beer.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 2
     },
     {
       "name": "Black Math",
       "genres": [
-        "Uncategorised"
+        "Punk"
       ],
       "date": "2027-01-06",
       "venue": "Exchange",
@@ -691,13 +696,20 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Rock",
+        "Folk",
+        "Experimental"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy Black Math tickets directly from their Bristol gig promoter for £8+65p. Passes valid Wednesday 6th January at Exchange in Bristol. Black Math + special guests The Meritones + Junction £8 Adv 7pm doors BLACK MATH Black Math are bringing their signature brand of Prog-Psych-Punk from the sunny shores of South Africa all the way to the wintery greyscape of the UK this January. A cyclonic tour of noise from Bristol to Manchester and back again. Their music is best described as experimental, or maybe even mental. Visceral riff… Black Math are bringing their signature brand of Prog-Psych-Punk from the sunny shores of South Africa A gig held at Exchange on Wednesday 6th January . The event starts at 19:15 . Black Math + special guests The Meritones + Junction £8 Adv 7pm doors BLACK MATH Black Math are bringing their signature brand of Prog-Psych-Punk from the sunny shores of South Africa all the way to the wintery greyscape of the UK this January. A cyclonic tour of noise from Bristol to Manchester and back again. Their music is best described as experimental, or maybe even mental. Visceral riffs are carried by an undercurrent of African rhythmic sensibility, topped with nihilistic self awareness. A mainstay on the South African band circuit for the last 15 years, they will be touring their newest and most focused album BLOOD SWEAT SPARKLES. All one can really expect is a whole mess of chaos and 3 people making music wholly unique to themselves. THE MERITONES Meet The Meritones, a fast-rising punk band from Cardiff. Making significant waves within their home city and beyond with sold out shows in some of the most iconic venues. Just over a year after forming as a band, they are quickly becoming a well-known name in the music scene and for good reason with punchy songs fueled by heavy riffs and experimental vocals. A real force to be reckoned with due to their sweaty live performances and crafted angst. JUNCTION Junction is the live band incarnation of Bristol based artist Alfie Demos, conceived with the mission of bringing to life the songs from his solo records. The band features a few members of Looney Bergonzi and other musicians active in the Bristol scene. The sound can be described as Slacker Rock, Bedroom pop or Gloomy Folk Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email [email protected]",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 2
     },
     {
       "name": "Claudine + In Silver + Scarlet Reading",
       "genres": [
-        "Various"
+        "Folk"
       ],
       "date": "2027-01-06",
       "venue": "Exchange",
@@ -717,8 +729,13 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Acoustic"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy Claudine + In Silver + Scarlet Reading tickets directly from their Bristol gig promoter for 0p+0p. Passes valid Wednesday 6th January at Exchange in Bristol. Claudine + In Silver + Scarlet Reading 7pm doors PWYC Claudine are a Bristol-based soft-psych folk-pop five-piece, with a hazy combo of fuzzy guitar, warm synth and driving saxophone. Supported by BBC Introducing with comparisons to War on Drugs, Cate le Bon and Beach House. Iᑎ ᔕIᒪᐯᗴᖇ [In Silver] are a four-piece Bristol-based band. They create alternative folk music, with highly pe… A Pay What You Can show A gig held at Exchange on Wednesday 6th January . The event starts at 19:15 . Claudine + In Silver + Scarlet Reading 7pm doors PWYC Claudine are a Bristol-based soft-psych folk-pop five-piece, with a hazy combo of fuzzy guitar, warm synth and driving saxophone. Supported by BBC Introducing with comparisons to War on Drugs, Cate le Bon and Beach House. Iᑎ ᔕIᒪᐯᗴᖇ [In Silver] are a four-piece Bristol-based band. They create alternative folk music, with highly personal and emotive songwriting at its core. Illustrated by arrangements which range from a whisper to grooves that get people moving. They are now working on recording their first album, but in the meantime you can check out their demos on their Bandcamp or their single on Spotify 'A Year After, On and On'. Scarlet Reading Scarlet Reading is a British singer-songwriter and guitarist, making something-like-folk music. Having grown up on the south coast and now living in Bristol, she writes about the ocean, about driving and walking in vast landscapes. Her debut album, The Arches, explores these things, with her soft and clear voice dipping in and out and in between violins and flutes. She’s normally found playing solo with a great spangling resonator guitar. Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact [email protected]",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 2
     },
     {
       "name": "The Canteen Salsa Social",
@@ -746,7 +763,10 @@
       "otherGenres": [
         "Latin"
       ],
-      "genreEtAl": true
+      "genreEtAl": true,
+      "eventDescription": "Event information for the Canteen Salsa Social gig at The Canteen on Wednesday 6th January. Includes set times, videos of the bands & musicians, flyers and ticket prices. Free entry! Bristol Latin legends Spoon Lips play the Latin hits. Expect the energy of a descarga salsa night in New York in the heart of Bristol, and get ready to dance! We will clear a dancefloor and encourage its use. A gig held at The Canteen on Wednesday 6th January . The event starts at 21:00 . Free entry! Bristol Latin legends Spoon Lips play the Latin hits. Expect the energy of a descarga salsa night in New York in the heart of Bristol, and get ready to dance! We will clear a dancefloor and encourage its use.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 2
     },
     {
       "name": "TRAITORS + BLUE TOUCH PAPER + ALPINE",
@@ -773,13 +793,19 @@
         "deathcore"
       ],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Alternative rock",
+        "Rock"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy TRAITORS + BLUE TOUCH PAPER + ALPINE tickets directly from their Bristol gig promoter for £5+50p. Passes valid Wednesday 6th January at The Louisiana in Bristol. Bristol garage rock legends Traitors are returning once again to the Louisiana on 6th January!! They will be joined by Blue Touch Paper, an alt rock band who have recently relocated to Bristol and Cornwall based alt-grunge band Alpine who have recently released their debut single Heroin! If you TRAITORS @ THE LOUISIANA A gig held at The Louisiana on Wednesday 6th January . The event starts at 20:00 . Bristol garage rock legends Traitors are returning once again to the Louisiana on 6th January!! They will be joined by Blue Touch Paper, an alt rock band who have recently relocated to Bristol and Cornwall based alt-grunge band Alpine who have recently released their debut single Heroin! If you're a fan of garage rock, alt rock and grunge, this is a night not to be missed! THE HEADLINE: Traitors are a duo blending Garage Rock and Psychedelia to create riff and rhythm driven sounds. Alex Stone and Gabe Davy, an explosive frontman and a powerhouse drummer can produce such a full sound that they are often mistaken for a larger group. Electric on stage performance that will make you thrust yourself in all directions. THE SUPPORTS: Blue Touch Paper are a distinctive alternative rock band formed in Cornwall, now based in Bristol. with sounds that explore dark and eerie tones with deep instrumentation, mixed with meaningful lyricism and melodies. energetic and memorable live performers with years of varying experience. taking inspiration from artists such as Radiohead, Deftones, Wunderhorse, Julie, Pearl Jam and more.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 2
     },
     {
       "name": "Rebecca Spooner",
       "genres": [
-        "Uncategorised"
+        "Indie"
       ],
       "date": "2027-01-07",
       "venue": "Exchange",
@@ -797,8 +823,15 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Rock",
+        "Folk",
+        "Acoustic"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy Rebecca Spooner tickets directly from their Bristol gig promoter for £6+55p. Passes valid Thursday 7th January at Exchange in Bristol. Rebecca Spooner Plus support TBA 7pm doors £6 Adv Todmorden and Manchester-based singer-songwriter, Rebecca Spooner combines folk-rock with indie-pop in original music that feels uniquely poignant, focussing on refreshing melodies and raw lyricism, often compared to the likes of Joni Mitchell and Jeff Buckley. As a stand-out up-and-coming Northern artist, Rebecca makes her Bristol debut with he… Rebecca Spooner combines folk-rock with indie-pop in original music that feels uniquely poignant A gig held at Exchange on Thursday 7th January . The event starts at 19:15 . Rebecca Spooner Plus support TBA 7pm doors £6 Adv Todmorden and Manchester-based singer-songwriter, Rebecca Spooner combines folk-rock with indie-pop in original music that feels uniquely poignant, focussing on refreshing melodies and raw lyricism, often compared to the likes of Joni Mitchell and Jeff Buckley. As a stand-out up-and-coming Northern artist, Rebecca makes her Bristol debut with her accompanying band, performing a variety of music, from mesmerising acoustic folk to explosive folk-infused rock. Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email [email protected]",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 2
     },
     {
       "name": "Vinnie Caruana / Matt Embree",
@@ -826,24 +859,21 @@
       "performerNames": [],
       "otherGenres": [
         "Punk",
-        "Post-punk",
         "Alternative rock",
-        "Indie",
         "Rock",
         "Hip-hop",
-        "Folk",
         "Emo",
-        "Experimental",
         "Acoustic"
       ],
       "genreEtAl": true,
-      "eventDescription": "Buy Vinnie Caruana / Matt Embree tickets directly from their Bristol gig promoter for £20+£1.55. Passes valid Thursday 7th January at Exchange in Bristol. DEADPUNK PRESENTS: VINNIE CARUANA (New York, USA) Vinnie Caruana is a New York-based singer, songwriter, and frontman whose career has helped shape the sound of punk, emo, and post-hardcore for nearly three decades. Best known as the vocalist of influential Long Island band The Movielife and the founder and frontman of I Am The Avalanche, Caruana has built an extensive musical catalogue spannin… DEADPUNK PRESENTS: What's On / Bristol Gigs / Exchange / Vinnie Caruana / Matt Embree Vinnie Caruana / Matt Embree --> Buy tickets A gig held at Exchange on Thursday 7th January . The event starts at 19:15 . DEADPUNK PRESENTS: VINNIE CARUANA (New York, USA) Vinnie Caruana is a New York-based singer, songwriter, and frontman whose career has helped shape the sound of punk, emo, and post-hardcore for nearly three decades. Best known as the vocalist of influential Long Island band The Movielife and the founder and frontman of I Am The Avalanche, Caruana has built an extensive musical catalogue spanning multiple bands and solo releases. His creative range extends across projects including Nite Sports, Peace'd Out, and Constant Elevation, showcasing his versatility and willingness to explore different sounds while remaining connected to his punk and hardcore roots. As a solo artist, Caruana has explored a more intimate side of his songwriting through releases including City by the Sea, Survivor's Guilt, and Aging Frontman. With I Am The Avalanche's latest album, The Horror Show (2026), he continues to evolve creatively while remaining rooted in the raw emotion, honesty, and energy that have defined his career. Whether performing with a full band or stripped back with an acoustic guitar, Caruana brings a powerful voice, deeply personal songwriting, and an unmistakable connection with his audience. https://www.vinniecaruana.com/ MATT EMBREE (Long Beach, USA) Matt Embree is an American singer, songwriter, guitarist, and producer best known as the frontman of RX Bandits. He is also a member of The Sound of Animals Fighting, where he performs as “The Walrus,” and has toured with Dispatch since 2016. His musical projects include Love You Moon, Pebaluna, Biceratops, and Seekret Socyetee. Blending elements of alternative rock, progressive music, psychedelia, and hip-hop, Embree has built a career defined by experimentation and versatility. His latest solo album, Orion, was released March 7, 2025, through Born Losers Records. https://apotheke.bandcamp.com/ £20 Adv 7pm doors Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact [email protected] Entry requirements: 14+, any under 18s accompanied by an adult Other singer-songwriter gigs Iceage in Bristol — Thekla punk rock Split Dogs in Bristol — Thekla punk rock-and-roll PISS in Bristol — Electric Bristol noise rock post-hardcore post-punk punk hardcore-punk Scott Lavene + Support TBC in Bristol — Strange Brew indie rock singer-songwriter spoken word Slate + Support TBC in Bristol — The Louisiana alternative rock indie rock punk rock",
-      "eventDescriptionFetched": true
+      "eventDescription": "Buy Vinnie Caruana / Matt Embree tickets directly from their Bristol gig promoter for £20+£1.55. Passes valid Thursday 7th January at Exchange in Bristol. DEADPUNK PRESENTS: VINNIE CARUANA (New York, USA) Vinnie Caruana is a New York-based singer, songwriter, and frontman whose career has helped shape the sound of punk, emo, and post-hardcore for nearly three decades. Best known as the vocalist of influential Long Island band The Movielife and the founder and frontman of I Am The Avalanche, Caruana has built an extensive musical catalogue spannin… DEADPUNK PRESENTS: A gig held at Exchange on Thursday 7th January . The event starts at 19:15 . VINNIE CARUANA (New York, USA) Vinnie Caruana is a New York-based singer, songwriter, and frontman whose career has helped shape the sound of punk, emo, and post-hardcore for nearly three decades. Best known as the vocalist of influential Long Island band The Movielife and the founder and frontman of I Am The Avalanche, Caruana has built an extensive musical catalogue spanning multiple bands and solo releases. His creative range extends across projects including Nite Sports, Peace'd Out, and Constant Elevation, showcasing his versatility and willingness to explore different sounds while remaining connected to his punk and hardcore roots. As a solo artist, Caruana has explored a more intimate side of his songwriting through releases including City by the Sea, Survivor's Guilt, and Aging Frontman. With I Am The Avalanche's latest album, The Horror Show (2026), he continues to evolve creatively while remaining rooted in the raw emotion, honesty, and energy that have defined his career. Whether performing with a full band or stripped back with an acoustic guitar, Caruana brings a powerful voice, deeply personal songwriting, and an unmistakable connection with his audience. https://www.vinniecaruana.com/ MATT EMBREE (Long Beach, USA) Matt Embree is an American singer, songwriter, guitarist, and producer best known as the frontman of RX Bandits. He is also a member of The Sound of Animals Fighting, where he performs as “The Walrus,” and has toured with Dispatch since 2016. His musical projects include Love You Moon, Pebaluna, Biceratops, and Seekret Socyetee. Blending elements of alternative rock, progressive music, psychedelia, and hip-hop, Embree has built a career defined by experimentation and versatility. His latest solo album, Orion, was released March 7, 2025, through Born Losers Records. https://apotheke.bandcamp.com/ £20 Adv 7pm doors Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact [email protected]",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 2
     },
     {
       "name": "Cypher Space",
       "genres": [
-        "Uncategorised"
+        "Drum and bass"
       ],
       "date": "2027-01-07",
       "venue": "The Canteen",
@@ -861,13 +891,19 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Hip-hop",
+        "Reggae"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Event information for the Cypher Space gig at The Canteen on Thursday 7th January. Includes set times, videos of the bands & musicians, flyers and ticket prices. Welcome back to Cypher Space at the Canteen! On the first Thursday of EVERY month Beat Cleaver lands his live production spaceship to create improvised beats specific for your vocals! You can request a specific style of beat or you can just ‘let him cook’. This event is an open mic/live jam hybrid celebrating all forms of vocal skills. Expect hip hop, rnb, reggae, garage, trap, dnb, grime,… A gig held at The Canteen on Thursday 7th January . The event starts at 21:00 . Welcome back to Cypher Space at the Canteen! On the first Thursday of EVERY month Beat Cleaver lands his live production spaceship to create improvised beats specific for your vocals! You can request a specific style of beat or you can just ‘let him cook’. This event is an open mic/live jam hybrid celebrating all forms of vocal skills. Expect hip hop, rnb, reggae, garage, trap, dnb, grime, drill and just about anything else. Involving solo showcases, collaborations, freestyle games & of course a massive cypher at the finale! \"Cypher Space is a community of passion, creativity & connection through human expression. You can explore your abilities, meet like-minded artists & practice your stage skills in a safe & facilitated environment. Doesn't matter if you are wholesome or hype, there is space for you to try.\" If you have been thinking about utilising your vocal skills; be that freestyle, rap, poetry, singing or beatboxing. Please join Beat Cleaver for a spectacle of improvisation & exploration. Don't wait any longer to find your voice. FREE ENTRY 9:30 - MIDNIGHT Whether you're a first timer or full verse rhymer... it's time to Cypher!!",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 2
     },
     {
       "name": "Gnatcatcher | Defender | Candar",
       "genres": [
-        "Various"
+        "Punk"
       ],
       "date": "2027-01-07",
       "venue": "The Louisiana",
@@ -887,8 +923,15 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Post-punk",
+        "Indie",
+        "Rock"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy Gnatcatcher | Defender | Candar tickets directly from their Bristol gig promoter for £5.45+55p. Passes valid Thursday 7th January at The Louisiana in Bristol. Tonight! Three bands play three sets and everyone has a really nice time. Gnatcatcher Tonight! Three really nice bands play really decent music for a few hours. Be there or be sad. Be there or be somewhere else. But be there. A gig held at The Louisiana on Thursday 7th January . The event starts at 20:00 . Tonight! Three bands play three sets and everyone has a really nice time. Gnatcatcher's first time at The Louisiana. Defender's first time in Bristol. Candar. will sell some tickets. (We're not sure who the headliner is but someone will play last.) --- Gnatcatcher was first spotted in early 2026, and has shamelessly leeched off of bands like My First Time and Pig City Committee around Bristol and London, as well as playing at Shambala and Groove Village Festivals, despite popular demand. **** Gnatcatcher have been described by THE MOUTH as “Infectious”, and accused of \"injecting an itch in the audience\" with their “irresistible energy\". Gnatcatcher allegedly occasionally perform some kind of what you might call music for an amount of time. You are cordially invited. dance-rock, indie, post-punk. garbage rock. Defender are a six piece art-rock band based in East London. They have found themselves as a current favourite of the coveted Windmill Brixton , opening for Geordie Greep and Fat Dog in early 2026. Capturing the attention of Michael Spearman of Everything, Everything “ Defender have an individuality like no one else”. Often compared to the likes of 1000Rabbits and Little Grandad - theatrical and tongue-in-cheek, Defender’s influences include everything from Sparks to Jerksin Fendrix and Fêla Kuti . Candar. A name stolen from an abandoned flower shop. An alt-rock duo from the North Devon coast, blending melodic vocals with gritty guitar riffs and bombastic drums . Ella and Finn grew up shaped by the coastline and surf, experimenting with the balance between noise and fragile melody together. Something about the chaos of the sea and the silence of the village influenced a search for a sound that didn’t exist yet. Playing in London introduced dark, sweaty venues and Candar was born.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 2
     },
     {
       "name": "CIARS",
@@ -912,7 +955,10 @@
       "sourceGenres": [],
       "performerNames": [],
       "otherGenres": [],
-      "genreEtAl": false
+      "genreEtAl": false,
+      "eventDescription": "Buy CIARS tickets directly from their Bristol gig promoter for £7.50+65p. Passes valid Friday 8th January at Exchange in Bristol. CIARS Special guests TBA Adv £7.50/£9.50 7pm doors Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email access@exchangebristol.com Special guests TBA A gig held at Exchange on Friday 8th January . The event starts at 19:15 . CIARS Special guests TBA Adv £7.50/£9.50 7pm doors Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email [email protected]",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 2
     },
     {
       "name": "The Problem Souls",
@@ -1321,7 +1367,9 @@
       "artists": [
         "Shanty-Oke"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Folk"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false
@@ -1349,7 +1397,9 @@
       "artists": [
         "Foli - Bristol Djembe Players"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "World"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -1710,7 +1760,7 @@
     {
       "name": "Ya Know What I Mean & Friends",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-01-14",
       "venue": "The Jam Jar",
@@ -1724,7 +1774,8 @@
         }
       ],
       "artists": [
-        "Ya Know What I Mean & Friends"
+        "Ya Know What I Mean",
+        "Friends"
       ],
       "sourceGenres": [],
       "performerNames": [],
@@ -2029,7 +2080,7 @@
     {
       "name": "Pilot Scheme album launch + Aether Valentine & The One Time Séance Band",
       "genres": [
-        "Various"
+        "Rock"
       ],
       "date": "2027-01-16",
       "venue": "Exchange",
@@ -2048,8 +2099,16 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Hip-hop",
+        "Blues",
+        "Folk",
+        "Emo"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy Pilot Scheme album launch + Aether Valentine & The One Time Séance Band tickets directly from their Bristol gig promoter for £8+65p. Passes valid Saturday 16th January at Exchange in Bristol. Bristol Earworm alert! You want catchy, twisted, spirited and butt-wigglingly authentic? You got it! A gig held at Exchange on Saturday 16th January . The event starts at 19:30 . Bristol's song-story guy Pilot Scheme takes to the stage launching his new album Children of the Ugg - a romp through the ear worms and mind treats of songs that are personal, bonkers and rhythmically rich. Have a good night out,dancing. laughing and having your brain teased about just how weird life can get. Ugg is the follow-up to Pilot Scheme's debut album, My Bucket List Is Bigger Than Yours. PLUS A DARK AND TASTY SECOND PLEASURE ON THE BILL... Let Aether Valentine & The One Time Séance Band take you on a candid tour of the sweet and sour. 'Emo-Folk with shades of blues, rock, and rap' 'Unique and original... captivating' - Steve Lake 'Pure folk revival murmered through a lofi dark cabaret haze. Dark and delightful' - Headfirst",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 2
     },
     {
       "name": "Port-O-Ska + DJ Alchemyth til late",
@@ -2079,7 +2138,7 @@
     {
       "name": "Slippin' - Hugh Hardie, Submarine, Astralis, IN2U, MC Bluejay",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-01-16",
       "venue": "The Jam Jar",
@@ -2093,7 +2152,11 @@
         }
       ],
       "artists": [
-        "Slippin' - Hugh Hardie, Submarine, Astralis, IN2U, MC Bluejay"
+        "Hugh Hardie",
+        "Submarine",
+        "Astralis",
+        "IN2U",
+        "MC Bluejay"
       ],
       "sourceGenres": [],
       "performerNames": [],
@@ -2286,7 +2349,7 @@
     {
       "name": "Old-Time Session w/ Michael Warburton",
       "genres": [
-        "Various"
+        "Blues"
       ],
       "date": "2027-01-18",
       "venue": "The Canteen",
@@ -2305,8 +2368,13 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Acoustic"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Event information for the Old-Time Session w/ Michael Warburton gig at The Canteen on Monday 18th January. Includes set times, videos of the bands & musicians, flyers and ticket prices. Free entry! Our brand new, round-the-table acoustic blues jam returns after a wonderful two first sessions - led by Michael Warburton. All players invited to join in (and listeners welcome too)! NEW monthly acoustic old time session, all players invited to join A gig held at The Canteen on Monday 18th January . The event starts at 21:00 . Free entry! Our brand new, round-the-table acoustic blues jam returns after a wonderful two first sessions - led by Michael Warburton. All players invited to join in (and listeners welcome too)!",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 2
     },
     {
       "name": "Foli - Bristol Djembe Players",
@@ -2331,7 +2399,9 @@
       "artists": [
         "Foli - Bristol Djembe Players"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "World"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false
@@ -3036,7 +3106,7 @@
     {
       "name": "GIMIC // MOULD // Resurrection Men",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-01-23",
       "venue": "Strange Brew",
@@ -3050,7 +3120,9 @@
         }
       ],
       "artists": [
-        "GIMIC // MOULD // Resurrection Men"
+        "GIMIC",
+        "MOULD",
+        "Resurrection Men"
       ],
       "sourceGenres": [],
       "performerNames": [],
@@ -3060,7 +3132,7 @@
     {
       "name": "GIMIC // MOULD // Resurrection Men at Strange Brew",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-01-23",
       "venue": "Strange Brew",
@@ -3074,7 +3146,9 @@
         }
       ],
       "artists": [
-        "GIMIC // MOULD // Resurrection Men at Strange Brew"
+        "GIMIC",
+        "MOULD",
+        "Resurrection Men at Strange Brew"
       ],
       "sourceGenres": [],
       "performerNames": [],
@@ -3182,7 +3256,7 @@
     {
       "name": "Sunken Smile + Support",
       "genres": [
-        "Various"
+        "Alternative rock"
       ],
       "date": "2027-01-23",
       "venue": "The Louisiana",
@@ -3201,8 +3275,14 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Rock",
+        "Jazz"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy Sunken Smile + Support tickets directly from their Bristol gig promoter for £8+65p. Passes valid Saturday 23rd January at The Louisiana in Bristol. Following their sold-out debut last summer, Sunken Smile return to The Louisiana for their first headline show of 2027. The Bristol three-piece blend jazz-inflected alternative rock with intricate guitars, melodic vocals and intimate songwriting. With support from Nap Time and Four Legged Fruit. Tickets on sale at 9am, 4th December 2026 Early bird - £6.00 General Sale - £8.00 On the door -… A gig held at The Louisiana on Saturday 23rd January . The event starts at 20:00 . Following their sold-out debut last summer, Sunken Smile return to The Louisiana for their first headline show of 2027. The Bristol three-piece blend jazz-inflected alternative rock with intricate guitars, melodic vocals and intimate songwriting. With support from Nap Time and Four Legged Fruit. Tickets on sale at 9am, 4th December 2026 Early bird - £6.00 General Sale - £8.00 On the door - £10.00",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 2
     },
     {
       "name": "RAHUL SUNTAH: Piano Fantasia Live",
@@ -3412,7 +3492,9 @@
       "artists": [
         "Blowin' a Hooley family BURNS ceilidh"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Folk"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false
@@ -3515,7 +3597,9 @@
       "artists": [
         "Foli - Bristol Djembe Players"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "World"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false
@@ -3894,7 +3978,7 @@
     {
       "name": "Ko Shin Moon",
       "genres": [
-        "Uncategorised"
+        "Folk"
       ],
       "date": "2027-01-28",
       "venue": "The Jam Jar",
@@ -3912,8 +3996,14 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Funk",
+        "Disco"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy Ko Shin Moon tickets directly from their Bristol gig promoter for £12+90p. Passes valid Thursday 28th January at The Jam Jar in Bristol. Anatolian Psych-Folk meets Italo Disco and Cinematic Synthwave The Jam Jar Presents Ko Shin Moon + support Thursday 28th January Doors 7.30pm The Jam Jar, Bristol Ko Shin Moon has steadily carved out a singular space within the contemporary psych-synth underground. Operating as a fluid collective, the project blurs temporal and geographic boundaries, fusing traditional string instruments with an… Anatolian Psych-Folk meets Italo Disco and Cinematic Synthwave \"Retro-future arabic disco meets cosmic 70s funk in a mind altering meltdown of styles and sounds from planet Earth. With the help of musicians from Turkey, Greek, Kurdistan, India and Lebanon; Ko Shin Moon mix authentic folk instruments with vamping vintage synths FFO: Altin Gün, Acid Arab, Charanjit Singh, Ammar 808.\" Join the Headfirst mailing list for our unbiased recommendations. A gig held at The Jam Jar on Thursday 28th January . The event starts at 20:00 . The Jam Jar Presents Ko Shin Moon + support Thursday 28th January Doors 7.30pm The Jam Jar, Bristol Ko Shin Moon has steadily carved out a singular space within the contemporary psych-synth underground. Operating as a fluid collective, the project blurs temporal and geographic boundaries, fusing traditional string instruments with analog electronics in a studio practice that feels as much archival as futurist. Ancient repertoires collide with kosmische textures, psych propulsion, and the kinetic energy of club culture. Hypnotic saz motifs intertwine with vintage synth arpeggios, motorik pulses, and lysergic atmospheres, shaping a sound both ritualistic and dancefloor-ready. The trio navigates seamlessly through Anatolian folk, Mediterranean space disco, cold wave austerity, and italo disco shimmer—less as pastiche than as a carefully mapped dialogue between diasporic memory and forward-thinking production.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 2
     },
     {
       "name": "Ko Shin Moon at The Jam Jar",
@@ -3991,7 +4081,7 @@
     {
       "name": "Dissonance: The DJ Producer, Equinox, Distant Planet",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-01-29",
       "venue": "Strange Brew",
@@ -4005,17 +4095,22 @@
         }
       ],
       "artists": [
-        "Dissonance: The DJ Producer, Equinox, Distant Planet"
+        "The DJ Producer",
+        "Equinox",
+        "Distant Planet"
       ],
       "sourceGenres": [],
       "performerNames": [],
       "otherGenres": [],
-      "genreEtAl": false
+      "genreEtAl": false,
+      "eventDescription": "Buy Dissonance: The DJ Producer, Equinox, Distant Planet tickets directly from their Bristol clubnight promoter for £16+£1.25. Passes valid Friday 29th January at Strange Brew in Bristol. Dissonance is celebrating another orbit of the sun with an extended session at Strange Brew. Welcoming back headliners from the last 8 years in a truly ridiculous mash up style that will have you dancing from lights off til lights on. Line up: THE DJ PRODUCER EQUINOX LOUISE PLUS ONE &amp; HUGHESEE DJ KEZ &amp; NICE SHOT! ADM &amp; AZURE Doors: 10:30pm - 4am (Last entry 1:30am) Tickets exc… \"Sell out warning! AIRHORNNNNNNN!!!! Now this ones a murderation! Two of the steadiest hands on the junglist flamethrower light the Dissonance birthday candles: Deathchant's notorious hardtek rotter The DJ Producer + dark rollage Doctor and Scientific Wax overlord Equinox. Mentasms set to stun, amens dialled up to 11, piano licks at impossible speeds... this is a double headliner to lose your keys, wallet and head to!\" Join the Headfirst mailing list for our unbiased recommendations. A clubnight held at Strange Brew on Friday 29th January . The event starts at 22:30 . Dissonance is celebrating another orbit of the sun with an extended session at Strange Brew. Welcoming back headliners from the last 8 years in a truly ridiculous mash up style that will have you dancing from lights off til lights on. Line up: THE DJ PRODUCER EQUINOX LOUISE PLUS ONE & HUGHESEE DJ KEZ & NICE SHOT! ADM & AZURE Doors: 10:30pm - 4am (Last entry 1:30am) Tickets exclusive to Headfirst 18+ ID Required",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 2
     },
     {
       "name": "Dissonance: The DJ Producer, Equinox, Distant Planet at Strange Brew",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-01-29",
       "venue": "Strange Brew",
@@ -4029,7 +4124,9 @@
         }
       ],
       "artists": [
-        "Dissonance: The DJ Producer, Equinox, Distant Planet at Strange Brew"
+        "The DJ Producer",
+        "Equinox",
+        "Distant Planet at Strange Brew"
       ],
       "sourceGenres": [],
       "performerNames": [],
@@ -4604,7 +4701,9 @@
       "artists": [
         "Foli - Bristol Djembe Players"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "World"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false
@@ -5395,7 +5494,7 @@
     {
       "name": "Magic Pony Productions, Elizabeth Davis & more",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-02-10",
       "venue": "Strange Brew",
@@ -5409,7 +5508,8 @@
         }
       ],
       "artists": [
-        "Magic Pony Productions, Elizabeth Davis & more"
+        "Magic Pony Productions, Elizabeth Davis",
+        "more"
       ],
       "sourceGenres": [],
       "performerNames": [],
@@ -5575,7 +5675,7 @@
     {
       "name": "Doon Kanda, Silver Waves, Cement",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-02-11",
       "venue": "Strange Brew",
@@ -5589,7 +5689,9 @@
         }
       ],
       "artists": [
-        "Doon Kanda, Silver Waves, Cement"
+        "Doon Kanda",
+        "Silver Waves",
+        "Cement"
       ],
       "sourceGenres": [],
       "performerNames": [],
@@ -7453,7 +7555,7 @@
     {
       "name": "PTS ϟ Lorenzo Senni, DJ Scotch Egg, stargirlmorocco, Mad Girl",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-02-27",
       "venue": "Strange Brew",
@@ -7467,7 +7569,10 @@
         }
       ],
       "artists": [
-        "PTS ϟ Lorenzo Senni, DJ Scotch Egg, stargirlmorocco, Mad Girl"
+        "PTS ϟ Lorenzo Senni",
+        "DJ Scotch Egg",
+        "stargirlmorocco",
+        "Mad Girl"
       ],
       "sourceGenres": [],
       "performerNames": [],
@@ -10182,7 +10287,7 @@
     {
       "name": "Saccade, April 2-4 at Various Venues, Bristol",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-04-02",
       "venue": "Various venues",
@@ -10196,7 +10301,9 @@
         }
       ],
       "artists": [
-        "Saccade, April 2-4 at Various Venues, Bristol"
+        "Saccade",
+        "April 2-4 at Various Venues",
+        "Bristol"
       ],
       "sourceGenres": [],
       "performerNames": [],
@@ -13871,7 +13978,7 @@
       "comedy rock"
     ]
   },
-  "refreshedAt": "2026-12-22T20:21:39.820847+00:00",
+  "refreshedAt": "2026-12-22T20:26:39.819495+00:00",
   "sourcesChecked": 20,
   "sourcesFailed": 3,
   "sourceErrors": [
