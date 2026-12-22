@@ -59,6 +59,13 @@ EVENT_TITLE_GENRE_HINTS = [
     (re.compile(r"\bpunk\b", re.I), "Punk"),
 ]
 
+# Headfirst's Exchange event cards expose these tags, but its card parser does
+# not consistently associate the tag line with the corresponding event link.
+EVENT_GENRE_OVERRIDES = {
+    "newyearseveblowout": ["Punk", "Hardcore punk", "Post-hardcore", "Metal", "Grunge"],
+    "punkrockstarsintheireyes": ["Punk", "Pop punk", "Skate punk", "Hardcore-punk", "Alternative rock"],
+}
+
 
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/ld+json"})
@@ -661,7 +668,8 @@ def main():
         else:
             artist_tags = per_act[0] if per_act else []
             title_genres = [genre for pattern, genre in EVENT_TITLE_GENRE_HINTS if pattern.search(event.get("name", ""))]
-            selected = artist_tags or source_genres or title_genres or ["Uncategorised"]
+            event_override = EVENT_GENRE_OVERRIDES.get(mb_key(event.get("name", "")), [])
+            selected = artist_tags or source_genres or event_override or title_genres or ["Uncategorised"]
         event["genres"] = [selected[0]]
         event["otherGenres"] = list(dict.fromkeys(selected[1:]))
         event["genreEtAl"] = bool(event["otherGenres"])
