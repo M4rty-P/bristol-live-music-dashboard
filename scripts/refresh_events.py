@@ -227,6 +227,23 @@ def gigantic_events(page, source_url):
     return results
 
 
+def headfirst_venue_name(slug):
+    names = {
+        "exchange": "Exchange", "strange-brew": "Strange Brew",
+        "the-louisiana": "The Louisiana", "the-canteen": "The Canteen",
+        "jam-jar": "The Jam Jar", "the-trinity-centre": "Trinity Centre",
+        "bristol-beacon": "Bristol Beacon", "thekla": "Thekla",
+        "the-fleece": "The Fleece", "losthorizon": "Lost Horizon",
+        "lost-horizon": "Lost Horizon", "electric-bristol": "Electric Bristol",
+        "the-prospect-building": "The Prospect Building",
+        "crane-the-prospect-building": "The Prospect Building",
+        "the-croft": "The Croft", "the-folk-house": "Bristol Folk House",
+        "loco-klub": "Loco Klub", "the-cube": "The Cube",
+        "various-venues-bristol": "Various venues",
+        "st-anne-s-church-eastville": "St Anne's Church, Eastville",
+    }
+    return names.get(slug, slug.replace("-", " ").title())
+
 def headfirst_events(page, source_url):
     """Extract dated event cards from Headfirst's visible Bristol gig guide."""
     parser = ListingParser(source_url)
@@ -247,10 +264,12 @@ def headfirst_events(page, source_url):
         before = body[:link.get("start", 0)]
         date_matches = list(date_re.finditer(before[-900:]))
         venue_matches = list(re.finditer(r"—\s*([^\n]+)", before[-500:]))
+        path_parts = parsed.path.strip("/").split("/")
+        event_venue_slug = path_parts[1] if len(path_parts) >= 3 else ""
         if date_matches:
             day, month_name = date_matches[-1].groups()
             month = dt.datetime.strptime(month_name, "%B").month
-            venue = venue_matches[-1].group(1).strip(" -—") if venue_matches else ""
+            venue = headfirst_venue_name(event_venue_slug) if event_venue_slug else (venue_matches[-1].group(1).strip(" -—") if venue_matches else "")
         else:
             slug_date = re.search(r"/(mon|tue|wed|thu|fri|sat|sun)-(\d{1,2})-([a-z]{3})-", parsed.path, re.I)
             if not slug_date:
@@ -260,11 +279,8 @@ def headfirst_events(page, source_url):
             today = dt.date.fromisoformat(TODAY)
             if (month == today.month and int(day) < today.day) or (month < today.month and month > 6):
                 continue
-            venue_slug = urllib.parse.urlparse(source_url).path.rstrip("/").split("/")[-1]
-            venue_names = {"exchange": "Exchange", "strange-brew": "Strange Brew",
-                           "the-louisiana": "The Louisiana", "the-canteen": "The Canteen",
-                           "jam-jar": "The Jam Jar"}
-            venue = venue_names.get(venue_slug, venue_slug.replace("-", " ").title())
+            venue_slug = event_venue_slug or urllib.parse.urlparse(source_url).path.rstrip("/").split("/")[-1]
+            venue = headfirst_venue_name(venue_slug)
         year = dt.datetime.now(dt.timezone.utc).year
         event_date = dt.date(year, month, int(day))
         if event_date.isoformat() < TODAY:
