@@ -183,7 +183,7 @@ def event_from(item, source_url):
     artists = [x for x in artists if x]
     venue = re.sub(r"^Bristol\s+(?!Beacon\b)", "", venue, flags=re.I)
     pages = event_page_candidates(item, event_url, source_url)
-    return {"name": name, "artists": artists, "genres": genres, "date": date.isoformat(),
+    return {"name": name, "artists": artists, "performerNames": artists, "sourceGenres": genres, "genres": genres, "date": date.isoformat(),
             "venue": venue, "tickets": tickets, "url": event_url,
             "eventPages": pages, "status": ""}
 
@@ -286,7 +286,7 @@ def gigantic_events(page, source_url):
         results.append({
             "name": name,
             "genres": [],
-            "artists": split_event_artists(name),
+            "artists": split_event_artists(name), "performerNames": [], "sourceGenres": [],
             "date": date.isoformat(),
             "venue": venue,
             "tickets": "Not announced",
@@ -372,7 +372,7 @@ def headfirst_events(page, source_url):
         if key in seen:
             continue
         seen.add(key)
-        results.append({"name": title, "artists": artists, "genres": genres, "date": event_date.isoformat(),
+        results.append({"name": title, "artists": artists, "performerNames": [], "sourceGenres": genres, "genres": genres, "date": event_date.isoformat(),
                         "venue": venue, "tickets": "Not announced", "url": href, "status": ""})
     return results
 def seed_events():
@@ -480,10 +480,12 @@ def split_event_artists(title):
     value = re.sub(r"\s+(?:tickets?|live)\s*$", "", value, flags=re.I)
     value = re.sub(r"^(?:live presents?:?\s*|presenting:?\s*)", "", value, flags=re.I)
     # Only explicit billing separators count as evidence of multiple acts.
-    parts = re.split(r"\s+(?:\+|/|with|w/|b2b|vs\.?|versus)\s+", value, flags=re.I)
-    if len(parts) == 1:
-        parts = re.split(r"\s+&\s+", value)
-    return [x.strip(" -–—") for x in parts if x.strip(" -–—")]
+    # Ampersands are retained: they commonly occur inside a single act name.
+    # Only explicit billing separators indicate a multi-act event.
+    parts = re.split(r"\s+(?:\+|/|with|w/|b2b|vs\.?|versus|\|\|?)\s+", value, flags=re.I)
+    parts = [re.sub(r"\s+in Bristol\s*$", "", x, flags=re.I).strip(" -–—") for x in parts]
+    parts = [re.sub(r"\s+at\s+The\s+.+$", "", x, flags=re.I).strip() for x in parts]
+    return [x for x in parts if x]
 
 
 def mb_key(value):
@@ -564,6 +566,8 @@ def main():
         if date.isoformat() < TODAY or not event.get("name") or not event.get("venue") or not event.get("url"):
             continue
         event["venue"] = canonical_venue(event["venue"])
+        event["sourceGenres"] = credible_genres(event.get("sourceGenres") or event.get("genres"))
+        event["performerNames"] = list(dict.fromkeys(event.get("performerNames") or []))
         parsed_url = urllib.parse.urlparse(str(event.get("url") or ""))
         if parsed_url.netloc.lower().removeprefix("www.") == "headfirstbristol.co.uk":
             parts = parsed_url.path.strip("/").split("/")
@@ -587,10 +591,12 @@ def main():
             merged[key] = event
         else:
             old = merged.get(key) or merged[similar_key]
-            old["genres"] = list(dict.fromkeys(
-                credible_genres(old.get("genres")) + credible_genres(event.get("genres"))
+            old["sourceGenres"] = list(dict.fromkeys(
+                credible_genres(old.get("sourceGenres")) + credible_genres(event.get("sourceGenres"))
             ))
-            old["artists"] = list(dict.fromkeys((old.get("artists") or []) + (event.get("artists") or [])))
+            old["performerNames"] = list(dict.fromkeys(
+                (old.get("performerNames") or []) + (event.get("performerNames") or [])
+            ))
             if old.get("tickets") in ("", "Not announced") and event.get("tickets"):
                 old["tickets"] = event["tickets"]
             combined = list(old.get("eventPages") or [])
@@ -601,10 +607,11 @@ def main():
                     combined.append(candidate)
             old["eventPages"] = combined
             old["url"] = sorted(combined, key=lambda x: PAGE_PRIORITY.get(x.get("type"), 9))[0]["url"]
-    # Resolve a small batch of new artists per refresh and persist the cache in events.json.
+    # Rebuild artist names from trustworthy performer metadata or the cleaned event title.
+    # Do not reuse legacy split results: those caused solo acts to become multi-act events.
     unresolved = []
     for event in merged.values():
-        artists = event.get("artists") or split_event_artists(event.get("name"))
+        artists = event.get("performerNames") or split_event_artists(event.get("name"))
         event["artists"] = artists
         for artist in artists:
             key = mb_key(artist)
@@ -624,28 +631,24 @@ def main():
 
     for event in merged.values():
         acts = event.get("artists") or []
-        source_genres = credible_genres(event.get("genres"))
-        act_genres = []
-        for act in acts:
-            known = credible_genres(artist_genres.get(mb_key(act), []))
-            if known:
-                act_genres.append(known[0])
+        source_genres = credible_genres(event.get("sourceGenres"))
+        per_act = [credible_genres(artist_genres.get(mb_key(act), [])) for act in acts]
+        primary_act_genres = [tags[0] for tags in per_act if tags]
         if len(acts) > 1:
+            # A real multi-act bill is only "Various" when its styles differ or
+            # the available evidence cannot establish one coherent event genre.
             if source_genres:
-                selected = [source_genres[0]]
-            elif act_genres and len({x.casefold() for x in act_genres}) == 1:
-                selected = [act_genres[0]]
-            elif len(acts) == 2 and act_genres:
-                selected = [act_genres[0]]
+                selected = source_genres
+            elif len(primary_act_genres) == len(acts) and len({x.casefold() for x in primary_act_genres}) == 1:
+                selected = primary_act_genres
             else:
                 selected = ["Various"]
-        elif act_genres:
-            selected = [act_genres[0]]
-        elif source_genres:
-            selected = [source_genres[0]]
         else:
-            selected = ["Uncategorised"]
-        event["genres"] = selected
+            artist_tags = per_act[0] if per_act else []
+            selected = artist_tags or source_genres or ["Uncategorised"]
+        event["genres"] = [selected[0]]
+        event["otherGenres"] = list(dict.fromkeys(selected[1:]))
+        event["genreEtAl"] = bool(event["otherGenres"])
 
     events = sorted(merged.values(), key=lambda x: (x["date"], x["venue"], x["name"]))
     payload = {"events": events, "artistGenres": artist_genres,
