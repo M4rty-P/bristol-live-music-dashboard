@@ -64,7 +64,9 @@ EVENT_TITLE_GENRE_HINTS = [
     (re.compile(r"\b(indie|shoegaze)\b", re.I), "Indie"),
     (re.compile(r"\b(jazz|bebop|swing)\b", re.I), "Jazz"),
     (re.compile(r"\b(blues)\b", re.I), "Blues"),
-    (re.compile(r"\b(reggae|ska|dub)\b", re.I), "Reggae"),
+    (re.compile(r"\b(reggae|ska|rocksteady|lovers rock)\b", re.I), "Reggae"),
+    (re.compile(r"\bdancehall\b", re.I), "Dancehall"),
+    (re.compile(r"\bdub\b", re.I), "Dub"),
     (re.compile(r"\b(drum ?& ?bass|dnb|jungle)\b", re.I), "Drum and bass"),
     (re.compile(r"\b(hip-hop|hip hop|rap)\b", re.I), "Hip-hop"),
     (re.compile(r"\b(salsa|samba|cumbia|afrobeat)\b", re.I), "World"),
@@ -147,14 +149,6 @@ def event_page_description(page):
         paragraph = " ".join(paragraph.split())
         if paragraph and paragraph not in clean:
             clean.append(paragraph)
-    # Headfirst labels its related-event rail with the current event's broad
-    # category, e.g. "Other rock gigs". This is useful when no blurb is supplied.
-    headings = re.findall(r"<h[1-3]\b[^>]*>(.*?)</h[1-3]>", page, re.I | re.S)
-    for heading in headings:
-        heading = html.unescape(re.sub(r"<[^>]+>", " ", heading))
-        heading = " ".join(heading.split())
-        if re.match(r"Other .+ gigs?$", heading, re.I) and heading not in clean:
-            clean.append(heading)
     return " ".join(clean)[:5000]
 
 
@@ -754,7 +748,7 @@ def main():
     # retained in events.json so future refreshes continue through the backlog.
     description_queue = [
         event for event in merged.values()
-        if event.get("eventDescriptionVersion") != 3
+        if event.get("eventDescriptionVersion") != 4
         and int(event.get("eventDescriptionAttempts", 0) or 0) < 1
         and url_host(event.get("url")) in ("headfirstbristol.co.uk", "theklabristol.co.uk",
                                            "thefleece.co.uk", "thelouisiana.net",
@@ -777,7 +771,7 @@ def main():
             if fetched:
                 event["eventDescription"] = description
                 event["eventDescriptionFetched"] = True
-                event["eventDescriptionVersion"] = 3
+                event["eventDescriptionVersion"] = 4
 
     # Enrich matching events with Bristol Music Weekly's event-specific notes.
     if bmw_page:
@@ -833,7 +827,7 @@ def main():
         source_genres = credible_genres(event.get("sourceGenres"))
         description_genres = genres_from_description(event.get("eventDescription", ""))
         if description_genres:
-            source_genres = list(dict.fromkeys(source_genres + description_genres))
+            source_genres = list(dict.fromkeys(description_genres + source_genres))
         per_act = [credible_genres(artist_genres.get(mb_key(act), [])) for act in acts]
         primary_act_genres = [tags[0] for tags in per_act if tags]
         if len(acts) > 1:
