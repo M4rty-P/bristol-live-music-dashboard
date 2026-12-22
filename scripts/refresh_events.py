@@ -750,24 +750,6 @@ def main():
                     combined.append(candidate)
             old["eventPages"] = combined
             old["url"] = sorted(combined, key=lambda x: PAGE_PRIORITY.get(x.get("type"), 9))[0]["url"]
-    # Enrich matching events with Bristol Music Weekly's event-specific notes.
-    if bmw_page:
-        cards = bristol_music_weekly_cards(bmw_page)
-        for event in merged.values():
-            best = max(cards, key=lambda item: SequenceMatcher(
-                None, title_key(item[0]), title_key(event.get("name", ""))
-            ).ratio(), default=None)
-            if best:
-                score = SequenceMatcher(None, title_key(best[0]), title_key(event.get("name", ""))).ratio()
-                if score >= 0.90:
-                    note = best[1]
-                    event["eventDescription"] = " ".join(filter(None, [
-                        event.get("eventDescription", ""), note
-                    ]))[:5000]
-                    event["sourceGenres"] = list(dict.fromkeys(
-                        credible_genres(event.get("sourceGenres")) + genres_from_description(note)
-                    ))
-
     # Fetch missing event-page descriptions in batches; cached descriptions are
     # retained in events.json so future refreshes continue through the backlog.
     description_queue = [
@@ -794,6 +776,25 @@ def main():
                 event["eventDescription"] = description
                 event["eventDescriptionFetched"] = True
                 event["eventDescriptionVersion"] = 3
+
+    # Enrich matching events with Bristol Music Weekly's event-specific notes.
+    if bmw_page:
+        cards = bristol_music_weekly_cards(bmw_page)
+        for event in merged.values():
+            best = max(cards, key=lambda item: SequenceMatcher(
+                None, title_key(item[0]), title_key(event.get("name", ""))
+            ).ratio(), default=None)
+            if best:
+                score = SequenceMatcher(None, title_key(best[0]), title_key(event.get("name", ""))).ratio()
+                if score >= 0.90:
+                    note = best[1]
+                    event["eventDescription"] = " ".join(filter(None, [
+                        event.get("eventDescription", ""), note
+                    ]))[:5000]
+                    event["sourceGenres"] = list(dict.fromkeys(
+                        credible_genres(event.get("sourceGenres")) + genres_from_description(note)
+                    ))
+
 
 
     # Rebuild artist names from trustworthy performer metadata or the cleaned event title.
