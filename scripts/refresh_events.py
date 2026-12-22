@@ -258,7 +258,10 @@ def headfirst_events(page, source_url):
             continue
         if not re.search(r"-\d{5,}/?$", parsed.path):
             continue
-        title = re.sub(r"(?:\s+in Bristol)?\s+Tickets?$", "", " ".join(link.get("text", "").split()), flags=re.I).strip()
+        title = re.sub(r"(?:\\s+in Bristol)?\\s+Tickets?$", "", " ".join(link.get("text", "").split()), flags=re.I).strip()
+        slug_title = re.search(r"/(?:mon|tue|wed|thu|fri|sat|sun)-\\d{1,2}-[a-z]{3}-(.+?)-\\d{5,}/?$", parsed.path, re.I)
+        if slug_title and (not title or title.casefold() in {"bristol", "bristol in bristol", "tickets"}):
+            title = slug_title.group(1).replace("-", " ").title()
         if not title:
             continue
         before = body[:link.get("start", 0)]
@@ -326,6 +329,8 @@ def seed_events():
 def valid_event_record(event):
     """Reject navigation labels and malformed legacy Gigantic records."""
     name = " ".join(str(event.get("name") or "").split()).strip()
+    if re.search(r"\\b(yoga|workshops?|classes|poetry|comedy|stand-up|theatre|theater|film|talks?|art fair|visual art|market|course|retreat|slow fashion)\\b", name, re.I):
+        return False
     if not name or name.casefold() in {
         "on sale soon", "register", "gift cards", "music", "genre", "home",
         "tickets", "book tickets", "last few tickets", "the grove, bristol, bs14rb",
@@ -372,6 +377,8 @@ def canonical_venue(value):
         "theprospectbuilding": "The Prospect Building",
         "thelantern": "The Lantern Hall",
         "thelanternhall": "The Lantern Hall",
+        "variousbristolvenues": "Various venues",
+        "variousvenues": "Various venues",
         "thecroft": "The Croft",
     }
     return aliases.get(key, venue)
