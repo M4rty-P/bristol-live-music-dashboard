@@ -4,6 +4,13 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Bristol Live Music Dashboard</title>
+    <meta name="theme-color" content="#172b4d" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Bristol Gigs" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon.svg" />
     <style>
       :root {
         font-family:
@@ -2057,6 +2064,13 @@ function mergeEventLists(...lists) {
 
       $('refresh').addEventListener('click', refreshDashboard);
       await loadSavedEvents();
+
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./sw.js', { scope: './' })
+            .catch(error => console.warn('App installation support could not be registered:', error));
+        });
+      }
     </script>
   </body>
 </html>
