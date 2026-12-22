@@ -59,12 +59,26 @@ EVENT_TITLE_GENRE_HINTS = [
     (re.compile(r"\bpunk\b", re.I), "Punk"),
 ]
 
-# Headfirst's Exchange event cards expose these tags, but its card parser does
-# not consistently associate the tag line with the corresponding event link.
-EVENT_GENRE_OVERRIDES = {
-    "newyearseveblowout": ["Punk", "Hardcore punk", "Post-hardcore", "Metal", "Grunge"],
-    "punkrockstarsintheireyes": ["Punk", "Pop punk", "Skate punk", "Hardcore-punk", "Alternative rock"],
-}
+# Genre vocabulary is applied globally to descriptions extracted from event pages.
+DESCRIPTION_GENRE_HINTS = [
+    (re.compile(r"\b(hardcore punk|hardcore|post-hardcore)\b", re.I), "Hardcore"),
+    (re.compile(r"\b(punk|punk rock|pop punk|skate punk)\b", re.I), "Punk"),
+    (re.compile(r"\b(post-punk)\b", re.I), "Post-punk"),
+    (re.compile(r"\b(heavy metal|metalcore|deathcore|metal)\b", re.I), "Metal"),
+    (re.compile(r"\b(indie rock|indie pop|indie)\b", re.I), "Indie"),
+    (re.compile(r"\b(electronic|electronica|synth-pop|synthpop)\b", re.I), "Electronic"),
+    (re.compile(r"\btechno\b", re.I), "Techno"),
+    (re.compile(r"\bhouse\b", re.I), "House"),
+    (re.compile(r"\b(drum & bass|drum and bass|dnb)\b", re.I), "Drum and bass"),
+    (re.compile(r"\b(hip-hop|hip hop|rap)\b", re.I), "Hip-hop"),
+    (re.compile(r"\bjazz\b", re.I), "Jazz"),
+    (re.compile(r"\bblues\b", re.I), "Blues"),
+    (re.compile(r"\b(folk|singer-songwriter)\b", re.I), "Folk"),
+    (re.compile(r"\b(reggae|ska|dub)\b", re.I), "Reggae"),
+    (re.compile(r"\bsoul\b", re.I), "Soul"),
+    (re.compile(r"\bfunk\b", re.I), "Funk"),
+    (re.compile(r"\b(country|bluegrass)\b", re.I), "Country"),
+]
 
 
 def fetch(url):
@@ -73,6 +87,33 @@ def fetch(url):
         if response.status >= 400:
             raise RuntimeError(f"HTTP {response.status}")
         return response.read().decode("utf-8", "replace")
+
+def event_page_description(page):
+    """Extract descriptions from common metadata and Event JSON-LD."""
+    patterns = [
+        r'<meta[^>]+(?:name|property)=["\\'](?:description|og:description|twitter:description)["\\'][^>]+content=["\\'](.*?)["\\']',
+        r'<meta[^>]+content=["\\'](.*?)["\\'][^>]+(?:name|property)=["\\'](?:description|og:description|twitter:description)["\\']',
+        r'"description"\\s*:\\s*"((?:\\\\.|[^"\\\\])*)"'
+    ]
+    values = []
+    for pattern in patterns:
+        values.extend(re.findall(pattern, page, re.I | re.S))
+    clean = []
+    for value in values:
+        value = html.unescape(re.sub(r"<[^>]+>", " ", value))
+        value = " ".join(value.replace("\\\\n", " ").split())
+        if value and value not in clean:
+            clean.append(value)
+    return " ".join(clean)[:2500]
+
+
+def genres_from_description(description):
+    found = []
+    for pattern, genre in DESCRIPTION_GENRE_HINTS:
+        if pattern.search(description or "") and genre not in found:
+            found.append(genre)
+    return found
+
 
 def walk_events(value):
     if isinstance(value, list):
@@ -627,6 +668,22 @@ def main():
                     combined.append(candidate)
             old["eventPages"] = combined
             old["url"] = sorted(combined, key=lambda x: PAGE_PRIORITY.get(x.get("type"), 9))[0]["url"]
+    # Fetch missing event-page descriptions in batches; cached descriptions are
+    # retained in events.json so future refreshes continue through the backlog.
+    description_queue = [
+        event for event in merged.values()
+        if not event.get("eventDescription")
+        and url_host(event.get("url")) in ("headfirstbristol.co.uk", "theklabristol.co.uk",
+                                           "thefleece.co.uk", "thelouisiana.net",
+                                           "bristolbeacon.org", "gigantic.com", "skiddle.com")
+    ]
+    for event in description_queue[:60]:
+        try:
+            event["eventDescription"] = event_page_description(fetch(event["url"]))
+        except Exception as exc:
+            print(f"Event description skipped for {event.get('name')!r}: {exc}")
+        time.sleep(0.25)
+
     # Rebuild artist names from trustworthy performer metadata or the cleaned event title.
     # Do not reuse legacy split results: those caused solo acts to become multi-act events.
     unresolved = []
@@ -654,6 +711,9 @@ def main():
     for event in merged.values():
         acts = event.get("artists") or []
         source_genres = credible_genres(event.get("sourceGenres"))
+        description_genres = genres_from_description(event.get("eventDescription", ""))
+        if description_genres:
+            source_genres = list(dict.fromkeys(source_genres + description_genres))
         per_act = [credible_genres(artist_genres.get(mb_key(act), [])) for act in acts]
         primary_act_genres = [tags[0] for tags in per_act if tags]
         if len(acts) > 1:
@@ -668,8 +728,7 @@ def main():
         else:
             artist_tags = per_act[0] if per_act else []
             title_genres = [genre for pattern, genre in EVENT_TITLE_GENRE_HINTS if pattern.search(event.get("name", ""))]
-            event_override = EVENT_GENRE_OVERRIDES.get(mb_key(event.get("name", "")), [])
-            selected = artist_tags or source_genres or event_override or title_genres or ["Uncategorised"]
+            selected = artist_tags or source_genres or title_genres or ["Uncategorised"]
         event["genres"] = [selected[0]]
         event["otherGenres"] = list(dict.fromkeys(selected[1:]))
         event["genreEtAl"] = bool(event["otherGenres"])
