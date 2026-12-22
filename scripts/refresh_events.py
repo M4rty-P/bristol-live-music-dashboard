@@ -106,7 +106,18 @@ def event_page_description(page):
         value = " ".join(value.replace("\\n", " ").split())
         if value and value not in clean:
             clean.append(value)
-    return " ".join(clean)[:2500]
+    # Headfirst pages put the useful event copy in the visible body, not the
+    # meta description. Strip site chrome and collect the remaining page text.
+    body_match = re.search(r"<body\\b[^>]*>(.*?)</body>", page, re.I | re.S)
+    if body_match:
+        body = body_match.group(1)
+        body = re.sub(r"<(script|style|svg|nav|footer|header|form)\\b[^>]*>.*?</\\1>", " ", body, flags=re.I | re.S)
+        body = re.sub(r"<[^>]+>", " ", body)
+        body = html.unescape(body)
+        body = " ".join(body.split())
+        if body and body not in clean:
+            clean.append(body)
+    return " ".join(clean)[:5000]
 
 
 def genres_from_description(description):
@@ -679,7 +690,7 @@ def main():
                                            "thefleece.co.uk", "thelouisiana.net",
                                            "bristolbeacon.org", "gigantic.com", "skiddle.com")
     ]
-    for event in description_queue[:60]:
+    for event in description_queue[:120]:
         try:
             event["eventDescription"] = event_page_description(fetch(event["url"]))
         except Exception as exc:
@@ -688,8 +699,7 @@ def main():
 
     # Rebuild artist names from trustworthy performer metadata or the cleaned event title.
     # Do not reuse legacy split results: those caused solo acts to become multi-act events.
-    unresolved = []
-    for event in merged.values():
+    # Discard legacy empty lookups: they were failed/no-match results, not genre evidence.\n    artist_genres = {k: v for k, v in artist_genres.items() if v}\n    unresolved = []\n    for event in merged.values():
         artists = event.get("performerNames") or split_event_artists(event.get("name"))
         event["artists"] = artists
         for artist in artists:
@@ -701,7 +711,7 @@ def main():
     # Work through the backlog promptly while staying within MusicBrainz's
     # conservative request rate. Failed/no-match lookups are not cached, so
     # they can be retried after artist-name cleanup or a later source refresh.
-    for artist in unresolved[:100]:
+    for artist in unresolved[:20]:
         try:
             found_genres = musicbrainz_artist_genres(artist)
             if found_genres:
