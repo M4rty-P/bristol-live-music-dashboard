@@ -264,24 +264,24 @@ def ticket_details_from_description(description):
     text = html.unescape(str(description or ""))
     clean = " ".join(text.split())
     lower = clean.casefold()
-    if re.search(r"\\b(?:free entry|free admission|admission is free|no cover charge)\\b", lower):
+    if re.search(r"\b(?:free entry|free admission|admission is free|no cover charge)\b", lower):
         return "Free"
-    if re.search(r"\\b(?:pay what you can|pay what you want|pwyc|pay-what-you-can)\\b", lower):
-        suggested = re.search(r"(?:suggested donation|suggested price|from)\\s*£\\s*(\\d+(?:\\.\\d{1,2})?)", clean, re.I)
+    if re.search(r"\b(?:pay what you can|pay what you want|pwyc|pay-what-you-can)\b", lower):
+        suggested = re.search(r"(?:suggested donation|suggested price|from)\s*£\s*(\d+(?:\.\d{1,2})?)", clean, re.I)
         return "Pay what you can" + (f" (suggested £{suggested.group(1)})" if suggested else "")
     # Match pound-denominated prices only; avoid interpreting dates, times or
     # incidental numbers as ticket prices.
-    range_match = re.search(r"£\\s*(\\d+(?:\\.\\d{1,2})?)\\s*(?:-|–|to)\\s*£\\s*(\\d+(?:\\.\\d{1,2})?)", clean, re.I)
+    range_match = re.search(r"£\s*(\d+(?:\.\d{1,2})?)\s*(?:-|–|to)\s*£\s*(\d+(?:\.\d{1,2})?)", clean, re.I)
     if range_match:
         return f"£{range_match.group(1)}–£{range_match.group(2)}"
-    price_match = re.search(r"£\\s*(\\d+(?:\\.\\d{1,2})?)", clean, re.I)
+    price_match = re.search(r"£\s*(\d+(?:\.\d{1,2})?)", clean, re.I)
     if price_match:
         amount = price_match.group(1)
-        fee = re.search(r"£\\s*" + re.escape(amount) + r"\\s*\\+\\s*(\\d+)p", clean, re.I)
+        fee = re.search(r"£\s*" + re.escape(amount) + r"\s*\+\s*(\d+)p", clean, re.I)
         if fee:
             return f"£{amount} + {fee.group(1)}p booking fee"
         return f"£{amount}"
-    if re.search(r"\\bfree (?:gig|event|show)\\b", lower):
+    if re.search(r"\bfree (?:gig|event|show)\b", lower):
         return "Free"
     return "Not announced"
 
