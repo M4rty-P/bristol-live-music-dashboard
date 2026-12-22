@@ -24,6 +24,11 @@ SOURCES = [
     "https://gigxchange.app/gigs/directory/bristol?page=5",
     "https://gigxchange.app/gigs/venues/bristol/exchange",
     "https://www.headfirstbristol.co.uk/gigs-and-live-music",
+    "https://www.headfirstbristol.co.uk/whats-on/exchange",
+    "https://www.headfirstbristol.co.uk/whats-on/strange-brew",
+    "https://www.headfirstbristol.co.uk/whats-on/the-louisiana",
+    "https://www.headfirstbristol.co.uk/whats-on/the-canteen",
+    "https://www.headfirstbristol.co.uk/whats-on/jam-jar",
     "https://www.thelouisiana.net/events",
     "https://www.skiddle.com/gigs/Bristol-/",
     "https://www.theklabristol.co.uk/live/",
@@ -242,16 +247,25 @@ def headfirst_events(page, source_url):
         before = body[:link.get("start", 0)]
         date_matches = list(date_re.finditer(before[-900:]))
         venue_matches = list(re.finditer(r"—\s*([^\n]+)", before[-500:]))
-        if not date_matches or not venue_matches:
-            continue
-        dm = date_matches[-1]
-        day, month_name = dm.groups()
-        month = dt.datetime.strptime(month_name, "%B").month
+        if date_matches:
+            day, month_name = date_matches[-1].groups()
+            month = dt.datetime.strptime(month_name, "%B").month
+            venue = venue_matches[-1].group(1).strip(" -—") if venue_matches else ""
+        else:
+            slug_date = re.search(r"/(mon|tue|wed|thu|fri|sat|sun)-(\d{1,2})-([a-z]{3})-", parsed.path, re.I)
+            if not slug_date:
+                continue
+            day, month_abbr = slug_date.group(2), slug_date.group(3).lower()
+            month = dt.datetime.strptime(month_abbr.title(), "%b").month
+            venue_slug = urllib.parse.urlparse(source_url).path.rstrip("/").split("/")[-1]
+            venue_names = {"exchange": "Exchange", "strange-brew": "Strange Brew",
+                           "the-louisiana": "The Louisiana", "the-canteen": "The Canteen",
+                           "jam-jar": "The Jam Jar"}
+            venue = venue_names.get(venue_slug, venue_slug.replace("-", " ").title())
         year = dt.datetime.now(dt.timezone.utc).year
         event_date = dt.date(year, month, int(day))
         if event_date.isoformat() < TODAY:
             event_date = dt.date(year + 1, month, int(day))
-        venue = venue_matches[-1].group(1).strip(" -—")
         if not venue or OUTSIDE.search(venue):
             continue
         key = (title_key(title), event_date.isoformat(), title_key(venue))
@@ -364,7 +378,7 @@ def main():
                     discovered.append(event)
             if "gigantic.com/venue/bristol/" in source:
                 discovered.extend(gigantic_events(page, source))
-            if "headfirstbristol.co.uk/gigs-and-live-music" in source:
+            if "headfirstbristol.co.uk/" in source:
                 discovered.extend(headfirst_events(page, source))
         except Exception as exc:
             failed.append(f"{source}: {exc}")
