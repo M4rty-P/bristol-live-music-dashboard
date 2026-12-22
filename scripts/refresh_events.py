@@ -91,9 +91,9 @@ def fetch(url):
 def event_page_description(page):
     """Extract descriptions from common metadata and Event JSON-LD."""
     patterns = [
-        r'<meta[^>]+(?:name|property)=["\\'](?:description|og:description|twitter:description)["\\'][^>]+content=["\\'](.*?)["\\']',
-        r'<meta[^>]+content=["\\'](.*?)["\\'][^>]+(?:name|property)=["\\'](?:description|og:description|twitter:description)["\\']',
-        r'"description"\\s*:\\s*"((?:\\\\.|[^"\\\\])*)"'
+        r"<meta[^>]+(?:name|property)=[\"'](?:description|og:description|twitter:description)[\"'][^>]+content=[\"'](.*?)[\"']",
+        r"<meta[^>]+content=[\"'](.*?)[\"'][^>]+(?:name|property)=[\"'](?:description|og:description|twitter:description)[\"']",
+        r"\"description\"\s*:\s*\"((?:\\\\.|[^\"\\\\])*)\""
     ]
     values = []
     for pattern in patterns:
@@ -101,7 +101,7 @@ def event_page_description(page):
     clean = []
     for value in values:
         value = html.unescape(re.sub(r"<[^>]+>", " ", value))
-        value = " ".join(value.replace("\\\\n", " ").split())
+        value = " ".join(value.replace("\\n", " ").split())
         if value and value not in clean:
             clean.append(value)
     return " ".join(clean)[:2500]
