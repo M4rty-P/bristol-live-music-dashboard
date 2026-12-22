@@ -146,55 +146,73 @@ class ListingParser(HTMLParser):
 
 
 def gigantic_events(page, source_url):
-    """Extract dated event cards from Gigantic venue pages without JSON-LD."""
+    """Extract only Gigantic ticket URLs with an explicit Bristol venue and event date.
+
+    The previous implementation paired each visible date with the nearest link on
+    the page. Gigantic pages contain navigation, address and ticket links, so that
+    approach generated false events and incorrect dates. The ticket URL is the
+    authoritative source for the event date and venue; the event slug supplies a
+    fallback title when the link text is only a date or a generic call to action.
+    """
     parser = ListingParser()
     parser.feed(page)
-    visible = parser.text()
-    if not visible:
-        return []
-    venue = "Thekla" if "/thekla" in source_url.lower() else "The Fleece"
-    dates = re.compile(
-        r"\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\.?\s+"
-        r"(\d{1,2})(?:st|nd|rd|th)?\s+"
-        r"(January|February|March|April|May|June|July|August|September|October|November|December)\s+(20\d{2})\b",
-        re.I)
-    months = {name.lower(): number for number, name in enumerate(
-        ("January", "February", "March", "April", "May", "June",
-         "July", "August", "September", "October", "November", "December"), 1)}
     results = []
-    for match in dates.finditer(visible):
+    seen = set()
+    ticket_path = re.compile(
+        r"/([a-z0-9][a-z0-9-]*?)-tickets/bristol-(thekla|the-fleece)/"
+        r"(20\d{2})-(\d{2})-(\d{2})(?:-\d{2}-\d{2})?(?:/|$)",
+        re.I,
+    )
+    generic_labels = {
+        "book tickets", "find more tickets & information",
+        "contact venue for tickets", "join waiting list",
+        "tickets", "buy tickets", "more info",
+    }
+    for link in parser.links:
+        href = link.get("href", "")
+        parsed = urllib.parse.urlparse(href)
+        host = parsed.netloc.lower().removeprefix("www.")
+        if host != "gigantic.com" or parsed.scheme != "https":
+            continue
+        match = ticket_path.search(parsed.path)
+        if not match:
+            continue
+        slug, venue_slug, year, month, day = match.groups()
         try:
-            date = dt.date(int(match.group(3)), months[match.group(2).lower()], int(match.group(1)))
+            date = dt.date(int(year), int(month), int(day))
         except ValueError:
             continue
         if date.isoformat() < TODAY:
             continue
-        pos = match.start()
-        candidates = [link for link in parser.links
-                      if abs(((link.get("start", 0) + link.get("end", 0)) // 2) - pos) < 900]
-        candidates.sort(key=lambda link: abs(((link.get("start", 0) + link.get("end", 0)) // 2) - pos))
-        chosen = None
-        for link in candidates:
-            href = link.get("href", "")
-            label = " ".join(link.get("text", "").split()).strip()
-            if ("gigantic.com" not in urllib.parse.urlparse(href).netloc.lower()
-                    or "/venue/" in href or not label
-                    or label.lower() in {"book tickets", "find more tickets & information",
-                                          "contact venue for tickets", "join waiting list"}):
-                continue
-            if len(label) > 3:
-                chosen = (label, href)
-                break
-        if not chosen:
-            continue
-        name, url = chosen
-        name = re.sub(r"\s+", " ", html.unescape(name)).strip(" -|")
+        venue = "Thekla" if venue_slug.lower() == "thekla" else "The Fleece"
+        label = " ".join(html.unescape(link.get("text", "")).split()).strip(" -|")
+        # Date-only labels are not artist names. Prefer the event-specific URL slug.
+        label_is_date = bool(re.fullmatch(
+            r"(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\.?\s+"
+            r"\d{1,2}(?:st|nd|rd|th)?\s+"
+            r"(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+20\d{2}",
+            label, re.I))
+        if not label or label.lower() in generic_labels or label_is_date:
+            name = re.sub(r"-+", " ", slug).title()
+        else:
+            name = label
+        name = re.sub(r"\s+", " ", name).strip(" -|")
         if not name or name.lower() in {"thekla", "the fleece", "bristol"}:
             continue
-        results.append({"name": name, "genres": ["Live music"], "date": date.isoformat(),
-                        "venue": venue, "tickets": "Not announced", "url": url, "status": ""})
+        key = (name.casefold(), date.isoformat(), venue.casefold())
+        if key in seen:
+            continue
+        seen.add(key)
+        results.append({
+            "name": name,
+            "genres": ["Live music"],
+            "date": date.isoformat(),
+            "venue": venue,
+            "tickets": "Not announced",
+            "url": href,
+            "status": "",
+        })
     return results
-
 
 def seed_events():
     source = INDEX.read_text(encoding="utf-8")
