@@ -48,6 +48,13 @@ ALLOWED_HOSTS = ("gigxchange.app", "theklabristol.co.uk", "gigantic.com",
 OUTSIDE = re.compile(r"\b(Bath|Cheltenham|Glastonbury|Weston[- ]super[- ]Mare|Portishead|Keynsham|Yate|Thornbury|Clevedon|Nailsea|Cardiff|Exeter|Gloucester)\b", re.I)
 UA = "Mozilla/5.0 (compatible; BristolLiveMusicDashboard/1.0; +https://github.com/M4rty-P/bristol-live-music-dashboard)"
 
+# Verified artist-level classifications where general-purpose databases do not
+# reliably identify the act. Keys use mb_key(); order is primary genre first.
+ARTIST_GENRE_OVERRIDES = {
+    "marcusjames": ["Electronic", "Alternative electronic", "Jazz"],
+}
+
+
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/ld+json"})
     with urllib.request.urlopen(req, timeout=22) as response:
@@ -615,7 +622,9 @@ def main():
         event["artists"] = artists
         for artist in artists:
             key = mb_key(artist)
-            if key and key not in artist_genres and artist not in unresolved:
+            if key in ARTIST_GENRE_OVERRIDES:
+                artist_genres[key] = ARTIST_GENRE_OVERRIDES[key]
+            elif key and key not in artist_genres and artist not in unresolved:
                 unresolved.append(artist)
     # Work through the backlog promptly while staying within MusicBrainz's
     # conservative request rate. Failed/no-match lookups are not cached, so
