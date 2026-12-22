@@ -778,7 +778,7 @@ def main():
     description_queue = [
         event for event in merged.values()
         if event.get("eventDescriptionVersion") != 4
-        and int(event.get("eventDescriptionAttempts", 0) or 0) < 3
+        and int(event.get("eventDescriptionAttempts", 0) or 0) < 6
         and url_host(event.get("url")) in ("headfirstbristol.co.uk", "theklabristol.co.uk",
                                            "thefleece.co.uk", "thelouisiana.net",
                                            "bristolbeacon.org", "gigantic.com", "skiddle.com")
@@ -786,11 +786,24 @@ def main():
     # Fetch all eligible event pages concurrently. Sequential batches left most
     # Headfirst pages untouched and repeatedly retried pages with empty metadata.
     def fetch_description(event):
-        try:
-            return event, event_page_description(fetch(event["url"])), True
-        except Exception as exc:
-            print(f"Event description skipped for {event.get('name')!r}: {exc}")
-            return event, "", False
+        for retry in range(4):
+            try:
+                page = fetch(event["url"])
+                return event, event_page_description(page), True
+            except urllib.error.HTTPError as exc:
+                if exc.code not in (429, 500, 502, 503, 504) or retry == 3:
+                    print(f"Event description skipped for {event.get('name')!r}: {exc}")
+                    return event, "", False
+                retry_after = exc.headers.get("Retry-After", "")
+                try:
+                    delay = min(60, max(2, int(retry_after)))
+                except (TypeError, ValueError):
+                    delay = min(60, 3 * (2 ** retry))
+                print(f"Retrying event page for {event.get('name')!r} after HTTP {exc.code} in {delay}s")
+                time.sleep(delay)
+            except Exception as exc:
+                print(f"Event description skipped for {event.get('name')!r}: {exc}")
+                return event, "", False
 
     with ThreadPoolExecutor(max_workers=2) as executor:
         futures = [executor.submit(fetch_description, event) for event in description_queue]
