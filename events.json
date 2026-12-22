@@ -3,7 +3,7 @@
     {
       "name": "Point Zero in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2026-12-22",
       "venue": "Exchange",
@@ -17,14 +17,17 @@
         }
       ],
       "artists": [
-        "Point Zero in Bristol",
         "Point Zero"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Eliza & the Pinstripes in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2026-12-22",
       "venue": "The Canteen",
@@ -38,15 +41,17 @@
         }
       ],
       "artists": [
-        "Eliza",
-        "the Pinstripes in Bristol",
-        "the Pinstripes"
-      ]
+        "Eliza & the Pinstripes"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Marcus James in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2026-12-22",
       "venue": "The Louisiana",
@@ -60,14 +65,17 @@
         }
       ],
       "artists": [
-        "Marcus James in Bristol",
         "Marcus James"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Punk Rock Stars in Their Eyes in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2026-12-23",
       "venue": "Exchange",
@@ -81,9 +89,12 @@
         }
       ],
       "artists": [
-        "Punk Rock Stars in Their Eyes in Bristol",
         "Punk Rock Stars in Their Eyes"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Winter Whine 9: Handstand Papi B2B Yusuf Suave",
@@ -102,15 +113,18 @@
         }
       ],
       "artists": [
-        "Winter Whine 9: Handstand Papi B2B Yusuf Suave",
         "Winter Whine 9: Handstand Papi",
         "Yusuf Suave"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Xmas Gooch DJ Night - Rubba in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2026-12-29",
       "venue": "The Canteen",
@@ -124,14 +138,17 @@
         }
       ],
       "artists": [
-        "Xmas Gooch DJ Night - Rubba in Bristol",
         "Xmas Gooch DJ Night - Rubba"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Xmas Gooch DJ Night - Paulo Fernandez in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2026-12-30",
       "venue": "The Canteen",
@@ -145,14 +162,17 @@
         }
       ],
       "artists": [
-        "Xmas Gooch DJ Night - Paulo Fernandez in Bristol",
         "Xmas Gooch DJ Night - Paulo Fernandez"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "New Year's Eve Blowout in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2026-12-31",
       "venue": "Exchange",
@@ -166,9 +186,12 @@
         }
       ],
       "artists": [
-        "New Year's Eve Blowout in Bristol",
         "New Year's Eve Blowout"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "NEW YEARS EVE 26/27: PARADISCO DJs + SPECIAL GUESTS",
@@ -189,12 +212,16 @@
       "artists": [
         "NEW YEARS EVE 26/27: PARADISCO DJs",
         "SPECIAL GUESTS"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "NYE @ THE CANTEEN - DJ HIPHOPPAPOTAMUS TAKEOVER in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2026-12-31",
       "venue": "The Canteen",
@@ -208,9 +235,12 @@
         }
       ],
       "artists": [
-        "NYE @ THE CANTEEN - DJ HIPHOPPAPOTAMUS TAKEOVER in Bristol",
         "NYE @ THE CANTEEN - DJ HIPHOPPAPOTAMUS TAKEOVER"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Jam Jar NYE - Tropical Heatwave",
@@ -230,12 +260,16 @@
       ],
       "artists": [
         "The Jam Jar NYE - Tropical Heatwave"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Breakfast Presents NYE At The Louis at The Louisiana",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2026-12-31",
       "venue": "The Louisiana",
@@ -249,15 +283,17 @@
         }
       ],
       "artists": [
-        "Breakfast",
-        "NYE At The Louis at The Louisiana",
-        "Breakfast Presents NYE At The Louis at The Louisiana"
-      ]
+        "Breakfast Presents NYE"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Breakfast Presents NYE At The Louis in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2026-12-31",
       "venue": "The Louisiana",
@@ -271,10 +307,12 @@
         }
       ],
       "artists": [
-        "Breakfast",
-        "NYE At The Louis in Bristol",
-        "Breakfast Presents NYE At The Louis"
-      ]
+        "Breakfast Presents NYE"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Strange Brew x New Years Day",
@@ -294,12 +332,16 @@
       ],
       "artists": [
         "Strange Brew x New Years Day"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Boogability - DJ night til 2am in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-02",
       "venue": "The Canteen",
@@ -313,9 +355,12 @@
         }
       ],
       "artists": [
-        "Boogability - DJ night til 2am in Bristol",
         "Boogability - DJ night til 2am"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "LA BOMBA’s alternative NYE",
@@ -335,12 +380,16 @@
       ],
       "artists": [
         "LA BOMBA’s alternative NYE"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "New year Open Mic in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-02",
       "venue": "The Louisiana",
@@ -354,14 +403,17 @@
         }
       ],
       "artists": [
-        "New year Open Mic in Bristol",
         "New year Open Mic"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Metalheads Against Domestic Violence in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-03",
       "venue": "Exchange",
@@ -375,9 +427,12 @@
         }
       ],
       "artists": [
-        "Metalheads Against Domestic Violence in Bristol",
         "Metalheads Against Domestic Violence"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Sunday Sessions Live Bristol",
@@ -397,7 +452,11 @@
       ],
       "artists": [
         "Sunday Sessions Live Bristol"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Up Next, ft. – local band showcase",
@@ -417,12 +476,18 @@
       ],
       "artists": [
         "Up Next, ft. – local band showcase"
-      ]
+      ],
+      "sourceGenres": [
+        "Local bands"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Singer/Songwriter Sessions in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-04",
       "venue": "The Canteen",
@@ -436,14 +501,17 @@
         }
       ],
       "artists": [
-        "The Singer/Songwriter Sessions in Bristol",
         "The Singer/Songwriter Sessions"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Roots, Reggae and Dub Jam in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-05",
       "venue": "The Canteen",
@@ -457,14 +525,17 @@
         }
       ],
       "artists": [
-        "Roots, Reggae and Dub Jam in Bristol",
         "Roots, Reggae and Dub Jam"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Black Math in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-06",
       "venue": "Exchange",
@@ -478,9 +549,12 @@
         }
       ],
       "artists": [
-        "Black Math in Bristol",
         "Black Math"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Claudine + In Silver + Scarlet Reading in Bristol",
@@ -501,14 +575,17 @@
       "artists": [
         "Claudine",
         "In Silver",
-        "Scarlet Reading in Bristol",
         "Scarlet Reading"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Canteen Salsa Social in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-06",
       "venue": "The Canteen",
@@ -522,9 +599,12 @@
         }
       ],
       "artists": [
-        "The Canteen Salsa Social in Bristol",
         "The Canteen Salsa Social"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "TRAITORS + BLUE TOUCH PAPER + ALPINE in Bristol",
@@ -545,14 +625,19 @@
       "artists": [
         "TRAITORS",
         "BLUE TOUCH PAPER",
-        "ALPINE in Bristol",
         "ALPINE"
-      ]
+      ],
+      "sourceGenres": [
+        "deathcore"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Rebecca Spooner in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-07",
       "venue": "Exchange",
@@ -566,9 +651,12 @@
         }
       ],
       "artists": [
-        "Rebecca Spooner in Bristol",
         "Rebecca Spooner"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Vinnie Caruana / Matt Embree in Bristol",
@@ -588,14 +676,17 @@
       ],
       "artists": [
         "Vinnie Caruana",
-        "Matt Embree in Bristol",
         "Matt Embree"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Cypher Space in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-07",
       "venue": "The Canteen",
@@ -609,9 +700,12 @@
         }
       ],
       "artists": [
-        "Cypher Space in Bristol",
         "Cypher Space"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Gnatcatcher | Defender | Candar in Bristol",
@@ -630,14 +724,19 @@
         }
       ],
       "artists": [
-        "Gnatcatcher | Defender | Candar in Bristol",
-        "Gnatcatcher | Defender | Candar"
-      ]
+        "Gnatcatcher",
+        "Defender",
+        "Candar"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "CIARS in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-08",
       "venue": "Exchange",
@@ -651,14 +750,17 @@
         }
       ],
       "artists": [
-        "CIARS in Bristol",
         "CIARS"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Problem Souls in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-08",
       "venue": "Exchange",
@@ -672,9 +774,12 @@
         }
       ],
       "artists": [
-        "The Problem Souls in Bristol",
         "The Problem Souls"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Every Day + DJ Mook til late in Bristol",
@@ -694,9 +799,12 @@
       ],
       "artists": [
         "Every Day",
-        "DJ Mook til late in Bristol",
         "DJ Mook til late"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "DOGWATER",
@@ -716,12 +824,16 @@
       ],
       "artists": [
         "DOGWATER"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Flo Breeze in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-09",
       "venue": "Exchange",
@@ -735,14 +847,17 @@
         }
       ],
       "artists": [
-        "Flo Breeze in Bristol",
         "Flo Breeze"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Hot Chip in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-09",
       "venue": "Strange Brew",
@@ -756,9 +871,12 @@
         }
       ],
       "artists": [
-        "Hot Chip in Bristol",
         "Hot Chip"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Dusk Art Rhythm Quartet + DJ Rubba til late in Bristol",
@@ -778,14 +896,17 @@
       ],
       "artists": [
         "Dusk Art Rhythm Quartet",
-        "DJ Rubba til late in Bristol",
         "DJ Rubba til late"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Cool Hair Cuts for Boys in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-09",
       "venue": "The Louisiana",
@@ -799,9 +920,12 @@
         }
       ],
       "artists": [
-        "Cool Hair Cuts for Boys in Bristol",
         "Cool Hair Cuts for Boys"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Meet Your Feet",
@@ -825,7 +949,13 @@
       ],
       "artists": [
         "Meet Your Feet"
-      ]
+      ],
+      "sourceGenres": [
+        "Indie"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Bristol Sunday Art",
@@ -849,12 +979,16 @@
       ],
       "artists": [
         "Bristol Sunday Art"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "James Walsh in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-10",
       "venue": "Exchange",
@@ -868,14 +1002,17 @@
         }
       ],
       "artists": [
-        "James Walsh in Bristol",
         "James Walsh"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Visions Of Disfigurement in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-10",
       "venue": "Exchange",
@@ -889,9 +1026,12 @@
         }
       ],
       "artists": [
-        "Visions Of Disfigurement in Bristol",
         "Visions Of Disfigurement"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Sunday Sessions w/ DJ Jai in Bristol",
@@ -911,14 +1051,17 @@
       ],
       "artists": [
         "Sunday Sessions",
-        "DJ Jai in Bristol",
         "DJ Jai"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Punks for Malawi in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-11",
       "venue": "Exchange",
@@ -932,14 +1075,17 @@
         }
       ],
       "artists": [
-        "Punks for Malawi in Bristol",
         "Punks for Malawi"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Cwtch in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-11",
       "venue": "Exchange",
@@ -953,14 +1099,17 @@
         }
       ],
       "artists": [
-        "The Cwtch in Bristol",
         "The Cwtch"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Shanty-Oke in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-11",
       "venue": "The Canteen",
@@ -974,9 +1123,12 @@
         }
       ],
       "artists": [
-        "Shanty-Oke in Bristol",
         "Shanty-Oke"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Foli - Bristol Djembe Players",
@@ -1000,12 +1152,16 @@
       ],
       "artists": [
         "Foli - Bristol Djembe Players"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "5AM FIRE ALARM in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-11",
       "venue": "The Louisiana",
@@ -1019,14 +1175,17 @@
         }
       ],
       "artists": [
-        "5AM FIRE ALARM in Bristol",
         "5AM FIRE ALARM"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "JGrrey in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-12",
       "venue": "Exchange",
@@ -1040,14 +1199,17 @@
         }
       ],
       "artists": [
-        "JGrrey in Bristol",
         "JGrrey"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Canteen Jazz Session in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-12",
       "venue": "The Canteen",
@@ -1061,14 +1223,17 @@
         }
       ],
       "artists": [
-        "The Canteen Jazz Session in Bristol",
         "The Canteen Jazz Session"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "BLUE TOUCH PAPER HEADLINE in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-13",
       "venue": "Exchange",
@@ -1082,14 +1247,17 @@
         }
       ],
       "artists": [
-        "BLUE TOUCH PAPER HEADLINE in Bristol",
         "BLUE TOUCH PAPER HEADLINE"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Racehorse in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-13",
       "venue": "Exchange",
@@ -1103,14 +1271,17 @@
         }
       ],
       "artists": [
-        "Racehorse in Bristol",
         "Racehorse"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Barrel House Vipers in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-13",
       "venue": "The Canteen",
@@ -1124,9 +1295,12 @@
         }
       ],
       "artists": [
-        "Barrel House Vipers in Bristol",
         "Barrel House Vipers"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "SOFT BUTCH",
@@ -1146,7 +1320,11 @@
       ],
       "artists": [
         "SOFT BUTCH"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "EFFECTIVES + BELISHAS + LAYLA LUV in Bristol",
@@ -1167,9 +1345,12 @@
       "artists": [
         "EFFECTIVES",
         "BELISHAS",
-        "LAYLA LUV in Bristol",
         "LAYLA LUV"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Punch Brothers",
@@ -1189,12 +1370,18 @@
       ],
       "artists": [
         "Punch Brothers"
-      ]
+      ],
+      "sourceGenres": [
+        "Bluegrass"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Free Life District in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-14",
       "venue": "Exchange",
@@ -1208,14 +1395,17 @@
         }
       ],
       "artists": [
-        "Free Life District in Bristol",
         "Free Life District"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Hit Like A Girl in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-14",
       "venue": "Exchange",
@@ -1229,14 +1419,17 @@
         }
       ],
       "artists": [
-        "Hit Like A Girl in Bristol",
         "Hit Like A Girl"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Will Edmunds Trio in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-14",
       "venue": "The Canteen",
@@ -1250,9 +1443,12 @@
         }
       ],
       "artists": [
-        "Will Edmunds Trio in Bristol",
         "Will Edmunds Trio"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Lokkhi Terra meets Dele Sosimi at The Jam Jar",
@@ -1271,13 +1467,17 @@
         }
       ],
       "artists": [
-        "Lokkhi Terra meets Dele Sosimi at The Jam Jar"
-      ]
+        "Lokkhi Terra meets Dele Sosimi"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Lokkhi Terra meets Dele Sosimi in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-14",
       "venue": "The Jam Jar",
@@ -1291,14 +1491,17 @@
         }
       ],
       "artists": [
-        "Lokkhi Terra meets Dele Sosimi in Bristol",
         "Lokkhi Terra meets Dele Sosimi"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Ya Know What I Mean & Friends",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-14",
       "venue": "The Jam Jar",
@@ -1312,9 +1515,12 @@
         }
       ],
       "artists": [
-        "Ya Know What I Mean",
-        "Friends"
-      ]
+        "Ya Know What I Mean & Friends"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "SESHODEN + GREY FLX in Bristol",
@@ -1334,9 +1540,12 @@
       ],
       "artists": [
         "SESHODEN",
-        "GREY FLX in Bristol",
         "GREY FLX"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Milk Carton Kids",
@@ -1356,7 +1565,13 @@
       ],
       "artists": [
         "The Milk Carton Kids"
-      ]
+      ],
+      "sourceGenres": [
+        "Folk"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Bristol Urban Wassail feat. Skimmity Hitchers + Guests in Bristol",
@@ -1376,14 +1591,17 @@
       ],
       "artists": [
         "Bristol Urban Wassail feat. Skimmity Hitchers",
-        "Guests in Bristol",
         "Guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Carniepunks in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-15",
       "venue": "Exchange",
@@ -1397,9 +1615,12 @@
         }
       ],
       "artists": [
-        "Carniepunks in Bristol",
         "Carniepunks"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Schwet with Tia Rosa, Suzanne Landier & Foot Foot in Bristol",
@@ -1419,10 +1640,12 @@
       ],
       "artists": [
         "Schwet",
-        "Tia Rosa, Suzanne Landier",
-        "Foot Foot in Bristol",
         "Tia Rosa, Suzanne Landier & Foot Foot"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Superficial Candid w/ Excelsior Ruth, Miss Tka , Amber and DJ Luke",
@@ -1443,7 +1666,11 @@
       "artists": [
         "Superficial Candid",
         "Excelsior Ruth, Miss Tka , Amber and DJ Luke"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Poor Old Dogs + DJ Isabella til late in Bristol",
@@ -1463,9 +1690,12 @@
       ],
       "artists": [
         "Poor Old Dogs",
-        "DJ Isabella til late in Bristol",
         "DJ Isabella til late"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Volta 45",
@@ -1485,7 +1715,11 @@
       ],
       "artists": [
         "Volta 45"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Rezillos",
@@ -1509,7 +1743,13 @@
       ],
       "artists": [
         "The Rezillos"
-      ]
+      ],
+      "sourceGenres": [
+        "Punk"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Getdown Services",
@@ -1529,12 +1769,18 @@
       ],
       "artists": [
         "Getdown Services"
-      ]
+      ],
+      "sourceGenres": [
+        "Indie"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Catfishing the Bottlemen in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-16",
       "venue": "Exchange",
@@ -1548,9 +1794,12 @@
         }
       ],
       "artists": [
-        "Catfishing the Bottlemen in Bristol",
         "Catfishing the Bottlemen"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Pilot Scheme album launch + Aether Valentine & The One Time Séance Band in Bristol",
@@ -1570,10 +1819,12 @@
       ],
       "artists": [
         "Pilot Scheme album launch",
-        "Aether Valentine",
-        "The One Time Séance Band in Bristol",
         "Aether Valentine & The One Time Séance Band"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Port-O-Ska + DJ Alchemyth til late in Bristol",
@@ -1593,9 +1844,12 @@
       ],
       "artists": [
         "Port-O-Ska",
-        "DJ Alchemyth til late in Bristol",
         "DJ Alchemyth til late"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Slippin' - Hugh Hardie, Submarine, Astralis, IN2U, MC Bluejay",
@@ -1615,12 +1869,16 @@
       ],
       "artists": [
         "Slippin' - Hugh Hardie, Submarine, Astralis, IN2U, MC Bluejay"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "EP Launch in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-16",
       "venue": "The Louisiana",
@@ -1634,14 +1892,17 @@
         }
       ],
       "artists": [
-        "EP Launch in Bristol",
         "EP Launch"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Amalfi in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-17",
       "venue": "Exchange",
@@ -1655,9 +1916,12 @@
         }
       ],
       "artists": [
-        "Amalfi in Bristol",
         "Amalfi"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "JUNIOR + Guests in Bristol",
@@ -1677,9 +1941,12 @@
       ],
       "artists": [
         "JUNIOR",
-        "Guests in Bristol",
         "Guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Soufian Saihi + Ricardo de Noronha in Bristol",
@@ -1699,9 +1966,12 @@
       ],
       "artists": [
         "Soufian Saihi",
-        "Ricardo de Noronha in Bristol",
         "Ricardo de Noronha"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Sunday Sessions w/ Jeeves Biscotti in Bristol",
@@ -1721,14 +1991,17 @@
       ],
       "artists": [
         "Sunday Sessions",
-        "Jeeves Biscotti in Bristol",
         "Jeeves Biscotti"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Caleb Caudle in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-18",
       "venue": "Exchange",
@@ -1742,14 +2015,17 @@
         }
       ],
       "artists": [
-        "Caleb Caudle in Bristol",
         "Caleb Caudle"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "DOOM OVER BRISTOL in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-18",
       "venue": "Exchange",
@@ -1763,9 +2039,12 @@
         }
       ],
       "artists": [
-        "DOOM OVER BRISTOL in Bristol",
         "DOOM OVER BRISTOL"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Old-Time Session w/ Michael Warburton in Bristol",
@@ -1785,9 +2064,12 @@
       ],
       "artists": [
         "Old-Time Session",
-        "Michael Warburton in Bristol",
         "Michael Warburton"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Foli - Bristol Djembe Players",
@@ -1811,7 +2093,11 @@
       ],
       "artists": [
         "Foli - Bristol Djembe Players"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Le Vent du Nord",
@@ -1831,12 +2117,18 @@
       ],
       "artists": [
         "Le Vent du Nord"
-      ]
+      ],
+      "sourceGenres": [
+        "Folk"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Beatallica in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-19",
       "venue": "Exchange",
@@ -1850,14 +2142,17 @@
         }
       ],
       "artists": [
-        "Beatallica in Bristol",
         "Beatallica"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Kin Club in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-19",
       "venue": "Exchange",
@@ -1871,9 +2166,12 @@
         }
       ],
       "artists": [
-        "Kin Club in Bristol",
         "Kin Club"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Marcel Lucont’s Whine List",
@@ -1897,7 +2195,11 @@
       ],
       "artists": [
         "Marcel Lucont’s Whine List"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Mario Bakuna Band perform Getz / Gilberto in Bristol",
@@ -1917,9 +2219,12 @@
       ],
       "artists": [
         "Mario Bakuna Band perform Getz",
-        "Gilberto in Bristol",
         "Gilberto"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Silhouette + supports in Bristol",
@@ -1939,9 +2244,12 @@
       ],
       "artists": [
         "Silhouette",
-        "supports in Bristol",
         "supports"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Dave Hause & The Mermaid + Sincere Engineer",
@@ -1964,13 +2272,20 @@
         }
       ],
       "artists": [
-        "Dave Hause The Mermaid"
-      ]
+        "Dave Hause & The Mermaid",
+        "Sincere Engineer"
+      ],
+      "sourceGenres": [
+        "Punk"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Postman in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-20",
       "venue": "Exchange",
@@ -1984,14 +2299,17 @@
         }
       ],
       "artists": [
-        "Postman in Bristol",
         "Postman"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Stan Elliott in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-20",
       "venue": "Exchange",
@@ -2005,9 +2323,12 @@
         }
       ],
       "artists": [
-        "Stan Elliott in Bristol",
         "Stan Elliott"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Big Squeeze",
@@ -2027,12 +2348,16 @@
       ],
       "artists": [
         "Big Squeeze"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "PROMPTER in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-20",
       "venue": "The Louisiana",
@@ -2046,9 +2371,12 @@
         }
       ],
       "artists": [
-        "PROMPTER in Bristol",
         "PROMPTER"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "RUSH Night 01 - Leo Hall & The Red Aces + SUPPORT in Bristol",
@@ -2067,17 +2395,18 @@
         }
       ],
       "artists": [
-        "RUSH Night 01 - Leo Hall",
-        "The Red Aces",
-        "SUPPORT in Bristol",
         "RUSH Night 01 - Leo Hall & The Red Aces",
         "SUPPORT"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "dBs in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-21",
       "venue": "Exchange",
@@ -2091,9 +2420,12 @@
         }
       ],
       "artists": [
-        "dBs in Bristol",
         "dBs"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "DUMMY + COLD LIGHT + STOOP in Bristol",
@@ -2114,14 +2446,17 @@
       "artists": [
         "DUMMY",
         "COLD LIGHT",
-        "STOOP in Bristol",
         "STOOP"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Dirty Weather Blues Revue in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-21",
       "venue": "The Canteen",
@@ -2135,9 +2470,12 @@
         }
       ],
       "artists": [
-        "Dirty Weather Blues Revue in Bristol",
         "Dirty Weather Blues Revue"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "MERCHANT: instruments over DJs of garage/jungle",
@@ -2157,7 +2495,11 @@
       ],
       "artists": [
         "MERCHANT: instruments over DJs of garage/jungle"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Too Many Zooz",
@@ -2181,7 +2523,13 @@
       ],
       "artists": [
         "Too Many Zooz"
-      ]
+      ],
+      "sourceGenres": [
+        "Jazz"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "MASH ☻ Leo Alys + Marta-Liisa + Seb Waters in Bristol",
@@ -2202,9 +2550,12 @@
       "artists": [
         "MASH ☻ Leo Alys",
         "Marta-Liisa",
-        "Seb Waters in Bristol",
         "Seb Waters"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Bug vs Ghost Dubs, i-sha, lifeisfeedback vs Monika Badly & CGC",
@@ -2223,12 +2574,14 @@
         }
       ],
       "artists": [
-        "The Bug vs Ghost Dubs, i-sha, lifeisfeedback vs Monika Badly",
-        "CGC",
         "The Bug",
         "Ghost Dubs, i-sha, lifeisfeedback",
         "Monika Badly & CGC"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Bug vs Ghost Dubs, i-sha, lifeisfeedback vs Monika Badly & CGC at Strange Brew",
@@ -2247,12 +2600,14 @@
         }
       ],
       "artists": [
-        "The Bug vs Ghost Dubs, i-sha, lifeisfeedback vs Monika Badly",
-        "CGC at Strange Brew",
         "The Bug",
         "Ghost Dubs, i-sha, lifeisfeedback",
         "Monika Badly & CGC at Strange Brew"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Hucklebuck + DJ Kameleon in Bristol",
@@ -2272,9 +2627,12 @@
       ],
       "artists": [
         "The Hucklebuck",
-        "DJ Kameleon in Bristol",
         "DJ Kameleon"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Beautiful People presents: DÉEP BRISTOL",
@@ -2294,12 +2652,16 @@
       ],
       "artists": [
         "Beautiful People presents: DÉEP BRISTOL"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Da Fuchaman and His Fire Blaze Band in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-22",
       "venue": "The Jam Jar",
@@ -2313,9 +2675,12 @@
         }
       ],
       "artists": [
-        "Da Fuchaman and His Fire Blaze Band in Bristol",
         "Da Fuchaman and His Fire Blaze Band"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Mechanical Animal",
@@ -2339,12 +2704,18 @@
       ],
       "artists": [
         "Mechanical Animal"
-      ]
+      ],
+      "sourceGenres": [
+        "Alternative"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "A Nashville Country Experience in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-23",
       "venue": "Exchange",
@@ -2358,14 +2729,17 @@
         }
       ],
       "artists": [
-        "A Nashville Country Experience in Bristol",
         "A Nashville Country Experience"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Crows-An-Wra in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-23",
       "venue": "Exchange",
@@ -2379,9 +2753,12 @@
         }
       ],
       "artists": [
-        "Crows-An-Wra in Bristol",
         "Crows-An-Wra"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "GIMIC // MOULD // Resurrection Men at Strange Brew",
@@ -2401,12 +2778,16 @@
       ],
       "artists": [
         "GIMIC // MOULD // Resurrection Men at Strange Brew"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "GIMIC // MOULD // Resurrection Men in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-23",
       "venue": "Strange Brew",
@@ -2420,9 +2801,12 @@
         }
       ],
       "artists": [
-        "GIMIC // MOULD // Resurrection Men in Bristol",
         "GIMIC // MOULD // Resurrection Men"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Stretch Collective w/Edward, E.lina + More",
@@ -2443,7 +2827,11 @@
       "artists": [
         "Stretch Collective w/Edward, E.lina",
         "More"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Stone Cold Hustle + VooKoo DJs til late in Bristol",
@@ -2463,14 +2851,17 @@
       ],
       "artists": [
         "Stone Cold Hustle",
-        "VooKoo DJs til late in Bristol",
         "VooKoo DJs til late"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Afla Sackey & Afrik Bawantu at The Jam Jar",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-23",
       "venue": "The Jam Jar",
@@ -2484,14 +2875,17 @@
         }
       ],
       "artists": [
-        "Afla Sackey",
-        "Afrik Bawantu at The Jam Jar"
-      ]
+        "Afla Sackey & Afrik Bawantu"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Afla Sackey & Afrik Bawantu in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-23",
       "venue": "The Jam Jar",
@@ -2505,10 +2899,12 @@
         }
       ],
       "artists": [
-        "Afla Sackey",
-        "Afrik Bawantu in Bristol",
-        "Afrik Bawantu"
-      ]
+        "Afla Sackey & Afrik Bawantu"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Sunken Smile + Support in Bristol",
@@ -2528,14 +2924,17 @@
       ],
       "artists": [
         "Sunken Smile",
-        "Support in Bristol",
         "Support"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "RAHUL SUNTAH: Piano Fantasia Live in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-23",
       "venue": "Victoria Rooms",
@@ -2553,14 +2952,17 @@
         }
       ],
       "artists": [
-        "RAHUL SUNTAH: Piano Fantasia Live in Bristol",
-        "Rahul Suntah"
-      ]
+        "RAHUL SUNTAH: Piano Fantasia"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Chrom in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-24",
       "venue": "Exchange",
@@ -2574,14 +2976,17 @@
         }
       ],
       "artists": [
-        "Chrom in Bristol",
         "Chrom"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "City Lake in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-24",
       "venue": "Exchange",
@@ -2595,14 +3000,17 @@
         }
       ],
       "artists": [
-        "City Lake in Bristol",
         "City Lake"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Ambient Transmissions in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-24",
       "venue": "The Canteen",
@@ -2616,14 +3024,17 @@
         }
       ],
       "artists": [
-        "Ambient Transmissions in Bristol",
         "Ambient Transmissions"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Swamp Puppies in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-24",
       "venue": "The Canteen",
@@ -2637,9 +3048,12 @@
         }
       ],
       "artists": [
-        "Swamp Puppies in Bristol",
         "Swamp Puppies"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Up Next, ft. – local band showcase",
@@ -2659,7 +3073,13 @@
       ],
       "artists": [
         "Up Next, ft. – local band showcase"
-      ]
+      ],
+      "sourceGenres": [
+        "Local bands"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Blowin' a Hooley BURNS NIGHT CEILIDH with Fitty Gomash in Bristol",
@@ -2679,14 +3099,17 @@
       ],
       "artists": [
         "Blowin' a Hooley BURNS NIGHT CEILIDH",
-        "Fitty Gomash in Bristol",
         "Fitty Gomash"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Blowin' a Hooley family BURNS ceilidh in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-24",
       "venue": "The Jam Jar",
@@ -2700,9 +3123,12 @@
         }
       ],
       "artists": [
-        "Blowin' a Hooley family BURNS ceilidh in Bristol",
         "Blowin' a Hooley family BURNS ceilidh"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Psychedelic Furs + The Jesus & Mary Chain",
@@ -2722,14 +3148,19 @@
       ],
       "artists": [
         "The Psychedelic Furs",
-        "The Jesus",
-        "Mary Chain"
-      ]
+        "The Jesus & Mary Chain"
+      ],
+      "sourceGenres": [
+        "Post-punk"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Slap Rash in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-25",
       "venue": "Exchange",
@@ -2743,9 +3174,12 @@
         }
       ],
       "artists": [
-        "Slap Rash in Bristol",
         "Slap Rash"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Foli - Bristol Djembe Players",
@@ -2769,7 +3203,11 @@
       ],
       "artists": [
         "Foli - Bristol Djembe Players"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Emeli Sandé",
@@ -2789,12 +3227,18 @@
       ],
       "artists": [
         "Emeli Sandé"
-      ]
+      ],
+      "sourceGenres": [
+        "Soul"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "OK Ewan in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-26",
       "venue": "Exchange",
@@ -2808,14 +3252,17 @@
         }
       ],
       "artists": [
-        "OK Ewan in Bristol",
         "OK Ewan"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "TamoJunto - brand new Samba de Roda band in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-26",
       "venue": "The Canteen",
@@ -2829,9 +3276,12 @@
         }
       ],
       "artists": [
-        "TamoJunto - brand new Samba de Roda band in Bristol",
         "TamoJunto - brand new Samba de Roda band"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Almost Monday",
@@ -2855,12 +3305,18 @@
       ],
       "artists": [
         "Almost Monday"
-      ]
+      ],
+      "sourceGenres": [
+        "Indie"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "CEEBO in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-27",
       "venue": "Exchange",
@@ -2874,14 +3330,17 @@
         }
       ],
       "artists": [
-        "CEEBO in Bristol",
         "CEEBO"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Tummyache in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-27",
       "venue": "Exchange",
@@ -2895,9 +3354,12 @@
         }
       ],
       "artists": [
-        "Tummyache in Bristol",
         "Tummyache"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Jean Carn – Free Love: 50 Years of Soul + special guests in Bristol",
@@ -2917,14 +3379,17 @@
       ],
       "artists": [
         "Jean Carn – Free Love: 50 Years of Soul",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "JP & Capitol Swing in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-27",
       "venue": "The Canteen",
@@ -2938,10 +3403,12 @@
         }
       ],
       "artists": [
-        "JP",
-        "Capitol Swing in Bristol",
-        "Capitol Swing"
-      ]
+        "JP & Capitol Swing"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Mama’s Broke at The Jam Jar",
@@ -2960,13 +3427,17 @@
         }
       ],
       "artists": [
-        "Mama’s Broke at The Jam Jar"
-      ]
+        "Mama’s Broke"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Mama’s Broke in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-27",
       "venue": "The Jam Jar",
@@ -2980,14 +3451,17 @@
         }
       ],
       "artists": [
-        "Mama’s Broke in Bristol",
         "Mama’s Broke"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "BIG ASS TRUCK I.E in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-28",
       "venue": "Exchange",
@@ -3001,14 +3475,17 @@
         }
       ],
       "artists": [
-        "BIG ASS TRUCK I.E in Bristol",
         "BIG ASS TRUCK I.E"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Bruno and The Outrageous Methods of Presentation in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-28",
       "venue": "Exchange",
@@ -3022,9 +3499,12 @@
         }
       ],
       "artists": [
-        "Bruno and The Outrageous Methods of Presentation in Bristol",
         "Bruno and The Outrageous Methods of Presentation"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Fireworks play 'Gospel' + Beauty School in Bristol",
@@ -3044,14 +3524,17 @@
       ],
       "artists": [
         "Fireworks play 'Gospel'",
-        "Beauty School in Bristol",
         "Beauty School"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Jazz Funk Soul Society X Merchant in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-28",
       "venue": "The Canteen",
@@ -3065,9 +3548,12 @@
         }
       ],
       "artists": [
-        "Jazz Funk Soul Society X Merchant in Bristol",
         "Jazz Funk Soul Society X Merchant"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Ko Shin Moon at The Jam Jar",
@@ -3086,13 +3572,17 @@
         }
       ],
       "artists": [
-        "Ko Shin Moon at The Jam Jar"
-      ]
+        "Ko Shin Moon"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Ko Shin Moon in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-28",
       "venue": "The Jam Jar",
@@ -3106,14 +3596,17 @@
         }
       ],
       "artists": [
-        "Ko Shin Moon in Bristol",
         "Ko Shin Moon"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Keywest in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-29",
       "venue": "Exchange",
@@ -3127,9 +3620,12 @@
         }
       ],
       "artists": [
-        "Keywest in Bristol",
         "Keywest"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Deer Tick + special guests in Bristol",
@@ -3149,9 +3645,12 @@
       ],
       "artists": [
         "Deer Tick",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Dissonance: The DJ Producer, Equinox, Distant Planet",
@@ -3171,7 +3670,11 @@
       ],
       "artists": [
         "Dissonance: The DJ Producer, Equinox, Distant Planet"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Dissonance: The DJ Producer, Equinox, Distant Planet at Strange Brew",
@@ -3191,7 +3694,11 @@
       ],
       "artists": [
         "Dissonance: The DJ Producer, Equinox, Distant Planet at Strange Brew"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Shingalings + DJ Paulo Fernandez til late in Bristol",
@@ -3211,14 +3718,17 @@
       ],
       "artists": [
         "The Shingalings",
-        "DJ Paulo Fernandez til late in Bristol",
         "DJ Paulo Fernandez til late"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Brama in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-29",
       "venue": "The Jam Jar",
@@ -3232,9 +3742,12 @@
         }
       ],
       "artists": [
-        "Brama in Bristol",
         "Brama"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Fujiya Miyagi",
@@ -3254,7 +3767,11 @@
       ],
       "artists": [
         "Fujiya Miyagi"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "This Is The Kit",
@@ -3274,12 +3791,18 @@
       ],
       "artists": [
         "This Is The Kit"
-      ]
+      ],
+      "sourceGenres": [
+        "Folk"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "A Tribute to The Strokes in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-30",
       "venue": "Exchange",
@@ -3293,14 +3816,17 @@
         }
       ],
       "artists": [
-        "A Tribute to The Strokes in Bristol",
         "A Tribute to The Strokes"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Connor's 30th Birthday Fun Time in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-30",
       "venue": "Exchange",
@@ -3314,9 +3840,12 @@
         }
       ],
       "artists": [
-        "Connor's 30th Birthday Fun Time in Bristol",
         "Connor's 30th Birthday Fun Time"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Disco Isn't Dead with Bradley Zero",
@@ -3337,7 +3866,11 @@
       "artists": [
         "Disco Isn't Dead",
         "Bradley Zero"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "SHING02 + special guests in Bristol",
@@ -3357,9 +3890,12 @@
       ],
       "artists": [
         "SHING02",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Zu Zu Men + DJ Tom Riley til late in Bristol",
@@ -3379,14 +3915,17 @@
       ],
       "artists": [
         "The Zu Zu Men",
-        "DJ Tom Riley til late in Bristol",
         "DJ Tom Riley til late"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Middle Twenty in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-30",
       "venue": "The Louisiana",
@@ -3400,9 +3939,12 @@
         }
       ],
       "artists": [
-        "The Middle Twenty in Bristol",
         "The Middle Twenty"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "BALTHVS",
@@ -3429,9 +3971,14 @@
         }
       ],
       "artists": [
-        "BALTHVS",
-        "Balthvs"
-      ]
+        "BALTHVS"
+      ],
+      "sourceGenres": [
+        "Psychedelic"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "José González",
@@ -3451,12 +3998,18 @@
       ],
       "artists": [
         "José González"
-      ]
+      ],
+      "sourceGenres": [
+        "Folk"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "1000 Rabbits for Missing Link in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-31",
       "venue": "Exchange",
@@ -3470,14 +4023,17 @@
         }
       ],
       "artists": [
-        "1000 Rabbits for Missing Link in Bristol",
         "1000 Rabbits for Missing Link"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Adfeilion in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-31",
       "venue": "Exchange",
@@ -3491,14 +4047,17 @@
         }
       ],
       "artists": [
-        "Adfeilion in Bristol",
         "Adfeilion"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Mean Ghouls in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-31",
       "venue": "Exchange",
@@ -3512,14 +4071,17 @@
         }
       ],
       "artists": [
-        "Mean Ghouls in Bristol",
         "Mean Ghouls"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Riskee & The Ridicule in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-31",
       "venue": "Exchange",
@@ -3533,10 +4095,12 @@
         }
       ],
       "artists": [
-        "Riskee",
-        "The Ridicule in Bristol",
-        "The Ridicule"
-      ]
+        "Riskee & The Ridicule"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Nurse / Spike / Ubiquitous Meh / & The New Dark Age in Bristol",
@@ -3558,14 +4122,17 @@
         "Nurse",
         "Spike",
         "Ubiquitous Meh",
-        "& The New Dark Age in Bristol",
         "& The New Dark Age"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "LYLE in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-31",
       "venue": "The Canteen",
@@ -3579,9 +4146,12 @@
         }
       ],
       "artists": [
-        "LYLE in Bristol",
         "LYLE"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Up Next, ft. – local band showcase",
@@ -3601,12 +4171,18 @@
       ],
       "artists": [
         "Up Next, ft. – local band showcase"
-      ]
+      ],
+      "sourceGenres": [
+        "Local bands"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Head Cloud in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-01",
       "venue": "Exchange",
@@ -3620,14 +4196,17 @@
         }
       ],
       "artists": [
-        "Head Cloud in Bristol",
         "Head Cloud"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "M2TM Heat 1 in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-01",
       "venue": "Exchange",
@@ -3641,9 +4220,12 @@
         }
       ],
       "artists": [
-        "M2TM Heat 1 in Bristol",
         "M2TM Heat 1"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Foli - Bristol Djembe Players",
@@ -3667,12 +4249,16 @@
       ],
       "artists": [
         "Foli - Bristol Djembe Players"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Last Days of Sanity in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-02",
       "venue": "Exchange",
@@ -3686,14 +4272,17 @@
         }
       ],
       "artists": [
-        "Last Days of Sanity in Bristol",
         "Last Days of Sanity"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Cikho in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-03",
       "venue": "Exchange",
@@ -3707,14 +4296,17 @@
         }
       ],
       "artists": [
-        "Cikho in Bristol",
         "Cikho"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Katie Gregson-MacLeod in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-03",
       "venue": "Exchange",
@@ -3728,9 +4320,12 @@
         }
       ],
       "artists": [
-        "Katie Gregson-MacLeod in Bristol",
         "Katie Gregson-MacLeod"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Tommy Lefroy + TROUT in Bristol",
@@ -3750,9 +4345,12 @@
       ],
       "artists": [
         "Tommy Lefroy",
-        "TROUT in Bristol",
         "TROUT"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Ariel Posen",
@@ -3776,12 +4374,18 @@
       ],
       "artists": [
         "Ariel Posen"
-      ]
+      ],
+      "sourceGenres": [
+        "Blues"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Prince Daddy & The Hyena in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-04",
       "venue": "Exchange",
@@ -3795,10 +4399,12 @@
         }
       ],
       "artists": [
-        "Prince Daddy",
-        "The Hyena in Bristol",
-        "The Hyena"
-      ]
+        "Prince Daddy & The Hyena"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Ingested",
@@ -3818,7 +4424,11 @@
       ],
       "artists": [
         "Ingested"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Chúpame El Dedo at The Jam Jar",
@@ -3837,13 +4447,17 @@
         }
       ],
       "artists": [
-        "Chúpame El Dedo at The Jam Jar"
-      ]
+        "Chúpame El Dedo"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Chúpame El Dedo in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-04",
       "venue": "The Jam Jar",
@@ -3857,9 +4471,12 @@
         }
       ],
       "artists": [
-        "Chúpame El Dedo in Bristol",
         "Chúpame El Dedo"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Slow Pulp",
@@ -3883,7 +4500,13 @@
       ],
       "artists": [
         "Slow Pulp"
-      ]
+      ],
+      "sourceGenres": [
+        "Indie"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Ex-Presidents play Nirvana Unplugged + Nevermind in Bristol",
@@ -3903,14 +4526,17 @@
       ],
       "artists": [
         "Ex-Presidents play Nirvana Unplugged",
-        "Nevermind in Bristol",
         "Nevermind"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Trivax in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-05",
       "venue": "Exchange",
@@ -3924,14 +4550,17 @@
         }
       ],
       "artists": [
-        "Trivax in Bristol",
         "Trivax"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Sambroso All Stars: The Buena Vista - Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-05",
       "venue": "Strange Brew",
@@ -3949,14 +4578,17 @@
         }
       ],
       "artists": [
-        "Sambroso All Stars",
-        "sambrososambroso"
-      ]
+        "Sambroso All Stars: The Buena Vista - Bristol"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Sambroso Allstars present The Buena Vista in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-05",
       "venue": "Strange Brew",
@@ -3970,9 +4602,12 @@
         }
       ],
       "artists": [
-        "Sambroso Allstars present The Buena Vista in Bristol",
         "Sambroso Allstars present The Buena Vista"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Earthly Measures with Léna C & Cervo",
@@ -3992,15 +4627,17 @@
       ],
       "artists": [
         "Earthly Measures",
-        "Léna C",
-        "Cervo",
         "Léna C & Cervo"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Curbside Lambsear in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-05",
       "venue": "The Louisiana",
@@ -4014,9 +4651,12 @@
         }
       ],
       "artists": [
-        "Curbside Lambsear in Bristol",
         "Curbside Lambsear"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Anthony Gomes",
@@ -4040,12 +4680,18 @@
       ],
       "artists": [
         "Anthony Gomes"
-      ]
+      ],
+      "sourceGenres": [
+        "Blues"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Hey Pixies in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-06",
       "venue": "Exchange",
@@ -4059,9 +4705,12 @@
         }
       ],
       "artists": [
-        "Hey Pixies in Bristol",
         "Hey Pixies"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "DUBKASM//20TH Stokes Croft Sub Session SPECIAL",
@@ -4081,7 +4730,11 @@
       ],
       "artists": [
         "DUBKASM//20TH Stokes Croft Sub Session SPECIAL"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Definitely Oasis",
@@ -4113,12 +4766,18 @@
       ],
       "artists": [
         "Definitely Oasis"
-      ]
+      ],
+      "sourceGenres": [
+        "Tribute"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Moscow Death Brigade in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-07",
       "venue": "Exchange",
@@ -4132,14 +4791,17 @@
         }
       ],
       "artists": [
-        "Moscow Death Brigade in Bristol",
         "Moscow Death Brigade"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Torus in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-07",
       "venue": "Exchange",
@@ -4153,14 +4815,17 @@
         }
       ],
       "artists": [
-        "Torus in Bristol",
         "Torus"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Church Andrews & Matt Davies, Tara Cunningham and Norman Church in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-07",
       "venue": "Strange Brew",
@@ -4174,15 +4839,17 @@
         }
       ],
       "artists": [
-        "Church Andrews",
-        "Matt Davies, Tara Cunningham and Norman Church in Bristol",
-        "Matt Davies, Tara Cunningham and Norman Church"
-      ]
+        "Church Andrews & Matt Davies, Tara Cunningham and Norman Church"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Champion Trees in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-07",
       "venue": "The Louisiana",
@@ -4196,9 +4863,12 @@
         }
       ],
       "artists": [
-        "Champion Trees in Bristol",
         "Champion Trees"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Pure Reason Revolution",
@@ -4222,12 +4892,18 @@
       ],
       "artists": [
         "Pure Reason Revolution"
-      ]
+      ],
+      "sourceGenres": [
+        "Progressive"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Only Up in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-08",
       "venue": "Exchange",
@@ -4241,14 +4917,17 @@
         }
       ],
       "artists": [
-        "Only Up in Bristol",
         "Only Up"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Calling All Captains in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-09",
       "venue": "Exchange",
@@ -4262,9 +4941,12 @@
         }
       ],
       "artists": [
-        "Calling All Captains in Bristol",
         "Calling All Captains"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Soak + Support TBC in Bristol",
@@ -4284,14 +4966,17 @@
       ],
       "artists": [
         "Soak",
-        "Support TBC in Bristol",
         "Support TBC"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Karate Boogaloo in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-09",
       "venue": "The Jam Jar",
@@ -4305,14 +4990,17 @@
         }
       ],
       "artists": [
-        "Karate Boogaloo in Bristol",
         "Karate Boogaloo"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Mothermary in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-10",
       "venue": "Exchange",
@@ -4326,14 +5014,17 @@
         }
       ],
       "artists": [
-        "Mothermary in Bristol",
         "Mothermary"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Magic Pony Productions, Elizabeth Davis & more in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-10",
       "venue": "Strange Brew",
@@ -4347,15 +5038,17 @@
         }
       ],
       "artists": [
-        "Magic Pony Productions, Elizabeth Davis",
-        "more in Bristol",
-        "more"
-      ]
+        "Magic Pony Productions, Elizabeth Davis & more"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Line Dancing in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-10",
       "venue": "The Canteen",
@@ -4369,9 +5062,12 @@
         }
       ],
       "artists": [
-        "Line Dancing in Bristol",
         "Line Dancing"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "She Wants Revenge",
@@ -4391,7 +5087,11 @@
       ],
       "artists": [
         "She Wants Revenge"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "True Mountain Laurel + Support TBC in Bristol",
@@ -4411,9 +5111,12 @@
       ],
       "artists": [
         "True Mountain Laurel",
-        "Support TBC in Bristol",
         "Support TBC"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Do Nothing",
@@ -4433,12 +5136,18 @@
       ],
       "artists": [
         "Do Nothing"
-      ]
+      ],
+      "sourceGenres": [
+        "Post-punk"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Kino Courts in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-11",
       "venue": "Exchange",
@@ -4452,9 +5161,12 @@
         }
       ],
       "artists": [
-        "Kino Courts in Bristol",
         "Kino Courts"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "WIKI + SUPPORT in Bristol",
@@ -4474,14 +5186,17 @@
       ],
       "artists": [
         "WIKI",
-        "SUPPORT in Bristol",
         "SUPPORT"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Doon Kanda, Silver Waves, Cement in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-11",
       "venue": "Strange Brew",
@@ -4495,14 +5210,17 @@
         }
       ],
       "artists": [
-        "Doon Kanda, Silver Waves, Cement in Bristol",
         "Doon Kanda, Silver Waves, Cement"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Hilang Child in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-11",
       "venue": "The Canteen",
@@ -4516,14 +5234,17 @@
         }
       ],
       "artists": [
-        "Hilang Child in Bristol",
         "Hilang Child"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Pancho and Inventory in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-12",
       "venue": "Exchange",
@@ -4537,9 +5258,12 @@
         }
       ],
       "artists": [
-        "Pancho and Inventory in Bristol",
         "Pancho and Inventory"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Rialto + Support TBC in Bristol",
@@ -4559,14 +5283,17 @@
       ],
       "artists": [
         "Rialto",
-        "Support TBC in Bristol",
         "Support TBC"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Tenalach in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-12",
       "venue": "The Jam Jar",
@@ -4580,9 +5307,12 @@
         }
       ],
       "artists": [
-        "Tenalach in Bristol",
         "Tenalach"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Holy Coves Spring Tour 2027 - Bristol",
@@ -4605,8 +5335,12 @@
         }
       ],
       "artists": [
-        "Holy Coves"
-      ]
+        "Holy Coves Spring Tour 2027 - Bristol"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Eve Appleton Band",
@@ -4630,12 +5364,18 @@
       ],
       "artists": [
         "Eve Appleton Band"
-      ]
+      ],
+      "sourceGenres": [
+        "Folk"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Echochamber in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-13",
       "venue": "Exchange",
@@ -4649,9 +5389,12 @@
         }
       ],
       "artists": [
-        "Echochamber in Bristol",
         "Echochamber"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Pleasure Principles w/ Adam Curtain, Ruby Ruby + Residents",
@@ -4673,12 +5416,16 @@
         "Pleasure Principles",
         "Adam Curtain, Ruby Ruby",
         "Residents"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Boy Kill Boy in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-13",
       "venue": "Strange Brew",
@@ -4692,9 +5439,12 @@
         }
       ],
       "artists": [
-        "Boy Kill Boy in Bristol",
         "Boy Kill Boy"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Carnival with Gustavo Andrade & The Brasukas in Bristol",
@@ -4714,10 +5464,12 @@
       ],
       "artists": [
         "Carnival",
-        "Gustavo Andrade",
-        "The Brasukas in Bristol",
         "Gustavo Andrade & The Brasukas"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Kiosk + Buffee + Dolly Thorne + Lifeloose < 3 in Bristol",
@@ -4739,9 +5491,12 @@
         "Kiosk",
         "Buffee",
         "Dolly Thorne",
-        "Lifeloose < 3 in Bristol",
         "Lifeloose < 3"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Split Dogs",
@@ -4765,12 +5520,16 @@
       ],
       "artists": [
         "Split Dogs"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Suicide Commando in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-14",
       "venue": "Exchange",
@@ -4784,9 +5543,12 @@
         }
       ],
       "artists": [
-        "Suicide Commando in Bristol",
         "Suicide Commando"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Velveteers + special guests in Bristol",
@@ -4806,9 +5568,12 @@
       ],
       "artists": [
         "The Velveteers",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Escape The Internet Ii Tour",
@@ -4828,7 +5593,11 @@
       ],
       "artists": [
         "The Escape The Internet Ii Tour"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "As Everything Unfolds",
@@ -4852,7 +5621,13 @@
       ],
       "artists": [
         "As Everything Unfolds"
-      ]
+      ],
+      "sourceGenres": [
+        "Metal"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Obie Trice Live At Lost Horizon!",
@@ -4875,13 +5650,17 @@
         }
       ],
       "artists": [
-        "Obie Trice"
-      ]
+        "Obie Trice Live At Lost Horizon!"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Ferb in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-16",
       "venue": "Exchange",
@@ -4895,14 +5674,17 @@
         }
       ],
       "artists": [
-        "Ferb in Bristol",
         "Ferb"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Lili Refrain in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-16",
       "venue": "Exchange",
@@ -4916,14 +5698,17 @@
         }
       ],
       "artists": [
-        "Lili Refrain in Bristol",
         "Lili Refrain"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Marta in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-16",
       "venue": "The Jam Jar",
@@ -4937,14 +5722,17 @@
         }
       ],
       "artists": [
-        "Marta in Bristol",
         "Marta"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Beaux Gris Gris & The Apocalypse in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-17",
       "venue": "Exchange",
@@ -4958,15 +5746,17 @@
         }
       ],
       "artists": [
-        "Beaux Gris Gris",
-        "The Apocalypse in Bristol",
-        "The Apocalypse"
-      ]
+        "Beaux Gris Gris & The Apocalypse"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "USA Nails in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-17",
       "venue": "Exchange",
@@ -4980,14 +5770,17 @@
         }
       ],
       "artists": [
-        "USA Nails in Bristol",
         "USA Nails"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Bristol Community Big Band in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-17",
       "venue": "The Canteen",
@@ -5001,14 +5794,17 @@
         }
       ],
       "artists": [
-        "Bristol Community Big Band in Bristol",
         "Bristol Community Big Band"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Wes Banderson in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-17",
       "venue": "The Jam Jar",
@@ -5022,14 +5818,17 @@
         }
       ],
       "artists": [
-        "Wes Banderson in Bristol",
         "Wes Banderson"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Holy Motors in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-17",
       "venue": "The Louisiana",
@@ -5043,9 +5842,12 @@
         }
       ],
       "artists": [
-        "Holy Motors in Bristol",
         "Holy Motors"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Greg Freeman",
@@ -5065,7 +5867,11 @@
       ],
       "artists": [
         "Greg Freeman"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "COLOSSAL SQUID + SUPPORT in Bristol",
@@ -5085,9 +5891,12 @@
       ],
       "artists": [
         "COLOSSAL SQUID",
-        "SUPPORT in Bristol",
         "SUPPORT"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Gyeongsu & June + Reymour in Bristol",
@@ -5106,12 +5915,13 @@
         }
       ],
       "artists": [
-        "Gyeongsu",
-        "June",
-        "Reymour in Bristol",
         "Gyeongsu & June",
         "Reymour"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Big Squeeze",
@@ -5131,12 +5941,16 @@
       ],
       "artists": [
         "Big Squeeze"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Harpy in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-19",
       "venue": "Exchange",
@@ -5150,14 +5964,17 @@
         }
       ],
       "artists": [
-        "Harpy in Bristol",
         "Harpy"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "One Man Boycott in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-19",
       "venue": "Exchange",
@@ -5171,14 +5988,17 @@
         }
       ],
       "artists": [
-        "One Man Boycott in Bristol",
         "One Man Boycott"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "BAGS INC. presents DJ GODFATHER",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-19",
       "venue": "Strange Brew",
@@ -5192,15 +6012,17 @@
         }
       ],
       "artists": [
-        "BAGS INC.",
-        "DJ GODFATHER",
         "BAGS INC. presents DJ GODFATHER"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "BexBlu & Paul Stephan in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-19",
       "venue": "Strange Brew",
@@ -5214,15 +6036,17 @@
         }
       ],
       "artists": [
-        "BexBlu",
-        "Paul Stephan in Bristol",
-        "Paul Stephan"
-      ]
+        "BexBlu & Paul Stephan"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Bexblu & Paul Stephan World Tour - Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-19",
       "venue": "Strange Brew",
@@ -5240,9 +6064,12 @@
         }
       ],
       "artists": [
-        "Paul Stephan",
-        "BexBlu"
-      ]
+        "Bexblu & Paul Stephan World Tour - Bristol"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "15 Years of Ru Robinson",
@@ -5262,12 +6089,16 @@
       ],
       "artists": [
         "15 Years of Ru Robinson"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Shniece & Run Come Down in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-19",
       "venue": "The Jam Jar",
@@ -5281,15 +6112,17 @@
         }
       ],
       "artists": [
-        "Shniece",
-        "Run Come Down in Bristol",
-        "Run Come Down"
-      ]
+        "Shniece & Run Come Down"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Long Tonic in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-19",
       "venue": "The Louisiana",
@@ -5303,9 +6136,12 @@
         }
       ],
       "artists": [
-        "Long Tonic in Bristol",
         "Long Tonic"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Jam Baxter",
@@ -5329,12 +6165,18 @@
       ],
       "artists": [
         "Jam Baxter"
-      ]
+      ],
+      "sourceGenres": [
+        "Hip-hop"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Ocean Grove in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-20",
       "venue": "Exchange",
@@ -5348,14 +6190,17 @@
         }
       ],
       "artists": [
-        "Ocean Grove in Bristol",
         "Ocean Grove"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Vigilantes in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-20",
       "venue": "Exchange",
@@ -5369,9 +6214,12 @@
         }
       ],
       "artists": [
-        "Vigilantes in Bristol",
         "Vigilantes"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Gorillaz Experience in Bristol!",
@@ -5395,7 +6243,11 @@
       ],
       "artists": [
         "The Gorillaz Experience in Bristol!"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Happy Garden + Mr Fitz til late in Bristol",
@@ -5415,14 +6267,17 @@
       ],
       "artists": [
         "Happy Garden",
-        "Mr Fitz til late in Bristol",
         "Mr Fitz til late"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "St. Barbe in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-20",
       "venue": "The Jam Jar",
@@ -5436,9 +6291,12 @@
         }
       ],
       "artists": [
-        "St. Barbe in Bristol",
         "St. Barbe"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Keeno LIVE ft. Vibre Strings | Bristol Beacon",
@@ -5461,10 +6319,13 @@
         }
       ],
       "artists": [
-        "Keeno",
-        "Vio.let",
-        "Vibre Strings"
-      ]
+        "Keeno LIVE ft. Vibre Strings",
+        "Bristol Beacon"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Bis",
@@ -5484,7 +6345,13 @@
       ],
       "artists": [
         "Bis"
-      ]
+      ],
+      "sourceGenres": [
+        "Indie"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Bones of J.R. Jones at Exchange",
@@ -5504,12 +6371,16 @@
       ],
       "artists": [
         "The Bones of J.R. Jones at Exchange"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Bones of J.R. Jones in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-21",
       "venue": "Exchange",
@@ -5523,14 +6394,17 @@
         }
       ],
       "artists": [
-        "The Bones of J.R. Jones in Bristol",
         "The Bones of J.R. Jones"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Bones Ate Arfa in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-22",
       "venue": "Exchange",
@@ -5544,9 +6418,12 @@
         }
       ],
       "artists": [
-        "Bones Ate Arfa in Bristol",
         "Bones Ate Arfa"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "PISS",
@@ -5566,12 +6443,16 @@
       ],
       "artists": [
         "PISS"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "In Color in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-23",
       "venue": "Exchange",
@@ -5585,14 +6466,17 @@
         }
       ],
       "artists": [
-        "In Color in Bristol",
         "In Color"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Yasmine Kabbara-Dolby in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-23",
       "venue": "Exchange",
@@ -5606,9 +6490,12 @@
         }
       ],
       "artists": [
-        "Yasmine Kabbara-Dolby in Bristol",
         "Yasmine Kabbara-Dolby"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "PISS + special guests in Bristol",
@@ -5628,9 +6515,12 @@
       ],
       "artists": [
         "PISS",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Corella",
@@ -5650,7 +6540,11 @@
       ],
       "artists": [
         "Corella"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "MERCY GIRL + SUPPORT in Bristol",
@@ -5670,9 +6564,12 @@
       ],
       "artists": [
         "MERCY GIRL",
-        "SUPPORT in Bristol",
         "SUPPORT"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Muireann Bradley + Ellis Murphy in Bristol",
@@ -5692,9 +6589,12 @@
       ],
       "artists": [
         "Muireann Bradley",
-        "Ellis Murphy in Bristol",
         "Ellis Murphy"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Last Internationale",
@@ -5714,12 +6614,16 @@
       ],
       "artists": [
         "The Last Internationale"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Lonely Mountain in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-25",
       "venue": "Exchange",
@@ -5733,9 +6637,12 @@
         }
       ],
       "artists": [
-        "Lonely Mountain in Bristol",
         "Lonely Mountain"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Hudson Freeman + Support TBC in Bristol",
@@ -5755,14 +6662,17 @@
       ],
       "artists": [
         "Hudson Freeman",
-        "Support TBC in Bristol",
         "Support TBC"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Signs Of The Swarm",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-25",
       "venue": "The Fleece",
@@ -5784,16 +6694,17 @@
         }
       ],
       "artists": [
-        "Oceans ate alaska",
-        "Ten56",
-        "Signs Of The Swarm",
-        "Face yourself"
-      ]
+        "Signs Of The Swarm"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Adult Cinema in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-25",
       "venue": "The Jam Jar",
@@ -5807,9 +6718,12 @@
         }
       ],
       "artists": [
-        "Adult Cinema in Bristol",
         "Adult Cinema"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Blind Channel",
@@ -5829,7 +6743,11 @@
       ],
       "artists": [
         "Blind Channel"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Spook School at Exchange",
@@ -5849,12 +6767,16 @@
       ],
       "artists": [
         "The Spook School at Exchange"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Spook School in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-26",
       "venue": "Exchange",
@@ -5868,14 +6790,17 @@
         }
       ],
       "artists": [
-        "The Spook School in Bristol",
         "The Spook School"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Wildernesses in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-26",
       "venue": "Exchange",
@@ -5889,14 +6814,17 @@
         }
       ],
       "artists": [
-        "Wildernesses in Bristol",
         "Wildernesses"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Victor Jones in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-26",
       "venue": "Strange Brew",
@@ -5910,14 +6838,17 @@
         }
       ],
       "artists": [
-        "Victor Jones in Bristol",
         "Victor Jones"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Head Rush Brass Band in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-26",
       "venue": "The Canteen",
@@ -5931,14 +6862,17 @@
         }
       ],
       "artists": [
-        "Head Rush Brass Band in Bristol",
         "Head Rush Brass Band"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Brass Funkeys in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-26",
       "venue": "The Jam Jar",
@@ -5952,9 +6886,12 @@
         }
       ],
       "artists": [
-        "The Brass Funkeys in Bristol",
         "The Brass Funkeys"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Iceage",
@@ -5978,12 +6915,16 @@
       ],
       "artists": [
         "Iceage"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Asleep At The Helm in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-27",
       "venue": "Exchange",
@@ -5997,14 +6938,17 @@
         }
       ],
       "artists": [
-        "Asleep At The Helm in Bristol",
-        "Asleep At The Helm"
-      ]
+        "Asleep"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Kerrank in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-27",
       "venue": "Exchange",
@@ -6018,9 +6962,12 @@
         }
       ],
       "artists": [
-        "Kerrank in Bristol",
         "Kerrank"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Andy Stott + Jerome in Bristol",
@@ -6040,9 +6987,12 @@
       ],
       "artists": [
         "Andy Stott",
-        "Jerome in Bristol",
         "Jerome"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "PTS ϟ Lorenzo Senni, DJ Scotch Egg, stargirlmorocco, Mad Girl",
@@ -6062,7 +7012,11 @@
       ],
       "artists": [
         "PTS ϟ Lorenzo Senni, DJ Scotch Egg, stargirlmorocco, Mad Girl"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Scientist",
@@ -6090,12 +7044,16 @@
       ],
       "artists": [
         "Scientist"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Operator Single Launch in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-28",
       "venue": "Exchange",
@@ -6109,14 +7067,17 @@
         }
       ],
       "artists": [
-        "Operator Single Launch in Bristol",
         "Operator Single Launch"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Tramhaus in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-02-28",
       "venue": "Exchange",
@@ -6130,9 +7091,12 @@
         }
       ],
       "artists": [
-        "Tramhaus in Bristol",
         "Tramhaus"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Zac Schulze Gang",
@@ -6152,12 +7116,16 @@
       ],
       "artists": [
         "The Zac Schulze Gang"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Eleusis in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-01",
       "venue": "Exchange",
@@ -6171,14 +7139,17 @@
         }
       ],
       "artists": [
-        "Eleusis in Bristol",
         "Eleusis"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Vaselines in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-01",
       "venue": "Exchange",
@@ -6192,14 +7163,17 @@
         }
       ],
       "artists": [
-        "The Vaselines in Bristol",
         "The Vaselines"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Chanpan in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-02",
       "venue": "Exchange",
@@ -6213,9 +7187,12 @@
         }
       ],
       "artists": [
-        "Chanpan in Bristol",
         "Chanpan"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Eric Roberson + special guests in Bristol",
@@ -6235,9 +7212,12 @@
       ],
       "artists": [
         "Eric Roberson",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Lansdowne",
@@ -6257,7 +7237,11 @@
       ],
       "artists": [
         "Lansdowne"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Black Doldrums at Exchange",
@@ -6277,12 +7261,16 @@
       ],
       "artists": [
         "Black Doldrums at Exchange"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Black Doldrums in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-03",
       "venue": "Exchange",
@@ -6296,14 +7284,17 @@
         }
       ],
       "artists": [
-        "Black Doldrums in Bristol",
         "Black Doldrums"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Kerr Mercer in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-03",
       "venue": "Exchange",
@@ -6317,14 +7308,17 @@
         }
       ],
       "artists": [
-        "Kerr Mercer in Bristol",
         "Kerr Mercer"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "DJ_Dave in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-03",
       "venue": "Strange Brew",
@@ -6338,9 +7332,12 @@
         }
       ],
       "artists": [
-        "DJ_Dave in Bristol",
         "DJ_Dave"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Nahko And Medicine For The People",
@@ -6360,12 +7357,16 @@
       ],
       "artists": [
         "Nahko And Medicine For The People"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Night Teacher in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-04",
       "venue": "Exchange",
@@ -6379,14 +7380,17 @@
         }
       ],
       "artists": [
-        "Night Teacher in Bristol",
         "Night Teacher"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "PENGSHUi in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-04",
       "venue": "Exchange",
@@ -6400,9 +7404,12 @@
         }
       ],
       "artists": [
-        "PENGSHUi in Bristol",
         "PENGSHUi"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Black Water County",
@@ -6422,12 +7429,16 @@
       ],
       "artists": [
         "Black Water County"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "NEON FIELDS in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-05",
       "venue": "Exchange",
@@ -6441,14 +7452,17 @@
         }
       ],
       "artists": [
-        "NEON FIELDS in Bristol",
         "NEON FIELDS"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Jack Mac's Funk Pack in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-05",
       "venue": "The Jam Jar",
@@ -6462,9 +7476,12 @@
         }
       ],
       "artists": [
-        "Jack Mac's Funk Pack in Bristol",
         "Jack Mac's Funk Pack"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "ROWENA WISE + SUPPORT in Bristol",
@@ -6484,9 +7501,12 @@
       ],
       "artists": [
         "ROWENA WISE",
-        "SUPPORT in Bristol",
         "SUPPORT"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Hmltd",
@@ -6506,12 +7526,16 @@
       ],
       "artists": [
         "Hmltd"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "CLATTERS FEST '27 in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-06",
       "venue": "Exchange",
@@ -6525,9 +7549,12 @@
         }
       ],
       "artists": [
-        "CLATTERS FEST '27 in Bristol",
         "CLATTERS FEST '27"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Wishy + special guests in Bristol",
@@ -6547,14 +7574,17 @@
       ],
       "artists": [
         "Wishy",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Pascual Paso in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-06",
       "venue": "The Canteen",
@@ -6568,9 +7598,12 @@
         }
       ],
       "artists": [
-        "Pascual Paso in Bristol",
         "Pascual Paso"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Loveletter",
@@ -6590,12 +7623,16 @@
       ],
       "artists": [
         "Loveletter"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "AMAMERE in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-06",
       "venue": "The Jam Jar",
@@ -6609,9 +7646,12 @@
         }
       ],
       "artists": [
-        "AMAMERE in Bristol",
         "AMAMERE"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Twinnie",
@@ -6631,12 +7671,16 @@
       ],
       "artists": [
         "Twinnie"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Dutch Uncles in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-07",
       "venue": "Exchange",
@@ -6650,9 +7694,12 @@
         }
       ],
       "artists": [
-        "Dutch Uncles in Bristol",
         "Dutch Uncles"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Steve N Seagulls",
@@ -6672,12 +7719,16 @@
       ],
       "artists": [
         "Steve N Seagulls"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "AK Patterson in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-07",
       "venue": "The Jam Jar",
@@ -6691,9 +7742,12 @@
         }
       ],
       "artists": [
-        "AK Patterson in Bristol",
         "AK Patterson"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Tx2",
@@ -6713,12 +7767,16 @@
       ],
       "artists": [
         "Tx2"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Saults in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-09",
       "venue": "The Jam Jar",
@@ -6732,9 +7790,12 @@
         }
       ],
       "artists": [
-        "Saults in Bristol",
         "Saults"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Rare Occasions",
@@ -6754,7 +7815,11 @@
       ],
       "artists": [
         "The Rare Occasions"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Kat Abel + Leo Nathan in Bristol",
@@ -6774,14 +7839,17 @@
       ],
       "artists": [
         "Kat Abel",
-        "Leo Nathan in Bristol",
         "Leo Nathan"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Howlers in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-10",
       "venue": "Exchange",
@@ -6795,9 +7863,12 @@
         }
       ],
       "artists": [
-        "The Howlers in Bristol",
         "The Howlers"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Jim E Brown + special guests in Bristol",
@@ -6817,14 +7888,17 @@
       ],
       "artists": [
         "Jim E Brown",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "PeelingFlesh",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-10",
       "venue": "The Prospect Building",
@@ -6842,15 +7916,17 @@
         }
       ],
       "artists": [
-        "Peelingflesh",
-        "Snuffed On Sight",
-        "Corpse Pile"
-      ]
+        "PeelingFlesh"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Your Mate's Ex in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-11",
       "venue": "Exchange",
@@ -6864,9 +7940,12 @@
         }
       ],
       "artists": [
-        "Your Mate's Ex in Bristol",
         "Your Mate's Ex"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Original Koffee Live in Concert",
@@ -6889,8 +7968,12 @@
         }
       ],
       "artists": [
-        "Original Koffee"
-      ]
+        "Original Koffee Live in Concert"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Eli Paperboy Reed",
@@ -6910,12 +7993,16 @@
       ],
       "artists": [
         "Eli Paperboy Reed"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Big Band of Boom in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-12",
       "venue": "Exchange",
@@ -6929,14 +8016,17 @@
         }
       ],
       "artists": [
-        "Big Band of Boom in Bristol",
         "Big Band of Boom"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Faith Estate in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-12",
       "venue": "Exchange",
@@ -6950,9 +8040,12 @@
         }
       ],
       "artists": [
-        "The Faith Estate in Bristol",
         "The Faith Estate"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Meffs + special guests in Bristol",
@@ -6972,9 +8065,12 @@
       ],
       "artists": [
         "The Meffs",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Xaman X + DJs til late in Bristol",
@@ -6994,14 +8090,17 @@
       ],
       "artists": [
         "Xaman X",
-        "DJs til late in Bristol",
         "DJs til late"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "System 7 - in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-12",
       "venue": "The Jam Jar",
@@ -7015,9 +8114,12 @@
         }
       ],
       "artists": [
-        "System 7 - in Bristol",
         "System 7"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Chris Helme (The Seahorses)",
@@ -7040,8 +8142,12 @@
         }
       ],
       "artists": [
-        "Chris Helme"
-      ]
+        "Chris Helme (The Seahorses)"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Oliver Thomas + Southline + Tommy and the mariners in Bristol",
@@ -7062,9 +8168,12 @@
       "artists": [
         "Oliver Thomas",
         "Southline",
-        "Tommy and the mariners in Bristol",
         "Tommy and the mariners"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Anna Erhard",
@@ -7084,7 +8193,11 @@
       ],
       "artists": [
         "Anna Erhard"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "4am Kru From The Ground Up Tour",
@@ -7107,8 +8220,12 @@
         }
       ],
       "artists": [
-        "4am Kru"
-      ]
+        "4am Kru From The Ground Up Tour"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "GNOD / SMOTE / THE SHITS at Strange Brew",
@@ -7130,7 +8247,11 @@
         "GNOD",
         "SMOTE",
         "THE SHITS at Strange Brew"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "GNOD / SMOTE / THE SHITS in Bristol",
@@ -7151,9 +8272,12 @@
       "artists": [
         "GNOD",
         "SMOTE",
-        "THE SHITS in Bristol",
         "THE SHITS"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Renegade Brass Band + DJs til late in Bristol",
@@ -7173,14 +8297,17 @@
       ],
       "artists": [
         "Renegade Brass Band",
-        "DJs til late in Bristol",
         "DJs til late"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Luna Marble & Fire In Her Eyes in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-13",
       "venue": "The Jam Jar",
@@ -7194,10 +8321,12 @@
         }
       ],
       "artists": [
-        "Luna Marble",
-        "Fire In Her Eyes in Bristol",
-        "Fire In Her Eyes"
-      ]
+        "Luna Marble & Fire In Her Eyes"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Ken Yates + ERNIE in Bristol",
@@ -7217,9 +8346,12 @@
       ],
       "artists": [
         "Ken Yates",
-        "ERNIE in Bristol",
         "ERNIE"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Solemn Brigham",
@@ -7243,12 +8375,18 @@
       ],
       "artists": [
         "Solemn Brigham"
-      ]
+      ],
+      "sourceGenres": [
+        "Hip-hop"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Iglu & Hartly in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-15",
       "venue": "Exchange",
@@ -7262,10 +8400,12 @@
         }
       ],
       "artists": [
-        "Iglu",
-        "Hartly in Bristol",
-        "Hartly"
-      ]
+        "Iglu & Hartly"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Aqualung + Support TBC in Bristol",
@@ -7285,14 +8425,17 @@
       ],
       "artists": [
         "Aqualung",
-        "Support TBC in Bristol",
         "Support TBC"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Sutej Singh in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-16",
       "venue": "The Jam Jar",
@@ -7306,9 +8449,12 @@
         }
       ],
       "artists": [
-        "Sutej Singh in Bristol",
         "Sutej Singh"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Kojaque",
@@ -7328,12 +8474,16 @@
       ],
       "artists": [
         "Kojaque"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Blackout Problems in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-17",
       "venue": "Exchange",
@@ -7347,14 +8497,17 @@
         }
       ],
       "artists": [
-        "Blackout Problems in Bristol",
         "Blackout Problems"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Roxanne de Bastion in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-17",
       "venue": "Exchange",
@@ -7368,9 +8521,12 @@
         }
       ],
       "artists": [
-        "Roxanne de Bastion in Bristol",
         "Roxanne de Bastion"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Eddie 9V",
@@ -7390,12 +8546,16 @@
       ],
       "artists": [
         "Eddie 9V"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Collect 200 in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-18",
       "venue": "Exchange",
@@ -7409,14 +8569,17 @@
         }
       ],
       "artists": [
-        "Collect 200 in Bristol",
         "Collect 200"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Fargo Railroad Company in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-18",
       "venue": "Exchange",
@@ -7430,9 +8593,12 @@
         }
       ],
       "artists": [
-        "The Fargo Railroad Company in Bristol",
         "The Fargo Railroad Company"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Andy Irvine at Bristol Folk House",
@@ -7452,12 +8618,16 @@
       ],
       "artists": [
         "Andy Irvine at Bristol Folk House"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Funke and The Two Tone Baby in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-19",
       "venue": "Exchange",
@@ -7471,9 +8641,12 @@
         }
       ],
       "artists": [
-        "Funke and The Two Tone Baby in Bristol",
         "Funke and The Two Tone Baby"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Snayx + special guests in Bristol",
@@ -7493,14 +8666,17 @@
       ],
       "artists": [
         "Snayx",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Konkolo Orchestra in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-19",
       "venue": "The Jam Jar",
@@ -7514,9 +8690,12 @@
         }
       ],
       "artists": [
-        "Konkolo Orchestra in Bristol",
         "Konkolo Orchestra"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Erotic Secrets Of Pompeii",
@@ -7536,12 +8715,16 @@
       ],
       "artists": [
         "Erotic Secrets Of Pompeii"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Eggfest 2027 in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-20",
       "venue": "Exchange",
@@ -7555,9 +8738,12 @@
         }
       ],
       "artists": [
-        "Eggfest 2027 in Bristol",
         "Eggfest 2027"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Lilacs",
@@ -7577,7 +8763,11 @@
       ],
       "artists": [
         "The Lilacs"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Mr Fantasy",
@@ -7597,12 +8787,16 @@
       ],
       "artists": [
         "Mr Fantasy"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "AJJ in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-21",
       "venue": "Exchange",
@@ -7616,9 +8810,12 @@
         }
       ],
       "artists": [
-        "AJJ in Bristol",
         "AJJ"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Dirty Sound Magnet",
@@ -7638,12 +8835,16 @@
       ],
       "artists": [
         "Dirty Sound Magnet"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Chaosbay in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-21",
       "venue": "The Louisiana",
@@ -7657,9 +8858,12 @@
         }
       ],
       "artists": [
-        "Chaosbay in Bristol",
         "Chaosbay"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Jeffrey Silverstein + Support TBC in Bristol",
@@ -7679,14 +8883,17 @@
       ],
       "artists": [
         "Jeffrey Silverstein",
-        "Support TBC in Bristol",
         "Support TBC"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Hope Of The States in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-23",
       "venue": "Exchange",
@@ -7700,9 +8907,12 @@
         }
       ],
       "artists": [
-        "Hope Of The States in Bristol",
         "Hope Of The States"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Sofy",
@@ -7722,12 +8932,16 @@
       ],
       "artists": [
         "Sofy"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Menstrual Cramps in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-24",
       "venue": "Exchange",
@@ -7741,14 +8955,17 @@
         }
       ],
       "artists": [
-        "The Menstrual Cramps in Bristol",
         "The Menstrual Cramps"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Violencia in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-24",
       "venue": "Exchange",
@@ -7762,9 +8979,12 @@
         }
       ],
       "artists": [
-        "Violencia in Bristol",
         "Violencia"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "BLACK | LAKES in Bristol",
@@ -7783,14 +9003,18 @@
         }
       ],
       "artists": [
-        "BLACK | LAKES in Bristol",
-        "BLACK | LAKES"
-      ]
+        "BLACK",
+        "LAKES"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Munki in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-25",
       "venue": "The Canteen",
@@ -7804,14 +9028,17 @@
         }
       ],
       "artists": [
-        "Munki in Bristol",
         "Munki"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Lindigo in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-25",
       "venue": "The Jam Jar",
@@ -7825,14 +9052,17 @@
         }
       ],
       "artists": [
-        "Lindigo in Bristol",
         "Lindigo"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Gorerotted in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-26",
       "venue": "Exchange",
@@ -7846,14 +9076,17 @@
         }
       ],
       "artists": [
-        "Gorerotted in Bristol",
         "Gorerotted"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Outta Pocket in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-26",
       "venue": "Strange Brew",
@@ -7867,9 +9100,12 @@
         }
       ],
       "artists": [
-        "Outta Pocket in Bristol",
         "Outta Pocket"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Big Squeeze",
@@ -7889,7 +9125,11 @@
       ],
       "artists": [
         "Big Squeeze"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Wille The Bandits",
@@ -7909,7 +9149,11 @@
       ],
       "artists": [
         "Wille The Bandits"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Acid Mothers Temple / Japanese Television / Barbican Estate at Lost Horizon",
@@ -7931,7 +9175,11 @@
         "Acid Mothers Temple",
         "Japanese Television",
         "Barbican Estate at Lost Horizon"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Strung Out + gob in Bristol",
@@ -7951,14 +9199,17 @@
       ],
       "artists": [
         "Strung Out",
-        "gob in Bristol",
         "gob"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Beheaded in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-28",
       "venue": "Exchange",
@@ -7972,9 +9223,12 @@
         }
       ],
       "artists": [
-        "Beheaded in Bristol",
         "Beheaded"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "She Keeps Bees + Support TBC",
@@ -7994,14 +9248,17 @@
       ],
       "artists": [
         "She Keeps Bees",
-        "Support TBC",
-        "Support TBC in Bristol"
-      ]
+        "Support TBC"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Slumber in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-29",
       "venue": "Exchange",
@@ -8015,14 +9272,17 @@
         }
       ],
       "artists": [
-        "Slumber in Bristol",
         "Slumber"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Ergs in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-29",
       "venue": "Exchange",
@@ -8036,9 +9296,12 @@
         }
       ],
       "artists": [
-        "The Ergs in Bristol",
         "The Ergs"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Kairos",
@@ -8058,12 +9321,16 @@
       ],
       "artists": [
         "The Kairos"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "LOVE IS NOISE in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-30",
       "venue": "Exchange",
@@ -8077,14 +9344,17 @@
         }
       ],
       "artists": [
-        "LOVE IS NOISE in Bristol",
         "LOVE IS NOISE"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "WAKE in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-03-30",
       "venue": "Exchange",
@@ -8098,9 +9368,12 @@
         }
       ],
       "artists": [
-        "WAKE in Bristol",
         "WAKE"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Dermot Henry + special guests in Bristol",
@@ -8120,9 +9393,12 @@
       ],
       "artists": [
         "Dermot Henry",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Moses Boyd",
@@ -8142,7 +9418,11 @@
       ],
       "artists": [
         "Moses Boyd"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Black Marble + Support TBC in Bristol",
@@ -8162,9 +9442,12 @@
       ],
       "artists": [
         "Black Marble",
-        "Support TBC in Bristol",
         "Support TBC"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "LULUC + SUPPORT in Bristol",
@@ -8184,14 +9467,17 @@
       ],
       "artists": [
         "LULUC",
-        "SUPPORT in Bristol",
         "SUPPORT"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Meryl Streek in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-01",
       "venue": "Exchange",
@@ -8205,9 +9491,12 @@
         }
       ],
       "artists": [
-        "Meryl Streek in Bristol",
         "Meryl Streek"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Iluka",
@@ -8227,12 +9516,16 @@
       ],
       "artists": [
         "Iluka"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "HIGH PARASITE & NAILED TO OBSCURITY in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-02",
       "venue": "Exchange",
@@ -8246,10 +9539,12 @@
         }
       ],
       "artists": [
-        "HIGH PARASITE",
-        "NAILED TO OBSCURITY in Bristol",
-        "NAILED TO OBSCURITY"
-      ]
+        "HIGH PARASITE & NAILED TO OBSCURITY"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Allergies",
@@ -8273,7 +9568,13 @@
       ],
       "artists": [
         "The Allergies"
-      ]
+      ],
+      "sourceGenres": [
+        "Funk"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Saccade, April 2-4 at Various Venues, Bristol",
@@ -8293,12 +9594,16 @@
       ],
       "artists": [
         "Saccade, April 2-4 at Various Venues, Bristol"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "downcast - Exchange Basement, Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-03",
       "venue": "Exchange",
@@ -8320,9 +9625,12 @@
         }
       ],
       "artists": [
-        "Downcast in Bristol",
-        "Downcast"
-      ]
+        "downcast - Exchange Basement, Bristol"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Undercover Hippy + Special Guests in Bristol",
@@ -8342,9 +9650,12 @@
       ],
       "artists": [
         "The Undercover Hippy",
-        "Special Guests in Bristol",
         "Special Guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Martin Stephenson The Daintees",
@@ -8364,12 +9675,16 @@
       ],
       "artists": [
         "Martin Stephenson The Daintees"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Three For Silver in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-04",
       "venue": "Exchange",
@@ -8383,14 +9698,17 @@
         }
       ],
       "artists": [
-        "Three For Silver in Bristol",
         "Three For Silver"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "ANTICHRIST SIEGE MACHINE in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-05",
       "venue": "Exchange",
@@ -8404,9 +9722,12 @@
         }
       ],
       "artists": [
-        "ANTICHRIST SIEGE MACHINE in Bristol",
         "ANTICHRIST SIEGE MACHINE"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Prima Queen",
@@ -8426,12 +9747,16 @@
       ],
       "artists": [
         "Prima Queen"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Hallan in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-06",
       "venue": "Exchange",
@@ -8445,9 +9770,12 @@
         }
       ],
       "artists": [
-        "Hallan in Bristol",
         "Hallan"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Apes of the State + Pigeon Pit at Loco Klub",
@@ -8468,7 +9796,11 @@
       "artists": [
         "Apes of the State",
         "Pigeon Pit at Loco Klub"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Jack Kays",
@@ -8488,12 +9820,16 @@
       ],
       "artists": [
         "Jack Kays"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Dead on A Sunday in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-08",
       "venue": "Exchange",
@@ -8507,14 +9843,17 @@
         }
       ],
       "artists": [
-        "Dead on A Sunday in Bristol",
         "Dead on A Sunday"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Cactus Lee in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-08",
       "venue": "The Louisiana",
@@ -8528,14 +9867,17 @@
         }
       ],
       "artists": [
-        "Cactus Lee in Bristol",
         "Cactus Lee"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Mosh Spice (Spice Girls Metal Tribute) - Exchange, Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-09",
       "venue": "Exchange",
@@ -8557,14 +9899,17 @@
         }
       ],
       "artists": [
-        "Mosh Spice in Bristol",
-        "Mosh Spice"
-      ]
+        "Mosh Spice (Spice Girls Metal Tribute) - Exchange, Bristol"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Tara Lily in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-09",
       "venue": "The Jam Jar",
@@ -8578,9 +9923,12 @@
         }
       ],
       "artists": [
-        "Tara Lily in Bristol",
         "Tara Lily"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Brian Jonestown Massacre",
@@ -8600,7 +9948,11 @@
       ],
       "artists": [
         "The Brian Jonestown Massacre"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Dan Byrne",
@@ -8620,12 +9972,16 @@
       ],
       "artists": [
         "Dan Byrne"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Outer Town Festival 2027 in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-10",
       "venue": "Exchange",
@@ -8639,9 +9995,12 @@
         }
       ],
       "artists": [
-        "Outer Town Festival 2027 in Bristol",
         "Outer Town Festival 2027"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Lila Ike - live in Bristol",
@@ -8665,7 +10024,11 @@
       ],
       "artists": [
         "Lila Ike"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "First Time Flyers",
@@ -8685,12 +10048,16 @@
       ],
       "artists": [
         "First Time Flyers"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Parachute Testers in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-13",
       "venue": "Exchange",
@@ -8704,9 +10071,12 @@
         }
       ],
       "artists": [
-        "The Parachute Testers in Bristol",
         "The Parachute Testers"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "RIP Magic + special guests in Bristol",
@@ -8726,9 +10096,12 @@
       ],
       "artists": [
         "RIP Magic",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Lynks",
@@ -8748,12 +10121,16 @@
       ],
       "artists": [
         "Lynks"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Charm of Finches in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-14",
       "venue": "The Jam Jar",
@@ -8767,9 +10144,12 @@
         }
       ],
       "artists": [
-        "Charm of Finches in Bristol",
         "Charm of Finches"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Tom Rasmussen",
@@ -8789,12 +10169,16 @@
       ],
       "artists": [
         "Tom Rasmussen"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Lightning Bug in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-15",
       "venue": "Exchange",
@@ -8808,9 +10192,12 @@
         }
       ],
       "artists": [
-        "Lightning Bug in Bristol",
         "Lightning Bug"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Deco",
@@ -8830,12 +10217,16 @@
       ],
       "artists": [
         "Deco"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Bureau De Change in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-16",
       "venue": "Exchange",
@@ -8849,9 +10240,12 @@
         }
       ],
       "artists": [
-        "Bureau De Change in Bristol",
         "Bureau De Change"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Shanghai Treason + Support in Bristol",
@@ -8871,9 +10265,12 @@
       ],
       "artists": [
         "Shanghai Treason",
-        "Support in Bristol",
         "Support"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Ryley Walker + Julien Desprez in Bristol",
@@ -8893,9 +10290,12 @@
       ],
       "artists": [
         "Ryley Walker",
-        "Julien Desprez in Bristol",
         "Julien Desprez"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Mansur Brown",
@@ -8915,7 +10315,11 @@
       ],
       "artists": [
         "Mansur Brown"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Gen and the Degenerates + special guests in Bristol",
@@ -8935,9 +10339,12 @@
       ],
       "artists": [
         "Gen and the Degenerates",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Birty + DJ Alchemyth til late in Bristol",
@@ -8957,14 +10364,17 @@
       ],
       "artists": [
         "Birty",
-        "DJ Alchemyth til late in Bristol",
         "DJ Alchemyth til late"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Total Hip Replacement & Anyankofo in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-17",
       "venue": "The Jam Jar",
@@ -8978,10 +10388,12 @@
         }
       ],
       "artists": [
-        "Total Hip Replacement",
-        "Anyankofo in Bristol",
-        "Anyankofo"
-      ]
+        "Total Hip Replacement & Anyankofo"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Slate + Support TBC in Bristol",
@@ -9001,9 +10413,12 @@
       ],
       "artists": [
         "Slate",
-        "Support TBC in Bristol",
         "Support TBC"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Xana",
@@ -9023,7 +10438,11 @@
       ],
       "artists": [
         "Xana"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Hurray for the Riff Raff",
@@ -9043,7 +10462,11 @@
       ],
       "artists": [
         "Hurray for the Riff Raff"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Focus",
@@ -9063,7 +10486,11 @@
       ],
       "artists": [
         "Focus"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Charlie Jeer",
@@ -9083,12 +10510,16 @@
       ],
       "artists": [
         "Charlie Jeer"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Rhododendron in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-19",
       "venue": "The Louisiana",
@@ -9102,9 +10533,12 @@
         }
       ],
       "artists": [
-        "Rhododendron in Bristol",
         "Rhododendron"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "GENITAL SHAME at Exchange",
@@ -9124,12 +10558,16 @@
       ],
       "artists": [
         "GENITAL SHAME at Exchange"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "GENITAL SHAME in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-20",
       "venue": "Exchange",
@@ -9143,9 +10581,12 @@
         }
       ],
       "artists": [
-        "GENITAL SHAME in Bristol",
         "GENITAL SHAME"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "IRON LUNG / SARSOUR / GILDED CAGE / BYFORD DOLPHIN INCIDENT in Bristol",
@@ -9167,9 +10608,12 @@
         "IRON LUNG",
         "SARSOUR",
         "GILDED CAGE",
-        "BYFORD DOLPHIN INCIDENT in Bristol",
         "BYFORD DOLPHIN INCIDENT"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Alfie Jukes",
@@ -9189,12 +10633,16 @@
       ],
       "artists": [
         "Alfie Jukes"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Lust For Youth in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-21",
       "venue": "Exchange",
@@ -9208,9 +10656,12 @@
         }
       ],
       "artists": [
-        "Lust For Youth in Bristol",
         "Lust For Youth"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Dave Formula Noko",
@@ -9230,12 +10681,16 @@
       ],
       "artists": [
         "Dave Formula Noko"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Doris Brendel Band & Haze in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-22",
       "venue": "Exchange",
@@ -9249,10 +10704,12 @@
         }
       ],
       "artists": [
-        "The Doris Brendel Band",
-        "Haze in Bristol",
-        "Haze"
-      ]
+        "The Doris Brendel Band & Haze"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Big Squeeze",
@@ -9272,7 +10729,11 @@
       ],
       "artists": [
         "Big Squeeze"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Darren Kiely",
@@ -9292,12 +10753,16 @@
       ],
       "artists": [
         "Darren Kiely"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Electric Swing Circus in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-23",
       "venue": "Exchange",
@@ -9311,9 +10776,12 @@
         }
       ],
       "artists": [
-        "Electric Swing Circus in Bristol",
         "Electric Swing Circus"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Nównøis • TASTE IT + El Knight + zenobiasounds in Bristol",
@@ -9334,9 +10802,12 @@
       "artists": [
         "Nównøis • TASTE IT",
         "El Knight",
-        "zenobiasounds in Bristol",
         "zenobiasounds"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "John Power",
@@ -9356,7 +10827,11 @@
       ],
       "artists": [
         "John Power"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Stick in The Wheel at Strange Brew",
@@ -9376,12 +10851,16 @@
       ],
       "artists": [
         "Stick in The Wheel at Strange Brew"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Stick in The Wheel in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-24",
       "venue": "Strange Brew",
@@ -9395,9 +10874,12 @@
         }
       ],
       "artists": [
-        "Stick in The Wheel in Bristol",
         "Stick in The Wheel"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Twang",
@@ -9417,7 +10899,11 @@
       ],
       "artists": [
         "The Twang"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Gypsy Pistoleros + Crystal Pistol in Bristol",
@@ -9437,14 +10923,17 @@
       ],
       "artists": [
         "Gypsy Pistoleros",
-        "Crystal Pistol in Bristol",
         "Crystal Pistol"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "A Hawk and a Hacksaw",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-26",
       "venue": "Strange Brew",
@@ -9458,9 +10947,12 @@
         }
       ],
       "artists": [
-        "A Hawk and a Hacksaw",
-        "A Hawk and a Hacksaw in Bristol"
-      ]
+        "A Hawk and a Hacksaw"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "BDRMM",
@@ -9483,8 +10975,14 @@
         }
       ],
       "artists": [
-        "Bdrmm"
-      ]
+        "BDRMM"
+      ],
+      "sourceGenres": [
+        "Indie"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Ider",
@@ -9504,12 +11002,16 @@
       ],
       "artists": [
         "Ider"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Nizlopi in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-27",
       "venue": "The Jam Jar",
@@ -9523,14 +11025,17 @@
         }
       ],
       "artists": [
-        "Nizlopi in Bristol",
         "Nizlopi"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Cheap Dirty Horse in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-28",
       "venue": "Exchange",
@@ -9544,14 +11049,17 @@
         }
       ],
       "artists": [
-        "Cheap Dirty Horse in Bristol",
         "Cheap Dirty Horse"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "King Falcon in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-28",
       "venue": "Exchange",
@@ -9565,9 +11073,12 @@
         }
       ],
       "artists": [
-        "King Falcon in Bristol",
         "King Falcon"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Vapors Of Morphine",
@@ -9587,12 +11098,16 @@
       ],
       "artists": [
         "Vapors Of Morphine"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "VENUS GRRRLS in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-29",
       "venue": "Exchange",
@@ -9606,14 +11121,17 @@
         }
       ],
       "artists": [
-        "VENUS GRRRLS in Bristol",
         "VENUS GRRRLS"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Goblin Band in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-04-29",
       "venue": "The Jam Jar",
@@ -9627,9 +11145,12 @@
         }
       ],
       "artists": [
-        "Goblin Band in Bristol",
         "Goblin Band"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Arxx",
@@ -9649,7 +11170,11 @@
       ],
       "artists": [
         "Arxx"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Bess Atwell + special guests in Bristol",
@@ -9669,9 +11194,12 @@
       ],
       "artists": [
         "Bess Atwell",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Lanterns On The Lake",
@@ -9691,7 +11219,11 @@
       ],
       "artists": [
         "Lanterns On The Lake"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Scott Lavene + Support TBC",
@@ -9711,14 +11243,17 @@
       ],
       "artists": [
         "Scott Lavene",
-        "Support TBC",
-        "Support TBC in Bristol"
-      ]
+        "Support TBC"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Jam on the Horizon 2027 in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-05-01",
       "venue": "The Jam Jar",
@@ -9732,9 +11267,12 @@
         }
       ],
       "artists": [
-        "Jam on the Horizon 2027 in Bristol",
         "Jam on the Horizon 2027"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Kosheen",
@@ -9758,7 +11296,13 @@
       ],
       "artists": [
         "Kosheen"
-      ]
+      ],
+      "sourceGenres": [
+        "Electronic"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Orb",
@@ -9782,7 +11326,13 @@
       ],
       "artists": [
         "The Orb"
-      ]
+      ],
+      "sourceGenres": [
+        "Electronic"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Paul Smith + special guests in Bristol",
@@ -9802,9 +11352,12 @@
       ],
       "artists": [
         "Paul Smith",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Cherryholt",
@@ -9824,7 +11377,11 @@
       ],
       "artists": [
         "Cherryholt"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Fred Wesley and the New JB's",
@@ -9847,8 +11404,12 @@
         }
       ],
       "artists": [
-        "Fred Wesley"
-      ]
+        "Fred Wesley and the New JB's"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "William The Conqueror",
@@ -9868,7 +11429,11 @@
       ],
       "artists": [
         "William The Conqueror"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Frost",
@@ -9888,7 +11453,11 @@
       ],
       "artists": [
         "Frost"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Penelope Road",
@@ -9908,7 +11477,11 @@
       ],
       "artists": [
         "Penelope Road"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Red Snapper",
@@ -9928,7 +11501,11 @@
       ],
       "artists": [
         "Red Snapper"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Toby Lee",
@@ -9948,12 +11525,16 @@
       ],
       "artists": [
         "Toby Lee"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "River Roots in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-05-09",
       "venue": "The Canteen",
@@ -9967,9 +11548,12 @@
         }
       ],
       "artists": [
-        "River Roots in Bristol",
         "River Roots"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Valley",
@@ -9989,12 +11573,16 @@
       ],
       "artists": [
         "Valley"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Reinis Jaunais & The Flamenco Thief in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-05-12",
       "venue": "The Canteen",
@@ -10008,10 +11596,12 @@
         }
       ],
       "artists": [
-        "Reinis Jaunais",
-        "The Flamenco Thief in Bristol",
-        "The Flamenco Thief"
-      ]
+        "Reinis Jaunais & The Flamenco Thief"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Sync24 + AES Dana in Bristol",
@@ -10031,9 +11621,12 @@
       ],
       "artists": [
         "Sync24",
-        "AES Dana in Bristol",
         "AES Dana"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Glasvegas",
@@ -10053,7 +11646,11 @@
       ],
       "artists": [
         "Glasvegas"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Hyphen + special guests in Bristol",
@@ -10073,9 +11670,12 @@
       ],
       "artists": [
         "Hyphen",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Where We Belong Festival",
@@ -10095,7 +11695,13 @@
       ],
       "artists": [
         "Where We Belong Festival"
-      ]
+      ],
+      "sourceGenres": [
+        "House"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Sam Amidon + special guests in Bristol",
@@ -10115,9 +11721,12 @@
       ],
       "artists": [
         "Sam Amidon",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "ICHI at The Cube",
@@ -10136,13 +11745,17 @@
         }
       ],
       "artists": [
-        "ICHI at The Cube"
-      ]
+        "ICHI"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Azhaar & Global Wave in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-05-17",
       "venue": "The Canteen",
@@ -10156,10 +11769,12 @@
         }
       ],
       "artists": [
-        "Azhaar",
-        "Global Wave in Bristol",
-        "Global Wave"
-      ]
+        "Azhaar & Global Wave"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Grogans + special guests in Bristol",
@@ -10179,9 +11794,12 @@
       ],
       "artists": [
         "The Grogans",
-        "special guests in Bristol",
         "special guests"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Cerys Hafana - Greenbank Folk Club at St Anne's Church Eastville",
@@ -10201,12 +11819,16 @@
       ],
       "artists": [
         "Cerys Hafana - Greenbank Folk Club at St Anne's Church Eastville"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Karma Sheen in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-05-21",
       "venue": "The Louisiana",
@@ -10220,9 +11842,12 @@
         }
       ],
       "artists": [
-        "Karma Sheen in Bristol",
         "Karma Sheen"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Tom A Smith",
@@ -10242,7 +11867,11 @@
       ],
       "artists": [
         "Tom A Smith"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Psycho Frame No Cure",
@@ -10262,7 +11891,11 @@
       ],
       "artists": [
         "Psycho Frame No Cure"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Love",
@@ -10282,12 +11915,16 @@
       ],
       "artists": [
         "Love"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Dutch Mustard - Surrender To Love Tour - Bristol in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-05-27",
       "venue": "The Louisiana",
@@ -10301,9 +11938,12 @@
         }
       ],
       "artists": [
-        "Dutch Mustard - Surrender To Love Tour - Bristol in Bristol",
         "Dutch Mustard - Surrender To Love Tour - Bristol"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "FEET",
@@ -10326,13 +11966,19 @@
         }
       ],
       "artists": [
-        "Feet"
-      ]
+        "FEET"
+      ],
+      "sourceGenres": [
+        "Indie"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "An Evening With Robert Forster",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-05-28",
       "venue": "Strange Brew",
@@ -10350,9 +11996,14 @@
         }
       ],
       "artists": [
-        "Robert Forster",
-        "An Evening"
-      ]
+        "Robert Forster"
+      ],
+      "sourceGenres": [],
+      "performerNames": [
+        "Robert Forster"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Love Saves The Day 2027",
@@ -10372,12 +12023,18 @@
       ],
       "artists": [
         "Love Saves The Day 2027"
-      ]
+      ],
+      "sourceGenres": [
+        "Electronic"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Dot 2 Dot Festival 2027 in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-05-29",
       "venue": "Strange Brew",
@@ -10391,9 +12048,12 @@
         }
       ],
       "artists": [
-        "Dot 2 Dot Festival 2027 in Bristol",
         "Dot 2 Dot Festival 2027"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Dot To Dot Festival 2027",
@@ -10413,7 +12073,13 @@
       ],
       "artists": [
         "Dot To Dot Festival 2027"
-      ]
+      ],
+      "sourceGenres": [
+        "Indie"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Black Seeds",
@@ -10433,12 +12099,16 @@
       ],
       "artists": [
         "The Black Seeds"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Shez Raja ft. Guthrie Govan in Bristol",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-06-04",
       "venue": "Strange Brew",
@@ -10452,9 +12122,12 @@
         }
       ],
       "artists": [
-        "Shez Raja ft. Guthrie Govan in Bristol",
         "Shez Raja ft. Guthrie Govan"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Culture & Cedric Myton / Sun 6th June / The Fleece / Bristol",
@@ -10477,9 +12150,15 @@
         }
       ],
       "artists": [
-        "Culture",
-        "The Congos"
-      ]
+        "Culture & Cedric Myton",
+        "Sun 6th June",
+        "The Fleece",
+        "Bristol"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Just Radiohead",
@@ -10499,7 +12178,11 @@
       ],
       "artists": [
         "Just Radiohead"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Chuck Prophet",
@@ -10519,7 +12202,11 @@
       ],
       "artists": [
         "Chuck Prophet"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Jungle",
@@ -10539,7 +12226,13 @@
       ],
       "artists": [
         "Jungle"
-      ]
+      ],
+      "sourceGenres": [
+        "Electronic"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Twisted Teens",
@@ -10559,7 +12252,11 @@
       ],
       "artists": [
         "Twisted Teens"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Bastille – Bristol Sounds",
@@ -10579,7 +12276,13 @@
       ],
       "artists": [
         "Bastille – Bristol Sounds"
-      ]
+      ],
+      "sourceGenres": [
+        "Pop"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "King Gizzard & The Lizard Wizard – Bristol Sounds",
@@ -10598,9 +12301,14 @@
         }
       ],
       "artists": [
-        "King Gizzard",
-        "The Lizard Wizard – Bristol Sounds"
-      ]
+        "King Gizzard & The Lizard Wizard – Bristol Sounds"
+      ],
+      "sourceGenres": [
+        "Psychedelic rock"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Roni Size & Reprazent – Bristol Sounds",
@@ -10619,9 +12327,14 @@
         }
       ],
       "artists": [
-        "Roni Size",
-        "Reprazent – Bristol Sounds"
-      ]
+        "Roni Size & Reprazent – Bristol Sounds"
+      ],
+      "sourceGenres": [
+        "Drum and bass"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The War On Drugs – Bristol Sounds",
@@ -10641,7 +12354,13 @@
       ],
       "artists": [
         "The War On Drugs – Bristol Sounds"
-      ]
+      ],
+      "sourceGenres": [
+        "Indie"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Paul Heaton – Bristol Sounds",
@@ -10661,7 +12380,13 @@
       ],
       "artists": [
         "Paul Heaton – Bristol Sounds"
-      ]
+      ],
+      "sourceGenres": [
+        "Indie"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The 9075",
@@ -10681,7 +12406,11 @@
       ],
       "artists": [
         "The 9075"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Six Feet Under",
@@ -10701,7 +12430,11 @@
       ],
       "artists": [
         "Six Feet Under"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Fat Freddy's Drop + more [LIVE] on Bristol Amphitheatre | Siren",
@@ -10724,9 +12457,14 @@
         }
       ],
       "artists": [
-        "Fat Freddys Drop",
-        "FAT FREDDY'S DROP"
-      ]
+        "Fat Freddy's Drop",
+        "more [LIVE] on Bristol Amphitheatre",
+        "Siren"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Two Door Cinema Club [LIVE] on Bristol Amphitheatre | Siren",
@@ -10749,14 +12487,18 @@
         }
       ],
       "artists": [
-        "Two Door Cinema Club",
-        "Biig Piig"
-      ]
+        "Two Door Cinema Club [LIVE] on Bristol Amphitheatre",
+        "Siren"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "McFly - Clifton Downs, Bristol | Sold out - Join waitlist",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-08-05",
       "venue": "Clifton Downs",
@@ -10774,8 +12516,13 @@
         }
       ],
       "artists": [
-        "McFly"
-      ]
+        "McFly - Clifton Downs, Bristol",
+        "Sold out - Join waitlist"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Nile Rodgers & CHIC + Special Guest Folamour",
@@ -10798,10 +12545,13 @@
         }
       ],
       "artists": [
-        "Nile Rodgers",
-        "Folamour",
-        "Nile Rodgers & Chic"
-      ]
+        "Nile Rodgers & CHIC",
+        "Special Guest Folamour"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Tom Robinson Band",
@@ -10821,7 +12571,11 @@
       ],
       "artists": [
         "The Tom Robinson Band"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Prong",
@@ -10841,7 +12595,11 @@
       ],
       "artists": [
         "Prong"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "FORWARDS 2027 – BICEP & The Chemical Brothers headline",
@@ -10860,9 +12618,14 @@
         }
       ],
       "artists": [
-        "FORWARDS 2027 – BICEP",
-        "The Chemical Brothers headline"
-      ]
+        "FORWARDS 2027 – BICEP & The Chemical Brothers headline"
+      ],
+      "sourceGenres": [
+        "Electronic"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Absolute Amy / Legacy Tour",
@@ -10891,7 +12654,11 @@
       "artists": [
         "Absolute Amy",
         "Legacy Tour"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Dualers",
@@ -10911,7 +12678,11 @@
       ],
       "artists": [
         "The Dualers"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Robert Arkins Commitments",
@@ -10931,7 +12702,11 @@
       ],
       "artists": [
         "Robert Arkins Commitments"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Siamese",
@@ -10951,7 +12726,11 @@
       ],
       "artists": [
         "Siamese"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Declan J Donovan",
@@ -10971,7 +12750,11 @@
       ],
       "artists": [
         "Declan J Donovan"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Imarhan",
@@ -10991,7 +12774,11 @@
       ],
       "artists": [
         "Imarhan"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "The Ruts",
@@ -11011,7 +12798,11 @@
       ],
       "artists": [
         "The Ruts"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "MIKE + SUPPORT",
@@ -11032,7 +12823,11 @@
       "artists": [
         "MIKE",
         "SUPPORT"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "T Pau",
@@ -11052,7 +12847,11 @@
       ],
       "artists": [
         "T Pau"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Michael Shannon Jason Narducy",
@@ -11072,7 +12871,11 @@
       ],
       "artists": [
         "Michael Shannon Jason Narducy"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Avralize",
@@ -11092,7 +12895,11 @@
       ],
       "artists": [
         "Avralize"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "Ishmael Ensemble",
@@ -11112,7 +12919,11 @@
       ],
       "artists": [
         "Ishmael Ensemble"
-      ]
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     }
   ],
   "artistGenres": {
@@ -11140,9 +12951,19 @@
       "deathcore",
       "downtempo",
       "downtempo deathcore"
+    ],
+    "alpine": [
+      "alternative rock",
+      "ambient",
+      "chillout",
+      "dance",
+      "electro",
+      "electronic",
+      "electronica",
+      "pop"
     ]
   },
-  "refreshedAt": "2026-12-22T19:06:52.276594+00:00",
+  "refreshedAt": "2026-12-22T19:22:58.625161+00:00",
   "sourcesChecked": 20,
   "sourcesFailed": 3,
   "sourceErrors": [
