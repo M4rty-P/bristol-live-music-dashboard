@@ -471,6 +471,17 @@
           align-self: flex-end;
         }
       }
+      .event-page-select {
+        max-width: 100%;
+        min-width: 0;
+        padding: 5px 7px;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        background: #fff;
+        color: #155ca5;
+        font: inherit;
+        font-size: 0.78rem;
+      }
     </style>
   </head>
   <body>
@@ -1807,12 +1818,41 @@
             tr.append(td);
           }
           td = document.createElement('td');
-          let a = document.createElement('a');
-          a.href = e.url;
-          a.target = '_blank';
-          a.rel = 'noopener noreferrer';
-          a.textContent = new URL(e.url).hostname + ' ↗';
-          td.append(a);
+          const pages = Array.isArray(e.eventPages) && e.eventPages.length
+            ? e.eventPages
+            : [{ url: e.url, type: 'listing' }];
+          if (pages.length > 1) {
+            const select = document.createElement('select');
+            select.className = 'event-page-select';
+            select.setAttribute('aria-label', 'Choose event page for ' + e.name);
+            const placeholder = document.createElement('option');
+            placeholder.value = '';
+            placeholder.textContent = 'Choose link…';
+            placeholder.selected = true;
+            select.append(placeholder);
+            pages.forEach(page => {
+              const option = document.createElement('option');
+              option.value = page.url;
+              const host = new URL(page.url).hostname.replace(/^www\./, '');
+              const type = ({ artist: 'Artist', promoter: 'Promoter', venue: 'Venue', ticket: 'Tickets', listing: 'Event listing' })[page.type] || 'Event page';
+              option.textContent = type + ' — ' + host;
+              select.append(option);
+            });
+            select.addEventListener('change', () => {
+              if (select.value) {
+                window.open(select.value, '_blank', 'noopener,noreferrer');
+                select.selectedIndex = 0;
+              }
+            });
+            td.append(select);
+          } else {
+            const a = document.createElement('a');
+            a.href = pages[0].url;
+            a.target = '_blank';
+            a.rel = 'noopener noreferrer';
+            a.textContent = new URL(pages[0].url).hostname + ' ↗';
+            td.append(a);
+          }
           tr.append(td);
           $('rows').append(tr);
         }
