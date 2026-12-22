@@ -27,6 +27,17 @@
       "status": ""
     },
     {
+      "name": "On sale soon",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-09",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/on-sale-soon",
+      "status": ""
+    },
+    {
       "name": "Punch Brothers",
       "genres": [
         "Bluegrass",
@@ -47,6 +58,28 @@
       "venue": "Bristol Beacon",
       "tickets": "Limited availability previously listed; recheck",
       "url": "https://bristolbeacon.org/whats-on/the-milk-carton-kids-2027/",
+      "status": ""
+    },
+    {
+      "name": "Register",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-15",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/my-account/register",
+      "status": ""
+    },
+    {
+      "name": "The Grove, Bristol, BS14RB",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-15",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com#g-map",
       "status": ""
     },
     {
@@ -98,6 +131,28 @@
       "status": ""
     },
     {
+      "name": "The Grove, Bristol, BS14RB",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-19",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com#g-map",
+      "status": ""
+    },
+    {
+      "name": "Thursday 15th April 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-21",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/deco-tickets/bristol-thekla/2027-04-15-18-30",
+      "status": ""
+    },
+    {
       "name": "Too Many Zooz",
       "genres": [
         "Jazz",
@@ -107,6 +162,17 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.theklabristol.co.uk/gigs/too-many-zooz-2/",
+      "status": ""
+    },
+    {
+      "name": "Deco",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-22",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/deco-tickets",
       "status": ""
     },
     {
@@ -173,6 +239,28 @@
       "status": ""
     },
     {
+      "name": "Deco",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-26",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/deco-tickets",
+      "status": ""
+    },
+    {
+      "name": "Friday 9th July 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-29",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/the-9075-tickets/bristol-thekla/2027-07-09-18-30",
+      "status": ""
+    },
+    {
       "name": "This Is The Kit",
       "genres": [
         "Folk",
@@ -194,6 +282,17 @@
       "venue": "Thekla",
       "tickets": "£25.75 incl fees (£22.50 face value; Gigantic)",
       "url": "https://www.theklabristol.co.uk/gigs/balthvs/",
+      "status": ""
+    },
+    {
+      "name": "Friday 9th July 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-30",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/the-9075-tickets/bristol-thekla/2027-07-09-18-30",
       "status": ""
     },
     {
@@ -235,6 +334,39 @@
       "status": ""
     },
     {
+      "name": "The 9075",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-03",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/the-9075-tickets",
+      "status": ""
+    },
+    {
+      "name": "Gift Cards",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-04",
+      "venue": "The Fleece",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/gift-cards",
+      "status": ""
+    },
+    {
+      "name": "Saturday 9th January 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-04",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/meet-your-feet-tickets/bristol-thekla/2027-01-09-19-00",
+      "status": ""
+    },
+    {
       "name": "Slow Pulp",
       "genres": [
         "Indie",
@@ -259,6 +391,17 @@
       "status": ""
     },
     {
+      "name": "Saturday 9th January 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-05",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/meet-your-feet-tickets/bristol-thekla/2027-01-09-19-00",
+      "status": ""
+    },
+    {
       "name": "Definitely Oasis",
       "genres": [
         "Tribute",
@@ -268,6 +411,28 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.theklabristol.co.uk/gigs/definitely-oasis/",
+      "status": ""
+    },
+    {
+      "name": "Meet Your Feet",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-06",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/meet-your-feet-tickets",
+      "status": ""
+    },
+    {
+      "name": "Friday 15th January 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-07",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/the-rezillos-tickets/bristol-thekla/2027-01-15-19-00",
       "status": ""
     },
     {
@@ -283,6 +448,17 @@
       "status": ""
     },
     {
+      "name": "Music",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-10",
+      "venue": "The Fleece",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/music",
+      "status": ""
+    },
+    {
       "name": "Do Nothing (+ Voka Gentle)",
       "genres": [
         "Post-punk",
@@ -292,6 +468,17 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.theklabristol.co.uk/gigs/do-nothing/",
+      "status": ""
+    },
+    {
+      "name": "Friday 15th January 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-10",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/the-rezillos-tickets/bristol-thekla/2027-01-15-19-00",
       "status": ""
     },
     {
@@ -307,6 +494,39 @@
       "status": ""
     },
     {
+      "name": "The Rezillos",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-12",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/the-rezillos-tickets",
+      "status": ""
+    },
+    {
+      "name": "Friday 15th January 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-13",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/the-rezillos-tickets/bristol-thekla/2027-01-15-19-00-72311",
+      "status": ""
+    },
+    {
+      "name": "Genre",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-14",
+      "venue": "The Fleece",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/genre",
+      "status": ""
+    },
+    {
       "name": "As Everything Unfolds",
       "genres": [
         "Metal",
@@ -316,6 +536,28 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.theklabristol.co.uk/gigs/as-everything-unfolds/",
+      "status": ""
+    },
+    {
+      "name": "Friday 15th January 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-14",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/the-rezillos-tickets/bristol-thekla/2027-01-15-19-00-72311",
+      "status": ""
+    },
+    {
+      "name": "The Rezillos",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-17",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/the-rezillos-tickets",
       "status": ""
     },
     {
@@ -331,6 +573,28 @@
       "status": ""
     },
     {
+      "name": "Tuesday 19th January 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-19",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/dave-hause-the-mermaid-tickets/bristol-thekla/2027-01-19-18-30",
+      "status": ""
+    },
+    {
+      "name": "Tuesday 19th January 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-20",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/dave-hause-the-mermaid-tickets/bristol-thekla/2027-01-19-18-30",
+      "status": ""
+    },
+    {
       "name": "bis (+ Holy Youth Movement)",
       "genres": [
         "Indie",
@@ -340,6 +604,193 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.theklabristol.co.uk/gigs/bis/",
+      "status": ""
+    },
+    {
+      "name": "SINCERE ENGINEER",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-23",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/sincere-engineer-tickets",
+      "status": ""
+    },
+    {
+      "name": "Thursday 21st January 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-24",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/too-many-zooz-tickets/bristol-thekla/2027-01-21-19-00",
+      "status": ""
+    },
+    {
+      "name": "Home",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-25",
+      "venue": "The Fleece",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/",
+      "status": ""
+    },
+    {
+      "name": "Thursday 21st January 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-25",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/too-many-zooz-tickets/bristol-thekla/2027-01-21-19-00",
+      "status": ""
+    },
+    {
+      "name": "Ask My Bull",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-26",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/ask-my-bull-tickets",
+      "status": ""
+    },
+    {
+      "name": "Friday 22nd January 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-27",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/mechanical-animal-tickets/bristol-thekla/2027-01-22-18-30",
+      "status": ""
+    },
+    {
+      "name": "Deaftones (Deftones Tribute)",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-28",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/deaftones-tickets",
+      "status": ""
+    },
+    {
+      "name": "Deaftones (Deftones Tribute)",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-02",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/deaftones-tickets",
+      "status": ""
+    },
+    {
+      "name": "12 St. Thomas Street, Bristol, BS16JJ",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-03",
+      "venue": "The Fleece",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com#g-map",
+      "status": ""
+    },
+    {
+      "name": "Tuesday 26th January 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-04",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/almost-monday-tickets/bristol-thekla/2027-01-26-19-00",
+      "status": ""
+    },
+    {
+      "name": "ALMOST MONDAY",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-05",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/almost-monday-tickets",
+      "status": ""
+    },
+    {
+      "name": "ALMOST MONDAY",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-06",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/almost-monday-tickets",
+      "status": ""
+    },
+    {
+      "name": "Friday 29th January 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-07",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/fujiya-miyagi-tickets/bristol-thekla/2027-01-29-18-30",
+      "status": ""
+    },
+    {
+      "name": "Friday 29th January 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-09",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/fujiya-miyagi-tickets/bristol-thekla/2027-01-29-18-30",
+      "status": ""
+    },
+    {
+      "name": "Thursday 4th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-11",
+      "venue": "The Fleece",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/ingested-tickets/bristol-the-fleece/2027-02-04-18-30",
+      "status": ""
+    },
+    {
+      "name": "Fujiya & Miyagi",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-12",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/fujiya-miyagi-tickets",
+      "status": ""
+    },
+    {
+      "name": "Saturday 30th January 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-13",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/balthvs-tickets/bristol-thekla/2027-01-30-18-30",
       "status": ""
     },
     {
@@ -355,6 +806,105 @@
       "status": "MISSED"
     },
     {
+      "name": "Saturday 30th January 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-16",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/balthvs-tickets/bristol-thekla/2027-01-30-18-30",
+      "status": ""
+    },
+    {
+      "name": "Yuuf",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-17",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/yuuf-tickets",
+      "status": ""
+    },
+    {
+      "name": "Wednesday 3rd February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-20",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/ariel-posen-tickets/bristol-thekla/2027-02-03-18-30",
+      "status": ""
+    },
+    {
+      "name": "Ingested",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-21",
+      "venue": "The Fleece",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/ingested-tickets",
+      "status": ""
+    },
+    {
+      "name": "Wendlo",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-23",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/wendlo-tickets",
+      "status": ""
+    },
+    {
+      "name": "Wendlo",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-26",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/wendlo-tickets",
+      "status": ""
+    },
+    {
+      "name": "Thursday 4th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-29",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/slow-pulp-tickets/bristol-thekla/2027-02-04-18-30",
+      "status": ""
+    },
+    {
+      "name": "Slow Pulp",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-30",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/slow-pup-tickets",
+      "status": ""
+    },
+    {
+      "name": "Slow Pulp",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-02",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/slow-pup-tickets",
+      "status": ""
+    },
+    {
       "name": "The Allergies",
       "genres": [
         "Funk",
@@ -366,6 +916,193 @@
       "tickets": "£22.50; 18:30 doors",
       "url": "https://www.theklabristol.co.uk/gigs/the-allergies/",
       "status": "MISSED"
+    },
+    {
+      "name": "Anthony Gomes",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-03",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/anthony-gomes-tickets",
+      "status": ""
+    },
+    {
+      "name": "Friday 5th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-03",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/anthony-gomes-tickets/bristol-thekla/2027-02-05-18-00",
+      "status": ""
+    },
+    {
+      "name": "Anthony Gomes",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-05",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/anthony-gomes-tickets",
+      "status": ""
+    },
+    {
+      "name": "Saturday 6th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-06",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/definitely-oasis-tickets/bristol-thekla/2027-02-06-18-30",
+      "status": ""
+    },
+    {
+      "name": "Definitely Oasis",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-09",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/definitely-oasis-tickets",
+      "status": ""
+    },
+    {
+      "name": "Definitely Oasis",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-10",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/definitely-oasis-tickets",
+      "status": ""
+    },
+    {
+      "name": "Sunday 7th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-13",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/pure-reason-revolution-tickets/bristol-thekla/2027-02-07-18-00",
+      "status": ""
+    },
+    {
+      "name": "Sunday 7th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-14",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/pure-reason-revolution-tickets/bristol-thekla/2027-02-07-18-00",
+      "status": ""
+    },
+    {
+      "name": "Gift Cards",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-15",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/gift-cards",
+      "status": ""
+    },
+    {
+      "name": "Kyros",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-16",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/kyros-tickets",
+      "status": ""
+    },
+    {
+      "name": "Wednesday 10th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-17",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/do-nothing-tickets/bristol-thekla/2027-02-10-19-00",
+      "status": ""
+    },
+    {
+      "name": "Wednesday 10th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-18",
+      "venue": "The Fleece",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/she-wants-revenge-tickets/bristol-the-fleece/2027-02-10-19-30",
+      "status": ""
+    },
+    {
+      "name": "Wednesday 10th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-18",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/do-nothing-tickets/bristol-thekla/2027-02-10-19-00",
+      "status": ""
+    },
+    {
+      "name": "VOKA GENTLE",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-20",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/voka-gentle-tickets",
+      "status": ""
+    },
+    {
+      "name": "Friday 12th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-22",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/eve-appleton-band-tickets/bristol-thekla/2027-02-12-18-30",
+      "status": ""
+    },
+    {
+      "name": "Eve Appleton Band",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-23",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/eve-appleton-band-tickets",
+      "status": ""
+    },
+    {
+      "name": "Eve Appleton Band",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-24",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/eve-appleton-band-tickets",
+      "status": ""
     },
     {
       "name": "BDRMM",
@@ -381,6 +1118,50 @@
       "status": "MISSED"
     },
     {
+      "name": "Saturday 13th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-26",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/split-dogs-tickets/bristol-thekla/2027-02-13-18-30",
+      "status": ""
+    },
+    {
+      "name": "She Wants Revenge",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-27",
+      "venue": "The Fleece",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/she-wants-revenge-tickets",
+      "status": ""
+    },
+    {
+      "name": "Split Dogs",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-29",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/split-dogs-tickets",
+      "status": ""
+    },
+    {
+      "name": "LACROSS CLUB",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-30",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/lacross-club-tickets",
+      "status": ""
+    },
+    {
       "name": "Kosheen",
       "genres": [
         "Electronic",
@@ -394,6 +1175,17 @@
       "status": "MISSED"
     },
     {
+      "name": "Sunday 14th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-02",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/as-everything-unfolds-tickets/bristol-thekla/2027-02-14-19-00",
+      "status": ""
+    },
+    {
       "name": "The Orb",
       "genres": [
         "Electronic",
@@ -405,6 +1197,94 @@
       "tickets": "£32; 18:30 doors",
       "url": "https://www.theklabristol.co.uk/gigs/the-orb-2/",
       "status": "MISSED"
+    },
+    {
+      "name": "Pavé",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-04",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/pave-tickets",
+      "status": ""
+    },
+    {
+      "name": "Pavé",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-05",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/pave-tickets",
+      "status": ""
+    },
+    {
+      "name": "Sunday 14th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-06",
+      "venue": "The Fleece",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/the-escape-the-internet-ii-tour-tickets/bristol-the-fleece/2027-02-14-18-30",
+      "status": ""
+    },
+    {
+      "name": "Wednesday 17th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-06",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/greg-freeman-tickets/bristol-thekla/2027-02-17-18-30",
+      "status": ""
+    },
+    {
+      "name": "Greg Freeman",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-07",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/greg-freeman-tickets",
+      "status": ""
+    },
+    {
+      "name": "The Cindys",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-08",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/the-cindys-tickets",
+      "status": ""
+    },
+    {
+      "name": "Friday 19th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-10",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/jam-baxter-tickets/bristol-thekla/2027-02-19-18-30",
+      "status": ""
+    },
+    {
+      "name": "Friday 19th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-13",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/jam-baxter-tickets/bristol-thekla/2027-02-19-18-30",
+      "status": ""
     },
     {
       "name": "Where We Belong Festival",
@@ -422,6 +1302,39 @@
       "status": "MISSED"
     },
     {
+      "name": "Jam Baxter",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-21",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/jam-baxter-tickets",
+      "status": ""
+    },
+    {
+      "name": "Bernth",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-25",
+      "venue": "The Fleece",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/bernth-tickets",
+      "status": ""
+    },
+    {
+      "name": "Ola Englund",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-27",
+      "venue": "The Fleece",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/ola-englund-tickets",
+      "status": ""
+    },
+    {
       "name": "FEET",
       "genres": [
         "Indie",
@@ -433,6 +1346,17 @@
       "tickets": "£16; 18:30 doors",
       "url": "https://www.theklabristol.co.uk/gigs/feet-4/",
       "status": "MISSED"
+    },
+    {
+      "name": "Saturday 20th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-27",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/bis-tickets/bristol-thekla/2027-02-20-19-30",
+      "status": ""
     },
     {
       "name": "Love Saves The Day 2027",
@@ -464,6 +1388,28 @@
       "status": "MISSED"
     },
     {
+      "name": "Saturday 20th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-06-02",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/bis-tickets/bristol-thekla/2027-02-20-19-30",
+      "status": ""
+    },
+    {
+      "name": "Slime City",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-06-12",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/slime-city-tickets",
+      "status": ""
+    },
+    {
       "name": "Jungle",
       "genres": [
         "Electronic",
@@ -476,6 +1422,17 @@
       "tickets": "Ticketmaster general sale listed from 4 Dec 2026, 10:00; availability/pricing subject to change; 14+",
       "url": "https://www.ticketmaster.co.uk/jungle-bristol-19-06-2027/event/37006577E31F8389",
       "status": "MISSED"
+    },
+    {
+      "name": "Slime City",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-06-21",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/slime-city-tickets",
+      "status": ""
     },
     {
       "name": "Bastille – Bristol Sounds",
@@ -548,6 +1505,50 @@
       "status": "MISSED"
     },
     {
+      "name": "Music",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-07-09",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/music",
+      "status": ""
+    },
+    {
+      "name": "Thursday 25th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-07-21",
+      "venue": "The Fleece",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/signs-of-the-swarm-tickets/bristol-the-fleece/2027-02-25-19-00",
+      "status": ""
+    },
+    {
+      "name": "Thursday 25th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-08-12",
+      "venue": "The Fleece",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/signs-of-the-swarm-tickets/bristol-the-fleece/2027-02-25-19-00",
+      "status": ""
+    },
+    {
+      "name": "Face Yourself",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-08-24",
+      "venue": "The Fleece",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/face-yourself-tickets",
+      "status": ""
+    },
+    {
       "name": "FORWARDS 2027 – BICEP & The Chemical Brothers headline",
       "genres": [
         "Electronic",
@@ -560,9 +1561,86 @@
       "tickets": "Tickets on sale; two-day festival 28–29 Aug; further lineup to follow",
       "url": "https://www.forwardsbristol.co.uk/",
       "status": "MISSED"
+    },
+    {
+      "name": "Tuesday 23rd February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-09-24",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/corella-tickets/bristol-thekla/2027-02-23-18-00",
+      "status": ""
+    },
+    {
+      "name": "CRYSTAL TIDES",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-09-30",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/crystal-tides-tickets",
+      "status": ""
+    },
+    {
+      "name": "CRYSTAL TIDES",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-10-02",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/crystal-tides-dj-set-tickets",
+      "status": ""
+    },
+    {
+      "name": "Wednesday 24th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-10-06",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/the-last-internationale-tickets/bristol-thekla/2027-02-24-18-30",
+      "status": ""
+    },
+    {
+      "name": "Wednesday 24th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-10-15",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/the-last-internationale-tickets/bristol-thekla/2027-02-24-18-30",
+      "status": ""
+    },
+    {
+      "name": "Carissa Johnson",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-11-05",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/carrissa-johnson-tickets",
+      "status": ""
+    },
+    {
+      "name": "Thursday 25th February 2027",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-11-15",
+      "venue": "Thekla",
+      "tickets": "Not announced",
+      "url": "https://www.gigantic.com/blind-channel-tickets/bristol-thekla/2027-02-25-18-30",
+      "status": ""
     }
   ],
-  "refreshedAt": "2026-12-22T15:18:06.695316+00:00",
+  "refreshedAt": "2026-12-22T15:20:45.985966+00:00",
   "sourcesChecked": 11,
   "sourcesFailed": 3,
   "sourceErrors": [
