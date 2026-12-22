@@ -131,17 +131,15 @@ def event_page_description(page):
         value = " ".join(value.replace("\\n", " ").split())
         if value and value not in clean:
             clean.append(value)
-    # Headfirst pages put the useful event copy in the visible body, not the
-    # meta description. Strip site chrome and collect the remaining page text.
-    body_match = re.search(r"<body\b[^>]*>(.*?)</body>", page, re.I | re.S)
-    if body_match:
-        body = body_match.group(1)
-        body = re.sub(r"<(script|style|svg|nav|footer|header|form)\b[^>]*>.*?</\1>", " ", body, flags=re.I | re.S)
-        body = re.sub(r"<[^>]+>", " ", body)
-        body = html.unescape(body)
-        body = " ".join(body.split())
-        if body and body not in clean:
-            clean.append(body)
+    # Headfirst event copy is usually in paragraph elements. Avoid the full
+    # page body: menus and related-event links contain unrelated genre words.
+    paragraphs = re.findall(r"<p\b[^>]*>(.*?)</p>", page, re.I | re.S)
+    for paragraph in paragraphs:
+        paragraph = re.sub(r"<(script|style)\b[^>]*>.*?</\1>", " ", paragraph, flags=re.I | re.S)
+        paragraph = html.unescape(re.sub(r"<[^>]+>", " ", paragraph))
+        paragraph = " ".join(paragraph.split())
+        if paragraph and paragraph not in clean:
+            clean.append(paragraph)
     return " ".join(clean)[:5000]
 
 
@@ -710,7 +708,7 @@ def main():
     # retained in events.json so future refreshes continue through the backlog.
     description_queue = [
         event for event in merged.values()
-        if not event.get("eventDescriptionFetched")
+        if event.get("eventDescriptionVersion") != 2
         and url_host(event.get("url")) in ("headfirstbristol.co.uk", "theklabristol.co.uk",
                                            "thefleece.co.uk", "thelouisiana.net",
                                            "bristolbeacon.org", "gigantic.com", "skiddle.com")
@@ -731,6 +729,7 @@ def main():
             if fetched:
                 event["eventDescription"] = description
                 event["eventDescriptionFetched"] = True
+                event["eventDescriptionVersion"] = 2
 
 
     # Rebuild artist names from trustworthy performer metadata or the cleaned event title.
@@ -780,7 +779,7 @@ def main():
             artist_tags = per_act[0] if per_act else []
             title_genres = [genre for pattern, genre in EVENT_TITLE_GENRE_HINTS if pattern.search(event.get("name", ""))]
             title_genres += [genre for genre in genres_from_description(event.get("name", "")) if genre not in title_genres]
-            selected = artist_tags or source_genres or title_genres or ["Uncategorised"]
+            selected = title_genres or source_genres or artist_tags or ["Uncategorised"]
         event["genres"] = [selected[0]]
         event["otherGenres"] = list(dict.fromkeys(selected[1:]))
         event["genreEtAl"] = bool(event["otherGenres"])
