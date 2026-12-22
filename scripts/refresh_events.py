@@ -778,7 +778,7 @@ def main():
     description_queue = [
         event for event in merged.values()
         if event.get("eventDescriptionVersion") != 4
-        and int(event.get("eventDescriptionAttempts", 0) or 0) < 1
+        and int(event.get("eventDescriptionAttempts", 0) or 0) < 3
         and url_host(event.get("url")) in ("headfirstbristol.co.uk", "theklabristol.co.uk",
                                            "thefleece.co.uk", "thelouisiana.net",
                                            "bristolbeacon.org", "gigantic.com", "skiddle.com")
