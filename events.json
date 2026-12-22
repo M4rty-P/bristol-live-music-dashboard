@@ -96,7 +96,9 @@
       "artists": [
         "Punk Rock Stars in Their Eyes"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Punk"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false
@@ -177,7 +179,7 @@
     {
       "name": "New Year's Eve Blowout",
       "genres": [
-        "Uncategorised"
+        "Punk"
       ],
       "date": "2026-12-31",
       "venue": "Exchange",
@@ -195,8 +197,13 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Hardcore punk",
+        "Post-hardcore",
+        "Metal",
+        "Grunge"
+      ],
+      "genreEtAl": true
     },
     {
       "name": "NEW YEARS EVE 26/27: PARADISCO DJs + SPECIAL GUESTS",
@@ -1017,7 +1024,7 @@
     {
       "name": "Visions Of Disfigurement",
       "genres": [
-        "Uncategorised"
+        "brutal death metal"
       ],
       "date": "2027-01-10",
       "venue": "Exchange",
@@ -1035,8 +1042,11 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "death metal",
+        "slam death metal"
+      ],
+      "genreEtAl": true
     },
     {
       "name": "Sunday Sessions w/ DJ Jai",
@@ -1555,7 +1565,7 @@
     {
       "name": "The Milk Carton Kids",
       "genres": [
-        "Folk"
+        "americana"
       ],
       "date": "2027-01-15",
       "venue": "Bristol Beacon",
@@ -1575,8 +1585,10 @@
         "Folk"
       ],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "folk"
+      ],
+      "genreEtAl": true
     },
     {
       "name": "Bristol Urban Wassail feat. Skimmity Hitchers + Guests",
@@ -1759,7 +1771,7 @@
     {
       "name": "Getdown Services",
       "genres": [
-        "Indie"
+        "post-punk"
       ],
       "date": "2027-01-16",
       "venue": "Bristol Beacon",
@@ -1779,8 +1791,11 @@
         "Indie"
       ],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "art pop",
+        "disco"
+      ],
+      "genreEtAl": true
     },
     {
       "name": "Catfishing the Bottlemen",
@@ -13031,9 +13046,23 @@
     "leventdunord": [
       "folk",
       "néo-trad"
+    ],
+    "visionsofdisfigurement": [
+      "brutal death metal",
+      "death metal",
+      "slam death metal"
+    ],
+    "themilkcartonkids": [
+      "americana",
+      "folk"
+    ],
+    "getdownservices": [
+      "post-punk",
+      "art pop",
+      "disco"
     ]
   },
-  "refreshedAt": "2026-12-22T19:41:38.377554+00:00",
+  "refreshedAt": "2026-12-22T19:45:26.539346+00:00",
   "sourcesChecked": 20,
   "sourcesFailed": 3,
   "sourceErrors": [
