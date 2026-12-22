@@ -25,6 +25,7 @@ SOURCES = [
     "https://gigxchange.app/gigs/directory/bristol?page=5",
     "https://gigxchange.app/gigs/venues/bristol/exchange",
     "https://www.headfirstbristol.co.uk/gigs-and-live-music",
+    "https://bristolmusicweekly.co.uk/gigs",
     "https://www.headfirstbristol.co.uk/whats-on/exchange",
     "https://www.headfirstbristol.co.uk/whats-on/strange-brew",
     "https://www.headfirstbristol.co.uk/whats-on/the-louisiana",
@@ -164,6 +165,26 @@ def genres_from_description(description):
             found.append(genre)
     return found
 
+
+
+def bristol_music_weekly_cards(page):
+    """Extract event-specific notes from Bristol Music Weekly's gig cards."""
+    results = []
+    pattern = r"<h2\b[^>]*>(.*?)</h2>(.*?)(?=<h2\b|$)"
+    for raw_title, raw_block in re.findall(pattern, page, re.I | re.S):
+        title = html.unescape(re.sub(r"<[^>]+>", " ", raw_title))
+        title = " ".join(title.split()).strip()
+        block = re.sub(r"<(script|style)\b[^>]*>.*?</\1>", " ", raw_block, flags=re.I | re.S)
+        block = html.unescape(re.sub(r"<[^>]+>", " ", block))
+        block = " ".join(block.split())
+        if not title or "BMW NOTE" not in block:
+            continue
+        note = block.split("BMW NOTE", 1)[1]
+        note = re.split(r"(?:Read our live review|gig details|Original listing|Tickets)", note, maxsplit=1, flags=re.I)[0]
+        note = " ".join(note.split())
+        if note:
+            results.append((title, note[:2500]))
+    return results
 
 def walk_events(value):
     if isinstance(value, list):
@@ -656,10 +677,13 @@ def main():
     if not previous:
         previous = seed_events()
     discovered, checked, failed = [], 0, []
+    bmw_page = ""
     for source in SOURCES:
         try:
             page = fetch(source)
             checked += 1
+            if "bristolmusicweekly.co.uk/gigs" in source:
+                bmw_page = page
             for item in jsonld_events(page):
                 event = event_from(item, source)
                 if event:
@@ -726,6 +750,24 @@ def main():
                     combined.append(candidate)
             old["eventPages"] = combined
             old["url"] = sorted(combined, key=lambda x: PAGE_PRIORITY.get(x.get("type"), 9))[0]["url"]
+    # Enrich matching events with Bristol Music Weekly's event-specific notes.
+    if bmw_page:
+        cards = bristol_music_weekly_cards(bmw_page)
+        for event in merged.values():
+            best = max(cards, key=lambda item: SequenceMatcher(
+                None, title_key(item[0]), title_key(event.get("name", ""))
+            ).ratio(), default=None)
+            if best:
+                score = SequenceMatcher(None, title_key(best[0]), title_key(event.get("name", ""))).ratio()
+                if score >= 0.90:
+                    note = best[1]
+                    event["eventDescription"] = " ".join(filter(None, [
+                        event.get("eventDescription", ""), note
+                    ]))[:5000]
+                    event["sourceGenres"] = list(dict.fromkeys(
+                        credible_genres(event.get("sourceGenres")) + genres_from_description(note)
+                    ))
+
     # Fetch missing event-page descriptions in batches; cached descriptions are
     # retained in events.json so future refreshes continue through the backlog.
     description_queue = [
