@@ -1828,7 +1828,11 @@
           tr.append(td);
           td = document.createElement('td');
           td.className = 'genre';
-          td.textContent = e.genres.join(' · ');
+          td.textContent = e.genres.join(' · ') + (e.genreEtAl ? ' +' : '');
+          if (e.genreEtAl && Array.isArray(e.otherGenres) && e.otherGenres.length) {
+            td.title = 'Also: ' + e.otherGenres.join(', ');
+            td.setAttribute('aria-label', e.genres.join(', ') + '; also ' + e.otherGenres.join(', '));
+          }
           tr.append(td);
           td = document.createElement('td');
           td.className = 'date';
