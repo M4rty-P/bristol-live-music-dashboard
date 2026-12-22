@@ -699,7 +699,9 @@ def main():
 
     # Rebuild artist names from trustworthy performer metadata or the cleaned event title.
     # Do not reuse legacy split results: those caused solo acts to become multi-act events.
-    # Discard legacy empty lookups: they were failed/no-match results, not genre evidence.\n    artist_genres = {k: v for k, v in artist_genres.items() if v}\n    unresolved = []\n    for event in merged.values():
+    # Discard legacy empty lookups: they were failed/no-match results, not genre evidence.
+    artist_genres = {k: v for k, v in artist_genres.items() if v}
+    unresolved = []\n    for event in merged.values():
         artists = event.get("performerNames") or split_event_artists(event.get("name"))
         event["artists"] = artists
         for artist in artists:
