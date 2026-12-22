@@ -70,6 +70,11 @@ EVENT_TITLE_GENRE_HINTS = [
     (re.compile(r"\b(folk|bluegrass|singer.songwriter|americana)\b", re.I), "Folk"),
     (re.compile(r"\b(techno)\b", re.I), "Techno"),
     (re.compile(r"\b(deep house|house music|house DJ|house night)\b", re.I), "House"),
+    (re.compile(r"\b(djembe|afrobeat|afrobeat|afrobeats)\b", re.I), "World"),
+    (re.compile(r"\b(shanty|sea shanty|ceilidh)\b", re.I), "Folk"),
+    (re.compile(r"\b(nashville|country music)\b", re.I), "Country"),
+    (re.compile(r"\b(garage|breakbeat)\b", re.I), "Electronic"),
+    (re.compile(r"\b(disco)\b", re.I), "Disco"),
 ]
 
 # Genre vocabulary is applied globally to descriptions extracted from event pages.
@@ -749,7 +754,7 @@ def main():
     # Work through the backlog promptly while staying within MusicBrainz's
     # conservative request rate. Failed/no-match lookups are not cached, so
     # they can be retried after artist-name cleanup or a later source refresh.
-    for artist in unresolved[:20]:
+    for artist in unresolved[:100]:
         try:
             found_genres = musicbrainz_artist_genres(artist)
             if found_genres:
