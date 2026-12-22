@@ -755,7 +755,7 @@ def main():
     description_queue = [
         event for event in merged.values()
         if event.get("eventDescriptionVersion") != 3
-        and int(event.get("eventDescriptionAttempts", 0) or 0) < 2
+        and int(event.get("eventDescriptionAttempts", 0) or 0) < 1
         and url_host(event.get("url")) in ("headfirstbristol.co.uk", "theklabristol.co.uk",
                                            "thefleece.co.uk", "thelouisiana.net",
                                            "bristolbeacon.org", "gigantic.com", "skiddle.com")
@@ -816,7 +816,7 @@ def main():
     # Work through the backlog promptly while staying within MusicBrainz's
     # conservative request rate. Failed/no-match lookups are not cached, so
     # they can be retried after artist-name cleanup or a later source refresh.
-    for artist in unresolved[:100]:
+    for artist in unresolved[:20]:
         try:
             found_genres = musicbrainz_artist_genres(artist)
             if found_genres:
