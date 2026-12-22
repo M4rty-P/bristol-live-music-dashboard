@@ -562,11 +562,12 @@
       "status": "MISSED"
     }
   ],
-  "refreshedAt": "2026-12-22T12:10:33.939591+00:00",
-  "sourcesChecked": 8,
-  "sourcesFailed": 2,
+  "refreshedAt": "2026-12-22T15:18:06.695316+00:00",
+  "sourcesChecked": 11,
+  "sourcesFailed": 3,
   "sourceErrors": [
     "https://www.theklabristol.co.uk/live/: HTTP Error 403: Forbidden",
+    "https://www.ticketmaster.co.uk/venue/254650: HTTP Error 403: Forbidden",
     "https://thefleece.co.uk/whats-on/gigs/: HTTP Error 403: Forbidden"
   ]
 }
