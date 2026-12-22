@@ -435,6 +435,11 @@ def main():
             parts = parsed_url.path.strip("/").split("/")
             if len(parts) >= 3 and parts[0] == "whats-on":
                 event["venue"] = headfirst_venue_name(parts[1])
+                event["name"] = re.sub(r"(?:\\s+in Bristol)?\\s+Tickets?$", "", str(event.get("name") or ""), flags=re.I).strip()
+                if event["name"].casefold() in {"bristol", "bristol in bristol", "tickets"}:
+                    slug_title = re.search(r"/(?:mon|tue|wed|thu|fri|sat|sun)-\\d{1,2}-[a-z]{3}-(.+?)-\\d{5,}/?$", parsed_url.path, re.I)
+                    if slug_title:
+                        event["name"] = slug_title.group(1).replace("-", " ").title()
         key = (artist_key(event["name"]), event["date"], title_key(event["venue"]))
         similar_key = next((k for k in merged
             if k[1] == key[1] and k[2] == key[2]
