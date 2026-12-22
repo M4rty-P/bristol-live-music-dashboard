@@ -783,16 +783,19 @@ def main():
     if bmw_page:
         cards = bristol_music_weekly_cards(bmw_page)
         for event in merged.values():
-            best = max(cards, key=lambda item: SequenceMatcher(
-                None, title_key(item[0]), title_key(event.get("name", ""))
-            ).ratio(), default=None)
-            if best:
-                score = SequenceMatcher(None, title_key(best[0]), title_key(event.get("name", ""))).ratio()
-                if score >= 0.90:
-                    note = best[1]
-                    event["eventDescription"] = " ".join(filter(None, [
-                        event.get("eventDescription", ""), note
-                    ]))[:5000]
+            event_key = title_key(event.get("name", ""))
+            def card_score(item):
+                card_key = title_key(item[0])
+                ratio = SequenceMatcher(None, card_key, event_key).ratio()
+                if len(event_key) >= 5 and (event_key in card_key or card_key in event_key):
+                    ratio = max(ratio, 0.93)
+                return ratio
+            best = max(cards, key=card_score, default=None)
+            if best and card_score(best) >= 0.90:
+                note = best[1]
+                existing = event.get("eventDescription", "")
+                if note not in existing:
+                    event["eventDescription"] = " ".join(filter(None, [existing, note]))[:5000]
                     event["sourceGenres"] = list(dict.fromkeys(
                         credible_genres(event.get("sourceGenres")) + genres_from_description(note)
                     ))
