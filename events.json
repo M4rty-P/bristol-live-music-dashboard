@@ -91,23 +91,13 @@
       "name": "Dave Hause & The Mermaid + Sincere Engineer",
       "genres": [
         "Punk",
-        "Rock"
-      ],
-      "date": "2027-01-19",
-      "venue": "Thekla",
-      "tickets": "Not announced",
-      "url": "https://www.theklabristol.co.uk/gigs/dave-hause-the-mermaid-sincere-engineer/",
-      "status": ""
-    },
-    {
-      "name": "Dave Hause The Mermaid",
-      "genres": [
+        "Rock",
         "Live music"
       ],
       "date": "2027-01-19",
       "venue": "Thekla",
       "tickets": "Not announced",
-      "url": "https://www.gigantic.com/dave-hause-the-mermaid-tickets/bristol-thekla/2027-01-19-18-30",
+      "url": "https://www.theklabristol.co.uk/gigs/dave-hause-the-mermaid-sincere-engineer/",
       "status": ""
     },
     {
@@ -331,19 +321,8 @@
       ],
       "date": "2027-02-06",
       "venue": "Thekla",
-      "tickets": "Not announced",
-      "url": "https://www.theklabristol.co.uk/gigs/definitely-oasis/",
-      "status": ""
-    },
-    {
-      "name": "Definitely Oasis - Oasis Tribute - Bristol",
-      "genres": [
-        "Live music"
-      ],
-      "date": "2027-02-06",
-      "venue": "Thekla",
       "tickets": "£16.50",
-      "url": "https://www.skiddle.com/whats-on/Bristol/Thekla/Definitely-Oasis---Oasis-Tribute---Bristol/43031493/",
+      "url": "https://www.theklabristol.co.uk/gigs/definitely-oasis/",
       "status": ""
     },
     {
@@ -373,24 +352,14 @@
     {
       "name": "Do Nothing",
       "genres": [
-        "Live music"
-      ],
-      "date": "2027-02-10",
-      "venue": "Thekla",
-      "tickets": "Not announced",
-      "url": "https://www.gigantic.com/do-nothing-tickets/bristol-thekla/2027-02-10-19-00",
-      "status": ""
-    },
-    {
-      "name": "Do Nothing (+ Voka Gentle)",
-      "genres": [
+        "Live music",
         "Post-punk",
         "Indie"
       ],
       "date": "2027-02-10",
       "venue": "Thekla",
       "tickets": "Not announced",
-      "url": "https://www.theklabristol.co.uk/gigs/do-nothing/",
+      "url": "https://www.gigantic.com/do-nothing-tickets/bristol-thekla/2027-02-10-19-00",
       "status": ""
     },
     {
@@ -523,24 +492,14 @@
     {
       "name": "Bis",
       "genres": [
-        "Live music"
-      ],
-      "date": "2027-02-20",
-      "venue": "Thekla",
-      "tickets": "Not announced",
-      "url": "https://www.gigantic.com/bis-tickets/bristol-thekla/2027-02-20-19-30",
-      "status": ""
-    },
-    {
-      "name": "bis (+ Holy Youth Movement)",
-      "genres": [
+        "Live music",
         "Indie",
         "Pop"
       ],
       "date": "2027-02-20",
       "venue": "Thekla",
       "tickets": "Not announced",
-      "url": "https://www.theklabristol.co.uk/gigs/bis/",
+      "url": "https://www.gigantic.com/bis-tickets/bristol-thekla/2027-02-20-19-30",
       "status": ""
     },
     {
@@ -695,17 +654,6 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/twinnie-tickets/bristol-thekla/2027-03-06-18-30",
-      "status": ""
-    },
-    {
-      "name": "Last few tickets",
-      "genres": [
-        "Live music"
-      ],
-      "date": "2027-03-07",
-      "venue": "The Fleece",
-      "tickets": "Not announced",
-      "url": "https://www.gigantic.com/steve-n-seagulls-tickets/bristol-the-fleece/2027-03-07-19-00",
       "status": ""
     },
     {
@@ -1880,10 +1828,11 @@
       "status": ""
     }
   ],
-  "refreshedAt": "2026-12-22T18:12:32.412274+00:00",
-  "sourcesChecked": 15,
-  "sourcesFailed": 3,
+  "refreshedAt": "2026-12-22T18:14:17.798888+00:00",
+  "sourcesChecked": 14,
+  "sourcesFailed": 4,
   "sourceErrors": [
+    "https://gigxchange.app/gigs/directory/bristol?page=2: HTTP Error 503: Service Unavailable",
     "https://www.theklabristol.co.uk/live/: HTTP Error 403: Forbidden",
     "https://www.ticketmaster.co.uk/venue/254650: HTTP Error 403: Forbidden",
     "https://thefleece.co.uk/whats-on/gigs/: HTTP Error 403: Forbidden"
