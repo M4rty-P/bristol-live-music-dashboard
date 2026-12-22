@@ -1609,8 +1609,10 @@
         [...String(e.tickets || '').matchAll(/£\s*([\d,]+(?:\.\d{1,2})?)/g)]
           .map(match => Number(match[1].replace(/,/g, '')))
           .filter(Number.isFinite);
-      const formatPrice = value =>
-        '£' + Number(value).toLocaleString('en-GB', { maximumFractionDigits: 2 });
+      const formatPrice = value => {
+        const amount = Number(value);
+        return '£' + (Number.isInteger(amount) ? amount.toFixed(0) : amount.toFixed(2));
+      };
       let priceBoundsInitialized = false;
       function updatePriceBounds() {
         const prices = data.flatMap(eventPrices).sort((a, b) => a - b);
