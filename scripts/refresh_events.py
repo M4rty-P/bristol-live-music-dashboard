@@ -474,11 +474,15 @@ def artist_key(value):
     return re.sub(r"[^a-z0-9]", "", value)
 
 def split_event_artists(title):
-    """Split common multi-act title formats without over-splitting ordinary names."""
+    """Extract likely act names only where the title clearly identifies a line-up."""
     value = " ".join(str(title or "").split())
-    parts = re.split(r"\s+(?:\+|&|/|with|w/)\s+", value, flags=re.I)
+    value = re.sub(r"\s+in Bristol\s*$", "", value, flags=re.I)
+    value = re.sub(r"\s+(?:tickets?|live)\s*$", "", value, flags=re.I)
+    value = re.sub(r"^(?:live presents?:?\s*|presenting:?\s*)", "", value, flags=re.I)
+    # Only explicit billing separators count as evidence of multiple acts.
+    parts = re.split(r"\s+(?:\+|/|with|w/|b2b|vs\.?|versus)\s+", value, flags=re.I)
     if len(parts) == 1:
-        parts = re.split(r"\s+present(?:s|ing)\s+", value, maxsplit=1, flags=re.I)
+        parts = re.split(r"\s+&\s+", value)
     return [x.strip(" -–—") for x in parts if x.strip(" -–—")]
 
 
@@ -606,12 +610,16 @@ def main():
             key = mb_key(artist)
             if key and key not in artist_genres and artist not in unresolved:
                 unresolved.append(artist)
-    for artist in unresolved[:20]:
+    # Work through the backlog promptly while staying within MusicBrainz's
+    # conservative request rate. Failed/no-match lookups are not cached, so
+    # they can be retried after artist-name cleanup or a later source refresh.
+    for artist in unresolved[:100]:
         try:
-            artist_genres[mb_key(artist)] = musicbrainz_artist_genres(artist)
+            found_genres = musicbrainz_artist_genres(artist)
+            if found_genres:
+                artist_genres[mb_key(artist)] = found_genres
         except Exception as exc:
             print(f"MusicBrainz lookup skipped for {artist!r}: {exc}")
-            artist_genres[mb_key(artist)] = []
         time.sleep(1.1)
 
     for event in merged.values():
