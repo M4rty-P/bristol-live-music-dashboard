@@ -331,7 +331,7 @@ def canonical_venue(value):
         "theprospectbuilding": "The Prospect Building",
         "thelantern": "The Lantern Hall",
         "thelanternhall": "The Lantern Hall",
-        "thecro ft": "The Croft",
+        "thecroft": "The Croft",
     }
     return aliases.get(key, venue)
 
@@ -340,7 +340,7 @@ def title_key(value):
 
 def artist_key(value):
     value = str(value or "").casefold()
-    value = re.sub(r"\\b(live|in|bristol|tickets?|tour|legacy)\\b", " ", value)
+    value = re.sub(r"\b(live|in|bristol|tickets?|tour|legacy)\b", " ", value)
     return re.sub(r"[^a-z0-9]", "", value)
 
 def main():
