@@ -35,12 +35,16 @@ jobs:
             echo "No event database changes."
             exit 0
           fi
+          if [ -z "$(git status --porcelain -- events.json)" ]; then
+          echo "No event database changes."
+          exit 0
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add events.json
           git commit -m "Refresh Bristol live music event database"
-          git pull --rebase origin main
-          git push
+          git pull --rebase --autostash origin main
+          git push origin main
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload refreshed dashboard
