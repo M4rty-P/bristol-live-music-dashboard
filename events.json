@@ -1,7 +1,7 @@
 {
   "events": [
     {
-      "name": "Point Zero in Bristol",
+      "name": "Point Zero",
       "genres": [
         "Uncategorised"
       ],
@@ -25,7 +25,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Eliza & the Pinstripes in Bristol",
+      "name": "Eliza & the Pinstripes",
       "genres": [
         "Uncategorised"
       ],
@@ -49,7 +49,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Marcus James in Bristol",
+      "name": "Marcus James",
       "genres": [
         "Electronic"
       ],
@@ -67,7 +67,9 @@
       "artists": [
         "Marcus James"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Electronic"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Alternative electronic",
@@ -76,9 +78,9 @@
       "genreEtAl": true
     },
     {
-      "name": "Punk Rock Stars in Their Eyes in Bristol",
+      "name": "Punk Rock Stars in Their Eyes",
       "genres": [
-        "Uncategorised"
+        "Punk"
       ],
       "date": "2026-12-23",
       "venue": "Exchange",
@@ -125,7 +127,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Xmas Gooch DJ Night - Rubba in Bristol",
+      "name": "Xmas Gooch DJ Night - Rubba",
       "genres": [
         "Uncategorised"
       ],
@@ -149,7 +151,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Xmas Gooch DJ Night - Paulo Fernandez in Bristol",
+      "name": "Xmas Gooch DJ Night - Paulo Fernandez",
       "genres": [
         "Uncategorised"
       ],
@@ -173,7 +175,7 @@
       "genreEtAl": false
     },
     {
-      "name": "New Year's Eve Blowout in Bristol",
+      "name": "New Year's Eve Blowout",
       "genres": [
         "Uncategorised"
       ],
@@ -222,7 +224,7 @@
       "genreEtAl": false
     },
     {
-      "name": "NYE @ THE CANTEEN - DJ HIPHOPPAPOTAMUS TAKEOVER in Bristol",
+      "name": "NYE @ THE CANTEEN - DJ HIPHOPPAPOTAMUS TAKEOVER",
       "genres": [
         "Uncategorised"
       ],
@@ -270,7 +272,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Breakfast Presents NYE At The Louis at The Louisiana",
+      "name": "Breakfast Presents NYE At The Louis",
       "genres": [
         "Uncategorised"
       ],
@@ -294,7 +296,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Breakfast Presents NYE At The Louis in Bristol",
+      "name": "Breakfast Presents NYE At The Louis at The Louisiana",
       "genres": [
         "Uncategorised"
       ],
@@ -342,7 +344,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Boogability - DJ night til 2am in Bristol",
+      "name": "Boogability - DJ night til 2am",
       "genres": [
         "Uncategorised"
       ],
@@ -390,7 +392,7 @@
       "genreEtAl": false
     },
     {
-      "name": "New year Open Mic in Bristol",
+      "name": "New year Open Mic",
       "genres": [
         "Uncategorised"
       ],
@@ -414,7 +416,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Metalheads Against Domestic Violence in Bristol",
+      "name": "Metalheads Against Domestic Violence",
       "genres": [
         "Uncategorised"
       ],
@@ -488,7 +490,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Singer/Songwriter Sessions in Bristol",
+      "name": "The Singer/Songwriter Sessions",
       "genres": [
         "Uncategorised"
       ],
@@ -512,7 +514,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Roots, Reggae and Dub Jam in Bristol",
+      "name": "Roots, Reggae and Dub Jam",
       "genres": [
         "Uncategorised"
       ],
@@ -536,7 +538,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Black Math in Bristol",
+      "name": "Black Math",
       "genres": [
         "Uncategorised"
       ],
@@ -560,7 +562,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Claudine + In Silver + Scarlet Reading in Bristol",
+      "name": "Claudine + In Silver + Scarlet Reading",
       "genres": [
         "Various"
       ],
@@ -586,7 +588,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Canteen Salsa Social in Bristol",
+      "name": "The Canteen Salsa Social",
       "genres": [
         "Uncategorised"
       ],
@@ -610,7 +612,7 @@
       "genreEtAl": false
     },
     {
-      "name": "TRAITORS + BLUE TOUCH PAPER + ALPINE in Bristol",
+      "name": "TRAITORS + BLUE TOUCH PAPER + ALPINE",
       "genres": [
         "deathcore"
       ],
@@ -638,7 +640,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Rebecca Spooner in Bristol",
+      "name": "Rebecca Spooner",
       "genres": [
         "Uncategorised"
       ],
@@ -662,7 +664,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Vinnie Caruana / Matt Embree in Bristol",
+      "name": "Vinnie Caruana / Matt Embree",
       "genres": [
         "Various"
       ],
@@ -687,7 +689,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Cypher Space in Bristol",
+      "name": "Cypher Space",
       "genres": [
         "Uncategorised"
       ],
@@ -711,7 +713,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Gnatcatcher | Defender | Candar in Bristol",
+      "name": "Gnatcatcher | Defender | Candar",
       "genres": [
         "Various"
       ],
@@ -737,7 +739,7 @@
       "genreEtAl": false
     },
     {
-      "name": "CIARS in Bristol",
+      "name": "CIARS",
       "genres": [
         "Uncategorised"
       ],
@@ -761,7 +763,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Problem Souls in Bristol",
+      "name": "The Problem Souls",
       "genres": [
         "Uncategorised"
       ],
@@ -785,7 +787,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Every Day + DJ Mook til late in Bristol",
+      "name": "Every Day + DJ Mook til late",
       "genres": [
         "Various"
       ],
@@ -834,7 +836,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Flo Breeze in Bristol",
+      "name": "Flo Breeze",
       "genres": [
         "Uncategorised"
       ],
@@ -858,7 +860,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Hot Chip in Bristol",
+      "name": "Hot Chip",
       "genres": [
         "Uncategorised"
       ],
@@ -882,7 +884,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Dusk Art Rhythm Quartet + DJ Rubba til late in Bristol",
+      "name": "Dusk Art Rhythm Quartet + DJ Rubba til late",
       "genres": [
         "Various"
       ],
@@ -907,7 +909,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Cool Hair Cuts for Boys in Bristol",
+      "name": "Cool Hair Cuts for Boys",
       "genres": [
         "Uncategorised"
       ],
@@ -989,7 +991,7 @@
       "genreEtAl": false
     },
     {
-      "name": "James Walsh in Bristol",
+      "name": "James Walsh",
       "genres": [
         "Uncategorised"
       ],
@@ -1013,7 +1015,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Visions Of Disfigurement in Bristol",
+      "name": "Visions Of Disfigurement",
       "genres": [
         "Uncategorised"
       ],
@@ -1037,7 +1039,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Sunday Sessions w/ DJ Jai in Bristol",
+      "name": "Sunday Sessions w/ DJ Jai",
       "genres": [
         "Various"
       ],
@@ -1062,7 +1064,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Punks for Malawi in Bristol",
+      "name": "Punks for Malawi",
       "genres": [
         "Uncategorised"
       ],
@@ -1086,7 +1088,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Cwtch in Bristol",
+      "name": "The Cwtch",
       "genres": [
         "Uncategorised"
       ],
@@ -1110,7 +1112,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Shanty-Oke in Bristol",
+      "name": "Shanty-Oke",
       "genres": [
         "Uncategorised"
       ],
@@ -1162,7 +1164,7 @@
       "genreEtAl": false
     },
     {
-      "name": "5AM FIRE ALARM in Bristol",
+      "name": "5AM FIRE ALARM",
       "genres": [
         "Uncategorised"
       ],
@@ -1186,7 +1188,7 @@
       "genreEtAl": false
     },
     {
-      "name": "JGrrey in Bristol",
+      "name": "JGrrey",
       "genres": [
         "Uncategorised"
       ],
@@ -1210,7 +1212,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Canteen Jazz Session in Bristol",
+      "name": "The Canteen Jazz Session",
       "genres": [
         "Uncategorised"
       ],
@@ -1234,7 +1236,7 @@
       "genreEtAl": false
     },
     {
-      "name": "BLUE TOUCH PAPER HEADLINE in Bristol",
+      "name": "BLUE TOUCH PAPER HEADLINE",
       "genres": [
         "Uncategorised"
       ],
@@ -1258,7 +1260,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Racehorse in Bristol",
+      "name": "Racehorse",
       "genres": [
         "Uncategorised"
       ],
@@ -1282,7 +1284,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Barrel House Vipers in Bristol",
+      "name": "Barrel House Vipers",
       "genres": [
         "Uncategorised"
       ],
@@ -1330,7 +1332,7 @@
       "genreEtAl": false
     },
     {
-      "name": "EFFECTIVES + BELISHAS + LAYLA LUV in Bristol",
+      "name": "EFFECTIVES + BELISHAS + LAYLA LUV",
       "genres": [
         "Various"
       ],
@@ -1382,7 +1384,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Free Life District in Bristol",
+      "name": "Free Life District",
       "genres": [
         "Uncategorised"
       ],
@@ -1406,7 +1408,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Hit Like A Girl in Bristol",
+      "name": "Hit Like A Girl",
       "genres": [
         "Uncategorised"
       ],
@@ -1430,7 +1432,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Will Edmunds Trio in Bristol",
+      "name": "Will Edmunds Trio",
       "genres": [
         "Uncategorised"
       ],
@@ -1454,7 +1456,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Lokkhi Terra meets Dele Sosimi at The Jam Jar",
+      "name": "Lokkhi Terra meets Dele Sosimi",
       "genres": [
         "Uncategorised"
       ],
@@ -1478,7 +1480,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Lokkhi Terra meets Dele Sosimi in Bristol",
+      "name": "Lokkhi Terra meets Dele Sosimi at The Jam Jar",
       "genres": [
         "Uncategorised"
       ],
@@ -1526,7 +1528,7 @@
       "genreEtAl": false
     },
     {
-      "name": "SESHODEN + GREY FLX in Bristol",
+      "name": "SESHODEN + GREY FLX",
       "genres": [
         "Various"
       ],
@@ -1577,7 +1579,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Bristol Urban Wassail feat. Skimmity Hitchers + Guests in Bristol",
+      "name": "Bristol Urban Wassail feat. Skimmity Hitchers + Guests",
       "genres": [
         "Various"
       ],
@@ -1602,7 +1604,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Carniepunks in Bristol",
+      "name": "Carniepunks",
       "genres": [
         "Uncategorised"
       ],
@@ -1626,7 +1628,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Schwet with Tia Rosa, Suzanne Landier & Foot Foot in Bristol",
+      "name": "Schwet with Tia Rosa, Suzanne Landier & Foot Foot",
       "genres": [
         "Various"
       ],
@@ -1676,7 +1678,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Poor Old Dogs + DJ Isabella til late in Bristol",
+      "name": "Poor Old Dogs + DJ Isabella til late",
       "genres": [
         "Various"
       ],
@@ -1781,7 +1783,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Catfishing the Bottlemen in Bristol",
+      "name": "Catfishing the Bottlemen",
       "genres": [
         "Uncategorised"
       ],
@@ -1805,7 +1807,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Pilot Scheme album launch + Aether Valentine & The One Time Séance Band in Bristol",
+      "name": "Pilot Scheme album launch + Aether Valentine & The One Time Séance Band",
       "genres": [
         "Various"
       ],
@@ -1830,7 +1832,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Port-O-Ska + DJ Alchemyth til late in Bristol",
+      "name": "Port-O-Ska + DJ Alchemyth til late",
       "genres": [
         "Various"
       ],
@@ -1879,7 +1881,7 @@
       "genreEtAl": false
     },
     {
-      "name": "EP Launch in Bristol",
+      "name": "EP Launch",
       "genres": [
         "Uncategorised"
       ],
@@ -1903,7 +1905,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Amalfi in Bristol",
+      "name": "Amalfi",
       "genres": [
         "Uncategorised"
       ],
@@ -1927,7 +1929,7 @@
       "genreEtAl": false
     },
     {
-      "name": "JUNIOR + Guests in Bristol",
+      "name": "JUNIOR + Guests",
       "genres": [
         "Various"
       ],
@@ -1952,7 +1954,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Soufian Saihi + Ricardo de Noronha in Bristol",
+      "name": "Soufian Saihi + Ricardo de Noronha",
       "genres": [
         "Various"
       ],
@@ -1977,7 +1979,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Sunday Sessions w/ Jeeves Biscotti in Bristol",
+      "name": "Sunday Sessions w/ Jeeves Biscotti",
       "genres": [
         "Various"
       ],
@@ -2002,7 +2004,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Caleb Caudle in Bristol",
+      "name": "Caleb Caudle",
       "genres": [
         "Uncategorised"
       ],
@@ -2026,7 +2028,7 @@
       "genreEtAl": false
     },
     {
-      "name": "DOOM OVER BRISTOL in Bristol",
+      "name": "DOOM OVER BRISTOL",
       "genres": [
         "Uncategorised"
       ],
@@ -2050,7 +2052,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Old-Time Session w/ Michael Warburton in Bristol",
+      "name": "Old-Time Session w/ Michael Warburton",
       "genres": [
         "Various"
       ],
@@ -2131,7 +2133,7 @@
       "genreEtAl": true
     },
     {
-      "name": "Beatallica in Bristol",
+      "name": "Beatallica",
       "genres": [
         "Uncategorised"
       ],
@@ -2155,7 +2157,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Kin Club in Bristol",
+      "name": "Kin Club",
       "genres": [
         "Uncategorised"
       ],
@@ -2207,7 +2209,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Mario Bakuna Band perform Getz / Gilberto in Bristol",
+      "name": "Mario Bakuna Band perform Getz / Gilberto",
       "genres": [
         "Various"
       ],
@@ -2232,7 +2234,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Silhouette + supports in Bristol",
+      "name": "Silhouette + supports",
       "genres": [
         "Various"
       ],
@@ -2288,7 +2290,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Postman in Bristol",
+      "name": "Postman",
       "genres": [
         "Uncategorised"
       ],
@@ -2312,7 +2314,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Stan Elliott in Bristol",
+      "name": "Stan Elliott",
       "genres": [
         "Uncategorised"
       ],
@@ -2360,7 +2362,7 @@
       "genreEtAl": false
     },
     {
-      "name": "PROMPTER in Bristol",
+      "name": "PROMPTER",
       "genres": [
         "Uncategorised"
       ],
@@ -2384,7 +2386,7 @@
       "genreEtAl": false
     },
     {
-      "name": "RUSH Night 01 - Leo Hall & The Red Aces + SUPPORT in Bristol",
+      "name": "RUSH Night 01 - Leo Hall & The Red Aces + SUPPORT",
       "genres": [
         "Various"
       ],
@@ -2409,7 +2411,7 @@
       "genreEtAl": false
     },
     {
-      "name": "dBs in Bristol",
+      "name": "dBs",
       "genres": [
         "Uncategorised"
       ],
@@ -2433,7 +2435,7 @@
       "genreEtAl": false
     },
     {
-      "name": "DUMMY + COLD LIGHT + STOOP in Bristol",
+      "name": "DUMMY + COLD LIGHT + STOOP",
       "genres": [
         "Various"
       ],
@@ -2459,7 +2461,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Dirty Weather Blues Revue in Bristol",
+      "name": "Dirty Weather Blues Revue",
       "genres": [
         "Uncategorised"
       ],
@@ -2537,7 +2539,7 @@
       "genreEtAl": false
     },
     {
-      "name": "MASH ☻ Leo Alys + Marta-Liisa + Seb Waters in Bristol",
+      "name": "MASH ☻ Leo Alys + Marta-Liisa + Seb Waters",
       "genres": [
         "Various"
       ],
@@ -2615,7 +2617,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Hucklebuck + DJ Kameleon in Bristol",
+      "name": "The Hucklebuck + DJ Kameleon",
       "genres": [
         "Various"
       ],
@@ -2664,7 +2666,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Da Fuchaman and His Fire Blaze Band in Bristol",
+      "name": "Da Fuchaman and His Fire Blaze Band",
       "genres": [
         "Uncategorised"
       ],
@@ -2718,7 +2720,7 @@
       "genreEtAl": false
     },
     {
-      "name": "A Nashville Country Experience in Bristol",
+      "name": "A Nashville Country Experience",
       "genres": [
         "Uncategorised"
       ],
@@ -2742,7 +2744,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Crows-An-Wra in Bristol",
+      "name": "Crows-An-Wra",
       "genres": [
         "Uncategorised"
       ],
@@ -2759,6 +2761,30 @@
       ],
       "artists": [
         "Crows-An-Wra"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
+    },
+    {
+      "name": "GIMIC // MOULD // Resurrection Men",
+      "genres": [
+        "Uncategorised"
+      ],
+      "date": "2027-01-23",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-23-jan-gimic-mould-resurrection-men-165576",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-23-jan-gimic-mould-resurrection-men-165576",
+          "type": "listing"
+        }
+      ],
+      "artists": [
+        "GIMIC // MOULD // Resurrection Men"
       ],
       "sourceGenres": [],
       "performerNames": [],
@@ -2783,30 +2809,6 @@
       ],
       "artists": [
         "GIMIC // MOULD // Resurrection Men at Strange Brew"
-      ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
-    },
-    {
-      "name": "GIMIC // MOULD // Resurrection Men in Bristol",
-      "genres": [
-        "Uncategorised"
-      ],
-      "date": "2027-01-23",
-      "venue": "Strange Brew",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-23-jan-gimic-mould-resurrection-men-165576",
-      "status": "",
-      "eventPages": [
-        {
-          "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-23-jan-gimic-mould-resurrection-men-165576",
-          "type": "listing"
-        }
-      ],
-      "artists": [
-        "GIMIC // MOULD // Resurrection Men"
       ],
       "sourceGenres": [],
       "performerNames": [],
@@ -2839,7 +2841,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Stone Cold Hustle + VooKoo DJs til late in Bristol",
+      "name": "Stone Cold Hustle + VooKoo DJs til late",
       "genres": [
         "Various"
       ],
@@ -2857,6 +2859,30 @@
       "artists": [
         "Stone Cold Hustle",
         "VooKoo DJs til late"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
+    },
+    {
+      "name": "Afla Sackey & Afrik Bawantu",
+      "genres": [
+        "Uncategorised"
+      ],
+      "date": "2027-01-23",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-23-jan-afla-sackey-afrik-bawantu-166585",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-23-jan-afla-sackey-afrik-bawantu-166585",
+          "type": "listing"
+        }
+      ],
+      "artists": [
+        "Afla Sackey & Afrik Bawantu"
       ],
       "sourceGenres": [],
       "performerNames": [],
@@ -2888,31 +2914,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Afla Sackey & Afrik Bawantu in Bristol",
-      "genres": [
-        "Uncategorised"
-      ],
-      "date": "2027-01-23",
-      "venue": "The Jam Jar",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-23-jan-afla-sackey-afrik-bawantu-166585",
-      "status": "",
-      "eventPages": [
-        {
-          "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-23-jan-afla-sackey-afrik-bawantu-166585",
-          "type": "listing"
-        }
-      ],
-      "artists": [
-        "Afla Sackey & Afrik Bawantu"
-      ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
-    },
-    {
-      "name": "Sunken Smile + Support in Bristol",
+      "name": "Sunken Smile + Support",
       "genres": [
         "Various"
       ],
@@ -2937,7 +2939,7 @@
       "genreEtAl": false
     },
     {
-      "name": "RAHUL SUNTAH: Piano Fantasia Live in Bristol",
+      "name": "RAHUL SUNTAH: Piano Fantasia Live",
       "genres": [
         "Uncategorised"
       ],
@@ -2967,7 +2969,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Chrom in Bristol",
+      "name": "Chrom",
       "genres": [
         "Uncategorised"
       ],
@@ -2991,7 +2993,7 @@
       "genreEtAl": false
     },
     {
-      "name": "City Lake in Bristol",
+      "name": "City Lake",
       "genres": [
         "Uncategorised"
       ],
@@ -3015,7 +3017,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Ambient Transmissions in Bristol",
+      "name": "Ambient Transmissions",
       "genres": [
         "Uncategorised"
       ],
@@ -3039,7 +3041,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Swamp Puppies in Bristol",
+      "name": "Swamp Puppies",
       "genres": [
         "Uncategorised"
       ],
@@ -3089,7 +3091,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Blowin' a Hooley BURNS NIGHT CEILIDH with Fitty Gomash in Bristol",
+      "name": "Blowin' a Hooley BURNS NIGHT CEILIDH with Fitty Gomash",
       "genres": [
         "Various"
       ],
@@ -3114,7 +3116,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Blowin' a Hooley family BURNS ceilidh in Bristol",
+      "name": "Blowin' a Hooley family BURNS ceilidh",
       "genres": [
         "Uncategorised"
       ],
@@ -3165,7 +3167,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Slap Rash in Bristol",
+      "name": "Slap Rash",
       "genres": [
         "Uncategorised"
       ],
@@ -3243,7 +3245,7 @@
       "genreEtAl": false
     },
     {
-      "name": "OK Ewan in Bristol",
+      "name": "OK Ewan",
       "genres": [
         "Uncategorised"
       ],
@@ -3267,7 +3269,7 @@
       "genreEtAl": false
     },
     {
-      "name": "TamoJunto - brand new Samba de Roda band in Bristol",
+      "name": "TamoJunto - brand new Samba de Roda band",
       "genres": [
         "Uncategorised"
       ],
@@ -3321,7 +3323,7 @@
       "genreEtAl": false
     },
     {
-      "name": "CEEBO in Bristol",
+      "name": "CEEBO",
       "genres": [
         "Uncategorised"
       ],
@@ -3345,7 +3347,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Tummyache in Bristol",
+      "name": "Tummyache",
       "genres": [
         "Uncategorised"
       ],
@@ -3369,7 +3371,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Jean Carn – Free Love: 50 Years of Soul + special guests in Bristol",
+      "name": "Jean Carn – Free Love: 50 Years of Soul + special guests",
       "genres": [
         "Various"
       ],
@@ -3394,7 +3396,7 @@
       "genreEtAl": false
     },
     {
-      "name": "JP & Capitol Swing in Bristol",
+      "name": "JP & Capitol Swing",
       "genres": [
         "Uncategorised"
       ],
@@ -3411,6 +3413,30 @@
       ],
       "artists": [
         "JP & Capitol Swing"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
+    },
+    {
+      "name": "Mama’s Broke",
+      "genres": [
+        "Uncategorised"
+      ],
+      "date": "2027-01-27",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-27-jan-mama-s-broke-158361",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-27-jan-mama-s-broke-158361",
+          "type": "listing"
+        }
+      ],
+      "artists": [
+        "Mama’s Broke"
       ],
       "sourceGenres": [],
       "performerNames": [],
@@ -3442,31 +3468,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Mama’s Broke in Bristol",
-      "genres": [
-        "Uncategorised"
-      ],
-      "date": "2027-01-27",
-      "venue": "The Jam Jar",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-27-jan-mama-s-broke-158361",
-      "status": "",
-      "eventPages": [
-        {
-          "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-27-jan-mama-s-broke-158361",
-          "type": "listing"
-        }
-      ],
-      "artists": [
-        "Mama’s Broke"
-      ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
-    },
-    {
-      "name": "BIG ASS TRUCK I.E in Bristol",
+      "name": "BIG ASS TRUCK I.E",
       "genres": [
         "Uncategorised"
       ],
@@ -3490,7 +3492,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Bruno and The Outrageous Methods of Presentation in Bristol",
+      "name": "Bruno and The Outrageous Methods of Presentation",
       "genres": [
         "Uncategorised"
       ],
@@ -3514,7 +3516,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Fireworks play 'Gospel' + Beauty School in Bristol",
+      "name": "Fireworks play 'Gospel' + Beauty School",
       "genres": [
         "Various"
       ],
@@ -3539,7 +3541,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Jazz Funk Soul Society X Merchant in Bristol",
+      "name": "Jazz Funk Soul Society X Merchant",
       "genres": [
         "Uncategorised"
       ],
@@ -3556,6 +3558,30 @@
       ],
       "artists": [
         "Jazz Funk Soul Society X Merchant"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
+    },
+    {
+      "name": "Ko Shin Moon",
+      "genres": [
+        "Uncategorised"
+      ],
+      "date": "2027-01-28",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-28-jan-the-jam-jar-presents-ko-shin-moon-167958",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-28-jan-the-jam-jar-presents-ko-shin-moon-167958",
+          "type": "listing"
+        }
+      ],
+      "artists": [
+        "Ko Shin Moon"
       ],
       "sourceGenres": [],
       "performerNames": [],
@@ -3587,31 +3613,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Ko Shin Moon in Bristol",
-      "genres": [
-        "Uncategorised"
-      ],
-      "date": "2027-01-28",
-      "venue": "The Jam Jar",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-28-jan-the-jam-jar-presents-ko-shin-moon-167958",
-      "status": "",
-      "eventPages": [
-        {
-          "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-28-jan-the-jam-jar-presents-ko-shin-moon-167958",
-          "type": "listing"
-        }
-      ],
-      "artists": [
-        "Ko Shin Moon"
-      ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
-    },
-    {
-      "name": "Keywest in Bristol",
+      "name": "Keywest",
       "genres": [
         "Uncategorised"
       ],
@@ -3635,7 +3637,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Deer Tick + special guests in Bristol",
+      "name": "Deer Tick + special guests",
       "genres": [
         "Various"
       ],
@@ -3708,7 +3710,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Shingalings + DJ Paulo Fernandez til late in Bristol",
+      "name": "The Shingalings + DJ Paulo Fernandez til late",
       "genres": [
         "Various"
       ],
@@ -3733,7 +3735,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Brama in Bristol",
+      "name": "Brama",
       "genres": [
         "Uncategorised"
       ],
@@ -3807,7 +3809,7 @@
       "genreEtAl": false
     },
     {
-      "name": "A Tribute to The Strokes in Bristol",
+      "name": "A Tribute to The Strokes",
       "genres": [
         "Uncategorised"
       ],
@@ -3831,7 +3833,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Connor's 30th Birthday Fun Time in Bristol",
+      "name": "Connor's 30th Birthday Fun Time",
       "genres": [
         "Uncategorised"
       ],
@@ -3880,7 +3882,7 @@
       "genreEtAl": false
     },
     {
-      "name": "SHING02 + special guests in Bristol",
+      "name": "SHING02 + special guests",
       "genres": [
         "Various"
       ],
@@ -3905,7 +3907,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Zu Zu Men + DJ Tom Riley til late in Bristol",
+      "name": "The Zu Zu Men + DJ Tom Riley til late",
       "genres": [
         "Various"
       ],
@@ -3930,7 +3932,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Middle Twenty in Bristol",
+      "name": "The Middle Twenty",
       "genres": [
         "Uncategorised"
       ],
@@ -4014,7 +4016,7 @@
       "genreEtAl": false
     },
     {
-      "name": "1000 Rabbits for Missing Link in Bristol",
+      "name": "1000 Rabbits for Missing Link",
       "genres": [
         "Uncategorised"
       ],
@@ -4038,7 +4040,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Adfeilion in Bristol",
+      "name": "Adfeilion",
       "genres": [
         "Uncategorised"
       ],
@@ -4062,7 +4064,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Mean Ghouls in Bristol",
+      "name": "Mean Ghouls",
       "genres": [
         "Uncategorised"
       ],
@@ -4086,7 +4088,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Riskee & The Ridicule in Bristol",
+      "name": "Riskee & The Ridicule",
       "genres": [
         "Uncategorised"
       ],
@@ -4110,7 +4112,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Nurse / Spike / Ubiquitous Meh / & The New Dark Age in Bristol",
+      "name": "Nurse / Spike / Ubiquitous Meh / & The New Dark Age",
       "genres": [
         "Various"
       ],
@@ -4137,7 +4139,7 @@
       "genreEtAl": false
     },
     {
-      "name": "LYLE in Bristol",
+      "name": "LYLE",
       "genres": [
         "Uncategorised"
       ],
@@ -4187,7 +4189,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Head Cloud in Bristol",
+      "name": "Head Cloud",
       "genres": [
         "Uncategorised"
       ],
@@ -4211,7 +4213,7 @@
       "genreEtAl": false
     },
     {
-      "name": "M2TM Heat 1 in Bristol",
+      "name": "M2TM Heat 1",
       "genres": [
         "Uncategorised"
       ],
@@ -4263,7 +4265,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Last Days of Sanity in Bristol",
+      "name": "Last Days of Sanity",
       "genres": [
         "Uncategorised"
       ],
@@ -4287,7 +4289,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Cikho in Bristol",
+      "name": "Cikho",
       "genres": [
         "Uncategorised"
       ],
@@ -4311,7 +4313,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Katie Gregson-MacLeod in Bristol",
+      "name": "Katie Gregson-MacLeod",
       "genres": [
         "Uncategorised"
       ],
@@ -4335,7 +4337,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Tommy Lefroy + TROUT in Bristol",
+      "name": "Tommy Lefroy + TROUT",
       "genres": [
         "Various"
       ],
@@ -4390,7 +4392,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Prince Daddy & The Hyena in Bristol",
+      "name": "Prince Daddy & The Hyena",
       "genres": [
         "Uncategorised"
       ],
@@ -4438,7 +4440,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Chúpame El Dedo at The Jam Jar",
+      "name": "Chúpame El Dedo",
       "genres": [
         "Uncategorised"
       ],
@@ -4462,7 +4464,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Chúpame El Dedo in Bristol",
+      "name": "Chúpame El Dedo at The Jam Jar",
       "genres": [
         "Uncategorised"
       ],
@@ -4516,7 +4518,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Ex-Presidents play Nirvana Unplugged + Nevermind in Bristol",
+      "name": "Ex-Presidents play Nirvana Unplugged + Nevermind",
       "genres": [
         "Various"
       ],
@@ -4541,7 +4543,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Trivax in Bristol",
+      "name": "Trivax",
       "genres": [
         "Uncategorised"
       ],
@@ -4597,7 +4599,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Sambroso Allstars present The Buena Vista in Bristol",
+      "name": "Sambroso Allstars present The Buena Vista",
       "genres": [
         "Uncategorised"
       ],
@@ -4646,7 +4648,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Curbside Lambsear in Bristol",
+      "name": "Curbside Lambsear",
       "genres": [
         "Uncategorised"
       ],
@@ -4700,7 +4702,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Hey Pixies in Bristol",
+      "name": "Hey Pixies",
       "genres": [
         "Uncategorised"
       ],
@@ -4788,7 +4790,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Moscow Death Brigade in Bristol",
+      "name": "Moscow Death Brigade",
       "genres": [
         "Uncategorised"
       ],
@@ -4812,7 +4814,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Torus in Bristol",
+      "name": "Torus",
       "genres": [
         "Uncategorised"
       ],
@@ -4836,7 +4838,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Church Andrews & Matt Davies, Tara Cunningham and Norman Church in Bristol",
+      "name": "Church Andrews & Matt Davies, Tara Cunningham and Norman Church",
       "genres": [
         "Uncategorised"
       ],
@@ -4860,7 +4862,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Champion Trees in Bristol",
+      "name": "Champion Trees",
       "genres": [
         "Uncategorised"
       ],
@@ -4914,7 +4916,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Only Up in Bristol",
+      "name": "Only Up",
       "genres": [
         "Uncategorised"
       ],
@@ -4938,7 +4940,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Calling All Captains in Bristol",
+      "name": "Calling All Captains",
       "genres": [
         "Uncategorised"
       ],
@@ -4962,7 +4964,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Soak + Support TBC in Bristol",
+      "name": "Soak + Support TBC",
       "genres": [
         "Various"
       ],
@@ -4987,7 +4989,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Karate Boogaloo in Bristol",
+      "name": "Karate Boogaloo",
       "genres": [
         "Uncategorised"
       ],
@@ -5011,7 +5013,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Mothermary in Bristol",
+      "name": "Mothermary",
       "genres": [
         "Uncategorised"
       ],
@@ -5035,7 +5037,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Magic Pony Productions, Elizabeth Davis & more in Bristol",
+      "name": "Magic Pony Productions, Elizabeth Davis & more",
       "genres": [
         "Uncategorised"
       ],
@@ -5059,7 +5061,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Line Dancing in Bristol",
+      "name": "Line Dancing",
       "genres": [
         "Uncategorised"
       ],
@@ -5107,7 +5109,7 @@
       "genreEtAl": false
     },
     {
-      "name": "True Mountain Laurel + Support TBC in Bristol",
+      "name": "True Mountain Laurel + Support TBC",
       "genres": [
         "Various"
       ],
@@ -5158,7 +5160,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Kino Courts in Bristol",
+      "name": "Kino Courts",
       "genres": [
         "Uncategorised"
       ],
@@ -5182,7 +5184,7 @@
       "genreEtAl": false
     },
     {
-      "name": "WIKI + SUPPORT in Bristol",
+      "name": "WIKI + SUPPORT",
       "genres": [
         "Various"
       ],
@@ -5207,7 +5209,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Doon Kanda, Silver Waves, Cement in Bristol",
+      "name": "Doon Kanda, Silver Waves, Cement",
       "genres": [
         "Uncategorised"
       ],
@@ -5231,7 +5233,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Hilang Child in Bristol",
+      "name": "Hilang Child",
       "genres": [
         "Uncategorised"
       ],
@@ -5255,7 +5257,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Pancho and Inventory in Bristol",
+      "name": "Pancho and Inventory",
       "genres": [
         "Uncategorised"
       ],
@@ -5279,7 +5281,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Rialto + Support TBC in Bristol",
+      "name": "Rialto + Support TBC",
       "genres": [
         "Various"
       ],
@@ -5304,7 +5306,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Tenalach in Bristol",
+      "name": "Tenalach",
       "genres": [
         "Uncategorised"
       ],
@@ -5388,7 +5390,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Echochamber in Bristol",
+      "name": "Echochamber",
       "genres": [
         "Uncategorised"
       ],
@@ -5438,7 +5440,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Boy Kill Boy in Bristol",
+      "name": "Boy Kill Boy",
       "genres": [
         "Uncategorised"
       ],
@@ -5462,7 +5464,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Carnival with Gustavo Andrade & The Brasukas in Bristol",
+      "name": "Carnival with Gustavo Andrade & The Brasukas",
       "genres": [
         "Various"
       ],
@@ -5487,7 +5489,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Kiosk + Buffee + Dolly Thorne + Lifeloose < 3 in Bristol",
+      "name": "Kiosk + Buffee + Dolly Thorne + Lifeloose < 3",
       "genres": [
         "Various"
       ],
@@ -5542,7 +5544,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Suicide Commando in Bristol",
+      "name": "Suicide Commando",
       "genres": [
         "Uncategorised"
       ],
@@ -5566,7 +5568,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Velveteers + special guests in Bristol",
+      "name": "The Velveteers + special guests",
       "genres": [
         "Various"
       ],
@@ -5675,7 +5677,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Ferb in Bristol",
+      "name": "Ferb",
       "genres": [
         "Uncategorised"
       ],
@@ -5699,7 +5701,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Lili Refrain in Bristol",
+      "name": "Lili Refrain",
       "genres": [
         "Uncategorised"
       ],
@@ -5723,7 +5725,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Marta in Bristol",
+      "name": "Marta",
       "genres": [
         "Uncategorised"
       ],
@@ -5747,7 +5749,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Beaux Gris Gris & The Apocalypse in Bristol",
+      "name": "Beaux Gris Gris & The Apocalypse",
       "genres": [
         "Uncategorised"
       ],
@@ -5771,7 +5773,7 @@
       "genreEtAl": false
     },
     {
-      "name": "USA Nails in Bristol",
+      "name": "USA Nails",
       "genres": [
         "Uncategorised"
       ],
@@ -5795,7 +5797,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Bristol Community Big Band in Bristol",
+      "name": "Bristol Community Big Band",
       "genres": [
         "Uncategorised"
       ],
@@ -5819,7 +5821,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Wes Banderson in Bristol",
+      "name": "Wes Banderson",
       "genres": [
         "Uncategorised"
       ],
@@ -5843,7 +5845,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Holy Motors in Bristol",
+      "name": "Holy Motors",
       "genres": [
         "Uncategorised"
       ],
@@ -5891,7 +5893,7 @@
       "genreEtAl": false
     },
     {
-      "name": "COLOSSAL SQUID + SUPPORT in Bristol",
+      "name": "COLOSSAL SQUID + SUPPORT",
       "genres": [
         "Various"
       ],
@@ -5916,7 +5918,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Gyeongsu & June + Reymour in Bristol",
+      "name": "Gyeongsu & June + Reymour",
       "genres": [
         "Various"
       ],
@@ -5965,7 +5967,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Harpy in Bristol",
+      "name": "Harpy",
       "genres": [
         "Uncategorised"
       ],
@@ -5989,7 +5991,7 @@
       "genreEtAl": false
     },
     {
-      "name": "One Man Boycott in Bristol",
+      "name": "One Man Boycott",
       "genres": [
         "Uncategorised"
       ],
@@ -6037,7 +6039,7 @@
       "genreEtAl": false
     },
     {
-      "name": "BexBlu & Paul Stephan in Bristol",
+      "name": "BexBlu & Paul Stephan",
       "genres": [
         "Uncategorised"
       ],
@@ -6117,7 +6119,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Shniece & Run Come Down in Bristol",
+      "name": "Shniece & Run Come Down",
       "genres": [
         "Uncategorised"
       ],
@@ -6141,7 +6143,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Long Tonic in Bristol",
+      "name": "Long Tonic",
       "genres": [
         "Uncategorised"
       ],
@@ -6195,7 +6197,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Ocean Grove in Bristol",
+      "name": "Ocean Grove",
       "genres": [
         "Uncategorised"
       ],
@@ -6219,7 +6221,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Vigilantes in Bristol",
+      "name": "Vigilantes",
       "genres": [
         "Uncategorised"
       ],
@@ -6271,7 +6273,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Happy Garden + Mr Fitz til late in Bristol",
+      "name": "Happy Garden + Mr Fitz til late",
       "genres": [
         "Various"
       ],
@@ -6296,7 +6298,7 @@
       "genreEtAl": false
     },
     {
-      "name": "St. Barbe in Bristol",
+      "name": "St. Barbe",
       "genres": [
         "Uncategorised"
       ],
@@ -6380,6 +6382,30 @@
       "genreEtAl": false
     },
     {
+      "name": "The Bones of J.R. Jones",
+      "genres": [
+        "Uncategorised"
+      ],
+      "date": "2027-02-21",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-21-feb-the-bones-of-j-r-jones-155456",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-21-feb-the-bones-of-j-r-jones-155456",
+          "type": "listing"
+        }
+      ],
+      "artists": [
+        "The Bones of J.R. Jones"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
+    },
+    {
       "name": "The Bones of J.R. Jones at Exchange",
       "genres": [
         "Uncategorised"
@@ -6404,31 +6430,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Bones of J.R. Jones in Bristol",
-      "genres": [
-        "Uncategorised"
-      ],
-      "date": "2027-02-21",
-      "venue": "Exchange",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-21-feb-the-bones-of-j-r-jones-155456",
-      "status": "",
-      "eventPages": [
-        {
-          "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-21-feb-the-bones-of-j-r-jones-155456",
-          "type": "listing"
-        }
-      ],
-      "artists": [
-        "The Bones of J.R. Jones"
-      ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
-    },
-    {
-      "name": "Bones Ate Arfa in Bristol",
+      "name": "Bones Ate Arfa",
       "genres": [
         "Uncategorised"
       ],
@@ -6476,7 +6478,7 @@
       "genreEtAl": false
     },
     {
-      "name": "In Color in Bristol",
+      "name": "In Color",
       "genres": [
         "Uncategorised"
       ],
@@ -6500,7 +6502,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Yasmine Kabbara-Dolby in Bristol",
+      "name": "Yasmine Kabbara-Dolby",
       "genres": [
         "Uncategorised"
       ],
@@ -6524,7 +6526,7 @@
       "genreEtAl": false
     },
     {
-      "name": "PISS + special guests in Bristol",
+      "name": "PISS + special guests",
       "genres": [
         "Various"
       ],
@@ -6573,7 +6575,7 @@
       "genreEtAl": false
     },
     {
-      "name": "MERCY GIRL + SUPPORT in Bristol",
+      "name": "MERCY GIRL + SUPPORT",
       "genres": [
         "Various"
       ],
@@ -6598,7 +6600,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Muireann Bradley + Ellis Murphy in Bristol",
+      "name": "Muireann Bradley + Ellis Murphy",
       "genres": [
         "Various"
       ],
@@ -6647,7 +6649,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Lonely Mountain in Bristol",
+      "name": "Lonely Mountain",
       "genres": [
         "Uncategorised"
       ],
@@ -6671,7 +6673,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Hudson Freeman + Support TBC in Bristol",
+      "name": "Hudson Freeman + Support TBC",
       "genres": [
         "Various"
       ],
@@ -6728,7 +6730,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Adult Cinema in Bristol",
+      "name": "Adult Cinema",
       "genres": [
         "Uncategorised"
       ],
@@ -6776,6 +6778,30 @@
       "genreEtAl": false
     },
     {
+      "name": "The Spook School",
+      "genres": [
+        "Uncategorised"
+      ],
+      "date": "2027-02-26",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-26-feb-the-spook-school-164328",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-26-feb-the-spook-school-164328",
+          "type": "listing"
+        }
+      ],
+      "artists": [
+        "The Spook School"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
+    },
+    {
       "name": "The Spook School at Exchange",
       "genres": [
         "Uncategorised"
@@ -6800,31 +6826,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Spook School in Bristol",
-      "genres": [
-        "Uncategorised"
-      ],
-      "date": "2027-02-26",
-      "venue": "Exchange",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-26-feb-the-spook-school-164328",
-      "status": "",
-      "eventPages": [
-        {
-          "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-26-feb-the-spook-school-164328",
-          "type": "listing"
-        }
-      ],
-      "artists": [
-        "The Spook School"
-      ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
-    },
-    {
-      "name": "Wildernesses in Bristol",
+      "name": "Wildernesses",
       "genres": [
         "Uncategorised"
       ],
@@ -6848,7 +6850,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Victor Jones in Bristol",
+      "name": "Victor Jones",
       "genres": [
         "Uncategorised"
       ],
@@ -6872,7 +6874,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Head Rush Brass Band in Bristol",
+      "name": "Head Rush Brass Band",
       "genres": [
         "Uncategorised"
       ],
@@ -6896,7 +6898,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Brass Funkeys in Bristol",
+      "name": "The Brass Funkeys",
       "genres": [
         "Uncategorised"
       ],
@@ -6948,7 +6950,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Asleep At The Helm in Bristol",
+      "name": "Asleep At The Helm",
       "genres": [
         "Uncategorised"
       ],
@@ -6972,7 +6974,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Kerrank in Bristol",
+      "name": "Kerrank",
       "genres": [
         "Uncategorised"
       ],
@@ -6996,7 +6998,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Andy Stott + Jerome in Bristol",
+      "name": "Andy Stott + Jerome",
       "genres": [
         "Various"
       ],
@@ -7077,7 +7079,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Operator Single Launch in Bristol",
+      "name": "Operator Single Launch",
       "genres": [
         "Uncategorised"
       ],
@@ -7101,7 +7103,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Tramhaus in Bristol",
+      "name": "Tramhaus",
       "genres": [
         "Uncategorised"
       ],
@@ -7149,7 +7151,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Eleusis in Bristol",
+      "name": "Eleusis",
       "genres": [
         "Uncategorised"
       ],
@@ -7173,7 +7175,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Vaselines in Bristol",
+      "name": "The Vaselines",
       "genres": [
         "Uncategorised"
       ],
@@ -7197,7 +7199,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Chanpan in Bristol",
+      "name": "Chanpan",
       "genres": [
         "Uncategorised"
       ],
@@ -7221,7 +7223,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Eric Roberson + special guests in Bristol",
+      "name": "Eric Roberson + special guests",
       "genres": [
         "Various"
       ],
@@ -7270,6 +7272,30 @@
       "genreEtAl": false
     },
     {
+      "name": "Black Doldrums",
+      "genres": [
+        "Uncategorised"
+      ],
+      "date": "2027-03-03",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-3-mar-black-doldrums-160195",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-3-mar-black-doldrums-160195",
+          "type": "listing"
+        }
+      ],
+      "artists": [
+        "Black Doldrums"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
+    },
+    {
       "name": "Black Doldrums at Exchange",
       "genres": [
         "Uncategorised"
@@ -7294,31 +7320,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Black Doldrums in Bristol",
-      "genres": [
-        "Uncategorised"
-      ],
-      "date": "2027-03-03",
-      "venue": "Exchange",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-3-mar-black-doldrums-160195",
-      "status": "",
-      "eventPages": [
-        {
-          "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-3-mar-black-doldrums-160195",
-          "type": "listing"
-        }
-      ],
-      "artists": [
-        "Black Doldrums"
-      ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
-    },
-    {
-      "name": "Kerr Mercer in Bristol",
+      "name": "Kerr Mercer",
       "genres": [
         "Uncategorised"
       ],
@@ -7342,7 +7344,7 @@
       "genreEtAl": false
     },
     {
-      "name": "DJ_Dave in Bristol",
+      "name": "DJ_Dave",
       "genres": [
         "Uncategorised"
       ],
@@ -7390,7 +7392,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Night Teacher in Bristol",
+      "name": "Night Teacher",
       "genres": [
         "Uncategorised"
       ],
@@ -7414,7 +7416,7 @@
       "genreEtAl": false
     },
     {
-      "name": "PENGSHUi in Bristol",
+      "name": "PENGSHUi",
       "genres": [
         "Uncategorised"
       ],
@@ -7462,7 +7464,7 @@
       "genreEtAl": false
     },
     {
-      "name": "NEON FIELDS in Bristol",
+      "name": "NEON FIELDS",
       "genres": [
         "Uncategorised"
       ],
@@ -7486,7 +7488,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Jack Mac's Funk Pack in Bristol",
+      "name": "Jack Mac's Funk Pack",
       "genres": [
         "Uncategorised"
       ],
@@ -7510,7 +7512,7 @@
       "genreEtAl": false
     },
     {
-      "name": "ROWENA WISE + SUPPORT in Bristol",
+      "name": "ROWENA WISE + SUPPORT",
       "genres": [
         "Various"
       ],
@@ -7559,7 +7561,7 @@
       "genreEtAl": false
     },
     {
-      "name": "CLATTERS FEST '27 in Bristol",
+      "name": "CLATTERS FEST '27",
       "genres": [
         "Uncategorised"
       ],
@@ -7583,7 +7585,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Wishy + special guests in Bristol",
+      "name": "Wishy + special guests",
       "genres": [
         "Various"
       ],
@@ -7608,7 +7610,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Pascual Paso in Bristol",
+      "name": "Pascual Paso",
       "genres": [
         "Uncategorised"
       ],
@@ -7656,7 +7658,7 @@
       "genreEtAl": false
     },
     {
-      "name": "AMAMERE in Bristol",
+      "name": "AMAMERE",
       "genres": [
         "Uncategorised"
       ],
@@ -7704,7 +7706,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Dutch Uncles in Bristol",
+      "name": "Dutch Uncles",
       "genres": [
         "Uncategorised"
       ],
@@ -7752,7 +7754,7 @@
       "genreEtAl": false
     },
     {
-      "name": "AK Patterson in Bristol",
+      "name": "AK Patterson",
       "genres": [
         "Uncategorised"
       ],
@@ -7800,7 +7802,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Saults in Bristol",
+      "name": "Saults",
       "genres": [
         "Uncategorised"
       ],
@@ -7848,7 +7850,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Kat Abel + Leo Nathan in Bristol",
+      "name": "Kat Abel + Leo Nathan",
       "genres": [
         "Various"
       ],
@@ -7873,7 +7875,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Howlers in Bristol",
+      "name": "The Howlers",
       "genres": [
         "Uncategorised"
       ],
@@ -7897,7 +7899,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Jim E Brown + special guests in Bristol",
+      "name": "Jim E Brown + special guests",
       "genres": [
         "Various"
       ],
@@ -7956,7 +7958,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Your Mate's Ex in Bristol",
+      "name": "Your Mate's Ex",
       "genres": [
         "Uncategorised"
       ],
@@ -8034,7 +8036,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Big Band of Boom in Bristol",
+      "name": "Big Band of Boom",
       "genres": [
         "Uncategorised"
       ],
@@ -8058,7 +8060,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Faith Estate in Bristol",
+      "name": "The Faith Estate",
       "genres": [
         "Uncategorised"
       ],
@@ -8082,7 +8084,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Meffs + special guests in Bristol",
+      "name": "The Meffs + special guests",
       "genres": [
         "Various"
       ],
@@ -8107,7 +8109,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Xaman X + DJs til late in Bristol",
+      "name": "Xaman X + DJs til late",
       "genres": [
         "Various"
       ],
@@ -8132,7 +8134,7 @@
       "genreEtAl": false
     },
     {
-      "name": "System 7 - in Bristol",
+      "name": "System 7 -",
       "genres": [
         "Uncategorised"
       ],
@@ -8186,7 +8188,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Oliver Thomas + Southline + Tommy and the mariners in Bristol",
+      "name": "Oliver Thomas + Southline + Tommy and the mariners",
       "genres": [
         "Various"
       ],
@@ -8266,6 +8268,32 @@
       "genreEtAl": false
     },
     {
+      "name": "GNOD / SMOTE / THE SHITS",
+      "genres": [
+        "Various"
+      ],
+      "date": "2027-03-13",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-13-mar-gnod-smote-the-shits-164676",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-13-mar-gnod-smote-the-shits-164676",
+          "type": "listing"
+        }
+      ],
+      "artists": [
+        "GNOD",
+        "SMOTE",
+        "THE SHITS"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
+    },
+    {
       "name": "GNOD / SMOTE / THE SHITS at Strange Brew",
       "genres": [
         "Various"
@@ -8292,33 +8320,7 @@
       "genreEtAl": false
     },
     {
-      "name": "GNOD / SMOTE / THE SHITS in Bristol",
-      "genres": [
-        "Various"
-      ],
-      "date": "2027-03-13",
-      "venue": "Strange Brew",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-13-mar-gnod-smote-the-shits-164676",
-      "status": "",
-      "eventPages": [
-        {
-          "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-13-mar-gnod-smote-the-shits-164676",
-          "type": "listing"
-        }
-      ],
-      "artists": [
-        "GNOD",
-        "SMOTE",
-        "THE SHITS"
-      ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
-    },
-    {
-      "name": "Renegade Brass Band + DJs til late in Bristol",
+      "name": "Renegade Brass Band + DJs til late",
       "genres": [
         "Various"
       ],
@@ -8343,7 +8345,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Luna Marble & Fire In Her Eyes in Bristol",
+      "name": "Luna Marble & Fire In Her Eyes",
       "genres": [
         "Uncategorised"
       ],
@@ -8367,7 +8369,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Ken Yates + ERNIE in Bristol",
+      "name": "Ken Yates + ERNIE",
       "genres": [
         "Various"
       ],
@@ -8422,7 +8424,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Iglu & Hartly in Bristol",
+      "name": "Iglu & Hartly",
       "genres": [
         "Uncategorised"
       ],
@@ -8446,7 +8448,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Aqualung + Support TBC in Bristol",
+      "name": "Aqualung + Support TBC",
       "genres": [
         "Various"
       ],
@@ -8471,7 +8473,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Sutej Singh in Bristol",
+      "name": "Sutej Singh",
       "genres": [
         "Uncategorised"
       ],
@@ -8519,7 +8521,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Blackout Problems in Bristol",
+      "name": "Blackout Problems",
       "genres": [
         "Uncategorised"
       ],
@@ -8543,7 +8545,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Roxanne de Bastion in Bristol",
+      "name": "Roxanne de Bastion",
       "genres": [
         "Uncategorised"
       ],
@@ -8591,7 +8593,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Collect 200 in Bristol",
+      "name": "Collect 200",
       "genres": [
         "Uncategorised"
       ],
@@ -8615,7 +8617,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Fargo Railroad Company in Bristol",
+      "name": "The Fargo Railroad Company",
       "genres": [
         "Uncategorised"
       ],
@@ -8663,7 +8665,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Funke and The Two Tone Baby in Bristol",
+      "name": "Funke and The Two Tone Baby",
       "genres": [
         "Uncategorised"
       ],
@@ -8687,7 +8689,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Snayx + special guests in Bristol",
+      "name": "Snayx + special guests",
       "genres": [
         "Various"
       ],
@@ -8712,7 +8714,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Konkolo Orchestra in Bristol",
+      "name": "Konkolo Orchestra",
       "genres": [
         "Uncategorised"
       ],
@@ -8760,7 +8762,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Eggfest 2027 in Bristol",
+      "name": "Eggfest 2027",
       "genres": [
         "Uncategorised"
       ],
@@ -8832,7 +8834,7 @@
       "genreEtAl": false
     },
     {
-      "name": "AJJ in Bristol",
+      "name": "AJJ",
       "genres": [
         "Uncategorised"
       ],
@@ -8880,7 +8882,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Chaosbay in Bristol",
+      "name": "Chaosbay",
       "genres": [
         "Uncategorised"
       ],
@@ -8904,7 +8906,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Jeffrey Silverstein + Support TBC in Bristol",
+      "name": "Jeffrey Silverstein + Support TBC",
       "genres": [
         "Various"
       ],
@@ -8929,7 +8931,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Hope Of The States in Bristol",
+      "name": "Hope Of The States",
       "genres": [
         "Uncategorised"
       ],
@@ -8977,7 +8979,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Menstrual Cramps in Bristol",
+      "name": "The Menstrual Cramps",
       "genres": [
         "Uncategorised"
       ],
@@ -9001,7 +9003,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Violencia in Bristol",
+      "name": "Violencia",
       "genres": [
         "Uncategorised"
       ],
@@ -9025,7 +9027,7 @@
       "genreEtAl": false
     },
     {
-      "name": "BLACK | LAKES in Bristol",
+      "name": "BLACK | LAKES",
       "genres": [
         "Various"
       ],
@@ -9050,7 +9052,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Munki in Bristol",
+      "name": "Munki",
       "genres": [
         "Uncategorised"
       ],
@@ -9074,7 +9076,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Lindigo in Bristol",
+      "name": "Lindigo",
       "genres": [
         "Uncategorised"
       ],
@@ -9098,7 +9100,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Gorerotted in Bristol",
+      "name": "Gorerotted",
       "genres": [
         "Uncategorised"
       ],
@@ -9122,7 +9124,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Outta Pocket in Bristol",
+      "name": "Outta Pocket",
       "genres": [
         "Uncategorised"
       ],
@@ -9220,7 +9222,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Strung Out + gob in Bristol",
+      "name": "Strung Out + gob",
       "genres": [
         "Various"
       ],
@@ -9245,7 +9247,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Beheaded in Bristol",
+      "name": "Beheaded",
       "genres": [
         "Uncategorised"
       ],
@@ -9294,7 +9296,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Slumber in Bristol",
+      "name": "Slumber",
       "genres": [
         "Uncategorised"
       ],
@@ -9318,7 +9320,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Ergs in Bristol",
+      "name": "The Ergs",
       "genres": [
         "Uncategorised"
       ],
@@ -9366,7 +9368,7 @@
       "genreEtAl": false
     },
     {
-      "name": "LOVE IS NOISE in Bristol",
+      "name": "LOVE IS NOISE",
       "genres": [
         "Uncategorised"
       ],
@@ -9390,7 +9392,7 @@
       "genreEtAl": false
     },
     {
-      "name": "WAKE in Bristol",
+      "name": "WAKE",
       "genres": [
         "Uncategorised"
       ],
@@ -9414,7 +9416,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Dermot Henry + special guests in Bristol",
+      "name": "Dermot Henry + special guests",
       "genres": [
         "Various"
       ],
@@ -9463,7 +9465,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Black Marble + Support TBC in Bristol",
+      "name": "Black Marble + Support TBC",
       "genres": [
         "Various"
       ],
@@ -9488,7 +9490,7 @@
       "genreEtAl": false
     },
     {
-      "name": "LULUC + SUPPORT in Bristol",
+      "name": "LULUC + SUPPORT",
       "genres": [
         "Various"
       ],
@@ -9513,7 +9515,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Meryl Streek in Bristol",
+      "name": "Meryl Streek",
       "genres": [
         "Uncategorised"
       ],
@@ -9561,7 +9563,7 @@
       "genreEtAl": false
     },
     {
-      "name": "HIGH PARASITE & NAILED TO OBSCURITY in Bristol",
+      "name": "HIGH PARASITE & NAILED TO OBSCURITY",
       "genres": [
         "Uncategorised"
       ],
@@ -9673,7 +9675,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Undercover Hippy + Special Guests in Bristol",
+      "name": "The Undercover Hippy + Special Guests",
       "genres": [
         "Various"
       ],
@@ -9722,7 +9724,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Three For Silver in Bristol",
+      "name": "Three For Silver",
       "genres": [
         "Uncategorised"
       ],
@@ -9746,7 +9748,7 @@
       "genreEtAl": false
     },
     {
-      "name": "ANTICHRIST SIEGE MACHINE in Bristol",
+      "name": "ANTICHRIST SIEGE MACHINE",
       "genres": [
         "Uncategorised"
       ],
@@ -9794,7 +9796,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Hallan in Bristol",
+      "name": "Hallan",
       "genres": [
         "Uncategorised"
       ],
@@ -9867,7 +9869,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Dead on A Sunday in Bristol",
+      "name": "Dead on A Sunday",
       "genres": [
         "Uncategorised"
       ],
@@ -9891,7 +9893,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Cactus Lee in Bristol",
+      "name": "Cactus Lee",
       "genres": [
         "Uncategorised"
       ],
@@ -9949,7 +9951,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Tara Lily in Bristol",
+      "name": "Tara Lily",
       "genres": [
         "Uncategorised"
       ],
@@ -10021,7 +10023,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Outer Town Festival 2027 in Bristol",
+      "name": "Outer Town Festival 2027",
       "genres": [
         "Uncategorised"
       ],
@@ -10045,7 +10047,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Lila Ike - live in Bristol",
+      "name": "Lila Ike - live",
       "genres": [
         "Uncategorised"
       ],
@@ -10099,7 +10101,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Parachute Testers in Bristol",
+      "name": "The Parachute Testers",
       "genres": [
         "Uncategorised"
       ],
@@ -10123,7 +10125,7 @@
       "genreEtAl": false
     },
     {
-      "name": "RIP Magic + special guests in Bristol",
+      "name": "RIP Magic + special guests",
       "genres": [
         "Various"
       ],
@@ -10172,7 +10174,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Charm of Finches in Bristol",
+      "name": "Charm of Finches",
       "genres": [
         "Uncategorised"
       ],
@@ -10220,7 +10222,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Lightning Bug in Bristol",
+      "name": "Lightning Bug",
       "genres": [
         "Uncategorised"
       ],
@@ -10268,7 +10270,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Bureau De Change in Bristol",
+      "name": "Bureau De Change",
       "genres": [
         "Uncategorised"
       ],
@@ -10292,7 +10294,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Shanghai Treason + Support in Bristol",
+      "name": "Shanghai Treason + Support",
       "genres": [
         "Various"
       ],
@@ -10317,7 +10319,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Ryley Walker + Julien Desprez in Bristol",
+      "name": "Ryley Walker + Julien Desprez",
       "genres": [
         "Various"
       ],
@@ -10366,7 +10368,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Gen and the Degenerates + special guests in Bristol",
+      "name": "Gen and the Degenerates + special guests",
       "genres": [
         "Various"
       ],
@@ -10391,7 +10393,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Birty + DJ Alchemyth til late in Bristol",
+      "name": "Birty + DJ Alchemyth til late",
       "genres": [
         "Various"
       ],
@@ -10416,7 +10418,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Total Hip Replacement & Anyankofo in Bristol",
+      "name": "Total Hip Replacement & Anyankofo",
       "genres": [
         "Uncategorised"
       ],
@@ -10440,7 +10442,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Slate + Support TBC in Bristol",
+      "name": "Slate + Support TBC",
       "genres": [
         "Various"
       ],
@@ -10561,7 +10563,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Rhododendron in Bristol",
+      "name": "Rhododendron",
       "genres": [
         "Uncategorised"
       ],
@@ -10578,6 +10580,30 @@
       ],
       "artists": [
         "Rhododendron"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
+    },
+    {
+      "name": "GENITAL SHAME",
+      "genres": [
+        "Uncategorised"
+      ],
+      "date": "2027-04-20",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-20-apr-genital-shame-166655",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-20-apr-genital-shame-166655",
+          "type": "listing"
+        }
+      ],
+      "artists": [
+        "GENITAL SHAME"
       ],
       "sourceGenres": [],
       "performerNames": [],
@@ -10609,31 +10635,7 @@
       "genreEtAl": false
     },
     {
-      "name": "GENITAL SHAME in Bristol",
-      "genres": [
-        "Uncategorised"
-      ],
-      "date": "2027-04-20",
-      "venue": "Exchange",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-20-apr-genital-shame-166655",
-      "status": "",
-      "eventPages": [
-        {
-          "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-20-apr-genital-shame-166655",
-          "type": "listing"
-        }
-      ],
-      "artists": [
-        "GENITAL SHAME"
-      ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
-    },
-    {
-      "name": "IRON LUNG / SARSOUR / GILDED CAGE / BYFORD DOLPHIN INCIDENT in Bristol",
+      "name": "IRON LUNG / SARSOUR / GILDED CAGE / BYFORD DOLPHIN INCIDENT",
       "genres": [
         "Various"
       ],
@@ -10684,7 +10686,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Lust For Youth in Bristol",
+      "name": "Lust For Youth",
       "genres": [
         "Uncategorised"
       ],
@@ -10732,7 +10734,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Doris Brendel Band & Haze in Bristol",
+      "name": "The Doris Brendel Band & Haze",
       "genres": [
         "Uncategorised"
       ],
@@ -10804,7 +10806,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Electric Swing Circus in Bristol",
+      "name": "Electric Swing Circus",
       "genres": [
         "Uncategorised"
       ],
@@ -10828,7 +10830,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Nównøis • TASTE IT + El Knight + zenobiasounds in Bristol",
+      "name": "Nównøis • TASTE IT + El Knight + zenobiasounds",
       "genres": [
         "Various"
       ],
@@ -10878,6 +10880,30 @@
       "genreEtAl": false
     },
     {
+      "name": "Stick in The Wheel",
+      "genres": [
+        "Uncategorised"
+      ],
+      "date": "2027-04-24",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-24-apr-stick-in-the-wheel-166995",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-24-apr-stick-in-the-wheel-166995",
+          "type": "listing"
+        }
+      ],
+      "artists": [
+        "Stick in The Wheel"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
+    },
+    {
       "name": "Stick in The Wheel at Strange Brew",
       "genres": [
         "Uncategorised"
@@ -10895,30 +10921,6 @@
       ],
       "artists": [
         "Stick in The Wheel at Strange Brew"
-      ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
-    },
-    {
-      "name": "Stick in The Wheel in Bristol",
-      "genres": [
-        "Uncategorised"
-      ],
-      "date": "2027-04-24",
-      "venue": "Strange Brew",
-      "tickets": "Not announced",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-24-apr-stick-in-the-wheel-166995",
-      "status": "",
-      "eventPages": [
-        {
-          "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-24-apr-stick-in-the-wheel-166995",
-          "type": "listing"
-        }
-      ],
-      "artists": [
-        "Stick in The Wheel"
       ],
       "sourceGenres": [],
       "performerNames": [],
@@ -10950,7 +10952,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Gypsy Pistoleros + Crystal Pistol in Bristol",
+      "name": "Gypsy Pistoleros + Crystal Pistol",
       "genres": [
         "Various"
       ],
@@ -11053,7 +11055,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Nizlopi in Bristol",
+      "name": "Nizlopi",
       "genres": [
         "Uncategorised"
       ],
@@ -11077,7 +11079,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Cheap Dirty Horse in Bristol",
+      "name": "Cheap Dirty Horse",
       "genres": [
         "Uncategorised"
       ],
@@ -11101,7 +11103,7 @@
       "genreEtAl": false
     },
     {
-      "name": "King Falcon in Bristol",
+      "name": "King Falcon",
       "genres": [
         "Uncategorised"
       ],
@@ -11149,7 +11151,7 @@
       "genreEtAl": false
     },
     {
-      "name": "VENUS GRRRLS in Bristol",
+      "name": "VENUS GRRRLS",
       "genres": [
         "Uncategorised"
       ],
@@ -11173,7 +11175,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Goblin Band in Bristol",
+      "name": "Goblin Band",
       "genres": [
         "Uncategorised"
       ],
@@ -11221,7 +11223,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Bess Atwell + special guests in Bristol",
+      "name": "Bess Atwell + special guests",
       "genres": [
         "Various"
       ],
@@ -11295,7 +11297,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Jam on the Horizon 2027 in Bristol",
+      "name": "Jam on the Horizon 2027",
       "genres": [
         "Uncategorised"
       ],
@@ -11379,7 +11381,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Paul Smith + special guests in Bristol",
+      "name": "Paul Smith + special guests",
       "genres": [
         "Various"
       ],
@@ -11578,7 +11580,7 @@
       "genreEtAl": false
     },
     {
-      "name": "River Roots in Bristol",
+      "name": "River Roots",
       "genres": [
         "Uncategorised"
       ],
@@ -11626,7 +11628,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Reinis Jaunais & The Flamenco Thief in Bristol",
+      "name": "Reinis Jaunais & The Flamenco Thief",
       "genres": [
         "Uncategorised"
       ],
@@ -11650,7 +11652,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Sync24 + AES Dana in Bristol",
+      "name": "Sync24 + AES Dana",
       "genres": [
         "Various"
       ],
@@ -11699,7 +11701,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Hyphen + special guests in Bristol",
+      "name": "Hyphen + special guests",
       "genres": [
         "Various"
       ],
@@ -11750,7 +11752,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Sam Amidon + special guests in Bristol",
+      "name": "Sam Amidon + special guests",
       "genres": [
         "Various"
       ],
@@ -11799,7 +11801,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Azhaar & Global Wave in Bristol",
+      "name": "Azhaar & Global Wave",
       "genres": [
         "Uncategorised"
       ],
@@ -11823,7 +11825,7 @@
       "genreEtAl": false
     },
     {
-      "name": "The Grogans + special guests in Bristol",
+      "name": "The Grogans + special guests",
       "genres": [
         "Various"
       ],
@@ -11872,7 +11874,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Karma Sheen in Bristol",
+      "name": "Karma Sheen",
       "genres": [
         "Uncategorised"
       ],
@@ -11968,7 +11970,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Dutch Mustard - Surrender To Love Tour - Bristol in Bristol",
+      "name": "Dutch Mustard - Surrender To Love Tour - Bristol",
       "genres": [
         "Uncategorised"
       ],
@@ -12078,7 +12080,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Dot 2 Dot Festival 2027 in Bristol",
+      "name": "Dot 2 Dot Festival 2027",
       "genres": [
         "Uncategorised"
       ],
@@ -12152,7 +12154,7 @@
       "genreEtAl": false
     },
     {
-      "name": "Shez Raja ft. Guthrie Govan in Bristol",
+      "name": "Shez Raja ft. Guthrie Govan",
       "genres": [
         "Uncategorised"
       ],
@@ -13031,7 +13033,7 @@
       "néo-trad"
     ]
   },
-  "refreshedAt": "2026-12-22T19:37:44.689025+00:00",
+  "refreshedAt": "2026-12-22T19:41:38.377554+00:00",
   "sourcesChecked": 20,
   "sourcesFailed": 3,
   "sourceErrors": [
