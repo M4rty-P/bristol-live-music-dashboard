@@ -3,7 +3,7 @@
     {
       "name": "Point Zero",
       "genres": [
-        "Uncategorised"
+        "Indie"
       ],
       "date": "2026-12-22",
       "venue": "Exchange",
@@ -21,8 +21,11 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "Rock"
+      ],
+      "genreEtAl": true,
+      "eventDescription": "Buy Point Zero tickets directly from their Bristol gig promoter for £7+60p. Passes valid Tuesday 22nd December at Exchange in Bristol. Point Zero Plus supports TBA 7pm doors £7 Adv Point Zero are a four-piece band bringing together a mix of energetic covers and original music. Made up of a singer, guitarist, bassist and drummer, they blend indie and rock influences with their own sound and style. Their sets combine songs people know and love with original tracks, keeping the energy high and giving every show something unique. Plus supports TBA"
     },
     {
       "name": "Eliza & the Pinstripes",
@@ -46,7 +49,8 @@
       "sourceGenres": [],
       "performerNames": [],
       "otherGenres": [],
-      "genreEtAl": false
+      "genreEtAl": false,
+      "eventDescription": "Event information for the Eliza & the Pinstripes gig at The Canteen on Tuesday 22nd December. Includes set times, videos of the bands & musicians, flyers and ticket prices. Free entry! Take five of Bristol’s busiest and swingingest musicians, marinade overnight in a mixture of alcohol &amp; elaborate with extraordinary spices. Sprinkle with liberal amounts of jump jive, add a sprig of rosemary and a squeeze of lemon. Stir for two minutes and voila !!! You have Eliza and the Pinstripes. Now featuring a whole buncha jump and jive as well as the swing they were prev…"
     },
     {
       "name": "Marcus James",
@@ -195,15 +199,12 @@
       "artists": [
         "New Year's Eve Blowout"
       ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [
-        "Hardcore punk",
-        "Post-hardcore",
-        "Metal",
-        "Grunge"
+      "sourceGenres": [
+        "Punk"
       ],
-      "genreEtAl": true
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false
     },
     {
       "name": "NEW YEARS EVE 26/27: PARADISCO DJs + SPECIAL GUESTS",
@@ -869,7 +870,7 @@
     {
       "name": "Hot Chip",
       "genres": [
-        "Uncategorised"
+        "alternative dance"
       ],
       "date": "2027-01-09",
       "venue": "Strange Brew",
@@ -887,8 +888,16 @@
       ],
       "sourceGenres": [],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "indietronica",
+        "electropop",
+        "deep house",
+        "indie rock",
+        "synth-pop",
+        "electronic",
+        "electronica"
+      ],
+      "genreEtAl": true
     },
     {
       "name": "Dusk Art Rhythm Quartet + DJ Rubba til late",
@@ -1040,7 +1049,9 @@
       "artists": [
         "Visions Of Disfigurement"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "brutal death metal"
+      ],
       "performerNames": [],
       "otherGenres": [
         "death metal",
@@ -1391,7 +1402,8 @@
       ],
       "performerNames": [],
       "otherGenres": [],
-      "genreEtAl": false
+      "genreEtAl": false,
+      "eventDescription": "A music charity, renowned venue and award-winning music education hub. We're here to help make space for music every day, with everyone. A music charity, renowned venue and award-winning music education hub. We&#039;re here to help make space for music every day, with everyone."
     },
     {
       "name": "Free Life District",
@@ -1741,7 +1753,7 @@
     {
       "name": "The Rezillos",
       "genres": [
-        "Punk"
+        "punk"
       ],
       "date": "2027-01-15",
       "venue": "Thekla",
@@ -1765,8 +1777,11 @@
         "Punk"
       ],
       "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false
+      "otherGenres": [
+        "new wave",
+        "punk rock"
+      ],
+      "genreEtAl": true
     },
     {
       "name": "Getdown Services",
@@ -2150,7 +2165,7 @@
     {
       "name": "Beatallica",
       "genres": [
-        "Uncategorised"
+        "comedy rock"
       ],
       "date": "2027-01-19",
       "venue": "Exchange",
@@ -13060,14 +13075,33 @@
       "post-punk",
       "art pop",
       "disco"
+    ],
+    "hotchip": [
+      "alternative dance",
+      "indietronica",
+      "electropop",
+      "deep house",
+      "indie rock",
+      "synth-pop",
+      "electronic",
+      "electronica"
+    ],
+    "therezillos": [
+      "punk",
+      "new wave",
+      "punk rock"
+    ],
+    "beatallica": [
+      "comedy rock"
     ]
   },
-  "refreshedAt": "2026-12-22T19:45:26.539346+00:00",
-  "sourcesChecked": 20,
-  "sourcesFailed": 3,
+  "refreshedAt": "2026-12-22T19:50:04.054346+00:00",
+  "sourcesChecked": 19,
+  "sourcesFailed": 4,
   "sourceErrors": [
     "https://www.theklabristol.co.uk/live/: HTTP Error 403: Forbidden",
     "https://www.ticketmaster.co.uk/venue/254650: HTTP Error 403: Forbidden",
+    "https://www.visitbristol.info/whats-on/: HTTP Error 403: Forbidden",
     "https://thefleece.co.uk/whats-on/gigs/: HTTP Error 403: Forbidden"
   ]
 }
