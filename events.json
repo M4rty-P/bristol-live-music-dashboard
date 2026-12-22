@@ -1,6 +1,226 @@
 {
   "events": [
     {
+      "name": "Point Zero in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2026-12-22",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-22-dec-point-zero-163609",
+      "status": ""
+    },
+    {
+      "name": "Eliza & the Pinstripes in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2026-12-22",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/tue-22-dec-eliza-the-pinstripes-165190",
+      "status": ""
+    },
+    {
+      "name": "Marcus James in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2026-12-22",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/tue-22-dec-marcus-james-163969",
+      "status": ""
+    },
+    {
+      "name": "Punk Rock Stars in Their Eyes in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2026-12-23",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-23-dec-punk-rock-stars-in-their-eyes-161733",
+      "status": ""
+    },
+    {
+      "name": "Winter Whine 9: Handstand Papi B2B Yusuf Suave tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2026-12-27",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sun-27-dec-winter-whine-9-handstand-papi-b2b-yusuf-suave-165968",
+      "status": ""
+    },
+    {
+      "name": "Xmas Gooch DJ Night - Rubba in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2026-12-29",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/tue-29-dec-xmas-gooch-dj-night-rubba-168394",
+      "status": ""
+    },
+    {
+      "name": "Xmas Gooch DJ Night - Paulo Fernandez in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2026-12-30",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/wed-30-dec-xmas-gooch-dj-night-paulo-fernandez-168395",
+      "status": ""
+    },
+    {
+      "name": "New Year's Eve Blowout in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2026-12-31",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-31-dec-new-year-s-eve-blowout-144732",
+      "status": ""
+    },
+    {
+      "name": "NEW YEARS EVE 26/27: PARADISCO DJs + SPECIAL GUESTS tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2026-12-31",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/thu-31-dec-new-years-eve-26-27-paradisco-djs-special-guests-167191",
+      "status": ""
+    },
+    {
+      "name": "NYE @ THE CANTEEN - DJ HIPHOPPAPOTAMUS TAKEOVER in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2026-12-31",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/thu-31-dec-nye-the-canteen-dj-hiphoppapotamus-takeover-167819",
+      "status": ""
+    },
+    {
+      "name": "The Jam Jar NYE - Tropical Heatwave tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2026-12-31",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-31-dec-the-jam-jar-nye-tropical-heatwave--167165",
+      "status": ""
+    },
+    {
+      "name": "Breakfast Presents NYE At The Louis at The Louisiana",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2026-12-31",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/thu-31-dec-breakfast-presents-nye-at-the-louis-167968",
+      "status": ""
+    },
+    {
+      "name": "Breakfast Presents NYE At The Louis in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2026-12-31",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/thu-31-dec-breakfast-presents-nye-at-the-louis-167968",
+      "status": ""
+    },
+    {
+      "name": "Strange Brew x New Years Day tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-01",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-1-jan-strange-brew-x-new-years-day-168950",
+      "status": ""
+    },
+    {
+      "name": "Boogability - DJ night til 2am in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-02",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sat-2-jan-boogability-dj-night-til-2am--169019",
+      "status": ""
+    },
+    {
+      "name": "LA BOMBA’s alternative NYE tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-02",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-2-jan-la-bomba-s-alternative-nye-167998",
+      "status": ""
+    },
+    {
+      "name": "New year Open Mic in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-02",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sat-2-jan-new-year-open-mic-168080",
+      "status": ""
+    },
+    {
+      "name": "Metalheads Against Domestic Violence in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-03",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-3-jan-black-market-vests-presents-metalheads-against-domestic-violence--166566",
+      "status": ""
+    },
+    {
+      "name": "Bristol in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-03",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sun-3-jan-sunday-sessions-live-bristol-168565",
+      "status": ""
+    },
+    {
+      "name": "Slow Fashion Social - Visible Mending",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-03",
+      "venue": "The Canteen",
+      "tickets": "£8.65",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sun-3-jan-slow-fashion-social-visible-mending-169230",
+      "status": ""
+    },
+    {
       "name": "Up Next, ft. – local band showcase",
       "genres": [
         "Local bands",
@@ -13,6 +233,204 @@
       "tickets": "£10 advance / £10 on the door; 14:00 doors",
       "url": "https://thefleece.co.uk/whats-on/gigs/up-next-ft/",
       "status": "MISSED"
+    },
+    {
+      "name": "The Singer/Songwriter Sessions in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-04",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/mon-4-jan-the-singer-songwriter-sessions-168566",
+      "status": ""
+    },
+    {
+      "name": "Roots, Reggae and Dub Jam in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-05",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/tue-5-jan-riddim-roots-reggae-and-dub-jam-gravity-tuesdays-jam-night--168567",
+      "status": ""
+    },
+    {
+      "name": "Black Math in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-06",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-6-jan-black-math-168050",
+      "status": ""
+    },
+    {
+      "name": "Claudine + In Silver + Scarlet Reading in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-06",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-6-jan-claudine-in-silver-scarlet-reading-166800",
+      "status": ""
+    },
+    {
+      "name": "The Canteen Salsa Social in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-06",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/wed-6-jan-the-canteen-salsa-social-168570",
+      "status": ""
+    },
+    {
+      "name": "TRAITORS + BLUE TOUCH PAPER + ALPINE in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-06",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/wed-6-jan-traitors-blue-touch-paper-alpine-166803",
+      "status": ""
+    },
+    {
+      "name": "Rebecca Spooner in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-07",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-7-jan-rebecca-spooner-166871",
+      "status": ""
+    },
+    {
+      "name": "Vinnie Caruana / Matt Embree in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-07",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-7-jan-vinnie-caruana-matt-embree-165733",
+      "status": ""
+    },
+    {
+      "name": "Cypher Space in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-07",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/thu-7-jan-beat-cleaver-presents-cypher-space-168571",
+      "status": ""
+    },
+    {
+      "name": "Gnatcatcher | Defender | Candar in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-07",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/thu-7-jan-gnatcatcher-defender-candar--165841",
+      "status": ""
+    },
+    {
+      "name": "CIARS in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-08",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-8-jan-ciars-165801",
+      "status": ""
+    },
+    {
+      "name": "The Problem Souls in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-08",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-8-jan-the-problem-souls-164702",
+      "status": ""
+    },
+    {
+      "name": "Every Day + DJ Mook til late in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-08",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/fri-8-jan-every-day-dj-mook-til-late--168396",
+      "status": ""
+    },
+    {
+      "name": "DOGWATER tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-08",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-8-jan-dogwater-169619",
+      "status": ""
+    },
+    {
+      "name": "Flo Breeze in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-09",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-9-jan-flo-breeze-168411",
+      "status": ""
+    },
+    {
+      "name": "Hot Chip in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-09",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-9-jan-hot-chip-album-release-show--166916",
+      "status": ""
+    },
+    {
+      "name": "Dusk Art Rhythm Quartet + DJ Rubba til late in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-09",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sat-9-jan-dusk-art-rhythm-quartet-dj-rubba-til-late--168398",
+      "status": ""
+    },
+    {
+      "name": "Cool Hair Cuts for Boys in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-09",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sat-9-jan-cellar-door-cool-hair-cuts-for-boys-168221",
+      "status": ""
     },
     {
       "name": "Meet Your Feet",
@@ -28,6 +446,182 @@
       "status": ""
     },
     {
+      "name": "Bristol Sunday Art",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-10",
+      "venue": "Exchange",
+      "tickets": "£5.50",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-10-jan-bristol-sunday-art-167237",
+      "status": ""
+    },
+    {
+      "name": "James Walsh in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-10",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-10-jan-james-walsh-168044",
+      "status": ""
+    },
+    {
+      "name": "Visions Of Disfigurement in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-10",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-10-jan-visions-of-disfigurement-162993",
+      "status": ""
+    },
+    {
+      "name": "Sunday Sessions w/ DJ Jai in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-10",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sun-10-jan-sunday-sessions-w-dj-jai-168572",
+      "status": ""
+    },
+    {
+      "name": "Punks for Malawi in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-11",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-11-jan-punks-for-malawi-168953",
+      "status": ""
+    },
+    {
+      "name": "The Cwtch in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-11",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-11-jan-the-cwtch-167564",
+      "status": ""
+    },
+    {
+      "name": "Shanty-Oke in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-11",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/mon-11-jan-shanty-oke-168573",
+      "status": ""
+    },
+    {
+      "name": "Foli - Bristol Djembe Players",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-11",
+      "venue": "The Jam Jar",
+      "tickets": "£10.80",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/mon-11-jan-foli-bristol-djembe-players-165571",
+      "status": ""
+    },
+    {
+      "name": "5AM FIRE ALARM in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-11",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/mon-11-jan-5am-fire-alarm-169559",
+      "status": ""
+    },
+    {
+      "name": "JGrrey in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-12",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-12-jan-jgrrey-165596",
+      "status": ""
+    },
+    {
+      "name": "The Canteen Jazz Session in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-12",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/tue-12-jan-the-canteen-jazz-session-gravity-tuesdays-jam-night--168574",
+      "status": ""
+    },
+    {
+      "name": "BLUE TOUCH PAPER HEADLINE in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-13",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-13-jan-blue-touch-paper-headline-165354",
+      "status": ""
+    },
+    {
+      "name": "Racehorse in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-13",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-13-jan-racehorse-168341",
+      "status": ""
+    },
+    {
+      "name": "Barrel House Vipers in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-13",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/wed-13-jan-barrel-house-vipers-168399",
+      "status": ""
+    },
+    {
+      "name": "SOFT BUTCH tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-13",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-13-jan-soft-butch-166257",
+      "status": ""
+    },
+    {
+      "name": "EFFECTIVES + BELISHAS + LAYLA LUV in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-13",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/wed-13-jan-effectives-belishas-layla-luv-166805",
+      "status": ""
+    },
+    {
       "name": "Punch Brothers",
       "genres": [
         "Bluegrass",
@@ -40,6 +634,83 @@
       "status": ""
     },
     {
+      "name": "Free Life District in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-14",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-14-jan-public-burning-bellies-ap-bellies-free-life-district-166845",
+      "status": ""
+    },
+    {
+      "name": "Hit Like A Girl in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-14",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-14-jan-hit-like-a-girl-159579",
+      "status": ""
+    },
+    {
+      "name": "Will Edmunds Trio in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-14",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/thu-14-jan-will-edmunds-trio-168400",
+      "status": ""
+    },
+    {
+      "name": "Lokkhi Terra meets Dele Sosimi at The Jam Jar",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-14",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-14-jan-lokkhi-terra-meets-dele-sosimi-day-1--159885",
+      "status": ""
+    },
+    {
+      "name": "Lokkhi Terra meets Dele Sosimi in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-14",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-14-jan-lokkhi-terra-meets-dele-sosimi-day-1--159885",
+      "status": ""
+    },
+    {
+      "name": "Ya Know What I Mean & Friends tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-14",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-14-jan-ya-know-what-i-mean-friends-168490",
+      "status": ""
+    },
+    {
+      "name": "SESHODEN + GREY FLX in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-14",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/thu-14-jan-mib-house-party-vii-seshoden-grey-flx-166936",
+      "status": ""
+    },
+    {
       "name": "The Milk Carton Kids",
       "genres": [
         "Folk"
@@ -48,6 +719,72 @@
       "venue": "Bristol Beacon",
       "tickets": "Limited availability previously listed; recheck",
       "url": "https://bristolbeacon.org/whats-on/the-milk-carton-kids-2027/",
+      "status": ""
+    },
+    {
+      "name": "Bristol Urban Wassail feat. Skimmity Hitchers + Guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-15",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-15-jan-bristol-urban-wassail-feat-skimmity-hitchers-guests-162571",
+      "status": ""
+    },
+    {
+      "name": "Carniepunks in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-15",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-15-jan-carniepunks-167282",
+      "status": ""
+    },
+    {
+      "name": "Schwet with Tia Rosa, Suzanne Landier & Foot Foot in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-15",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-15-jan-schwet-with-tia-rosa-suzanne-landier-foot-foot-169190",
+      "status": ""
+    },
+    {
+      "name": "Superficial Candid w/ Excelsior Ruth, Miss Tka , Amber and DJ Luke tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-15",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-15-jan-superficial-candid-w-excelsior-ruth-miss-tka-live-amber-and-dj-luke-168412",
+      "status": ""
+    },
+    {
+      "name": "Poor Old Dogs + DJ Isabella til late in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-15",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/fri-15-jan-poor-old-dogs-dj-isabella-til-late--167820",
+      "status": ""
+    },
+    {
+      "name": "Volta 45 tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-15",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-15-jan-volta-45-168347",
       "status": ""
     },
     {
@@ -76,6 +813,149 @@
       "status": ""
     },
     {
+      "name": "Catfishing the Bottlemen in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-16",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-16-jan-catfishing-the-bottlemen-152716",
+      "status": ""
+    },
+    {
+      "name": "Pilot Scheme album launch + Aether Valentine & The One Time Séance Band in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-16",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-16-jan-pilot-scheme-album-launch-aether-valentine-the-one-time-s-ance-band-165375",
+      "status": ""
+    },
+    {
+      "name": "Port-O-Ska + DJ Alchemyth til late in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-16",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sat-16-jan-port-o-ska-dj-alchemyth-til-late--168402",
+      "status": ""
+    },
+    {
+      "name": "Slippin' - Hugh Hardie, Submarine, Astralis, IN2U, MC Bluejay tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-16",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-16-jan-slippin-hugh-hardie-submarine-astralis-in2u-mc-bluejay-167521",
+      "status": ""
+    },
+    {
+      "name": "EP Launch in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-16",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sat-16-jan-ben-boas-ep-launch-full-band--165130",
+      "status": ""
+    },
+    {
+      "name": "Amalfi in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-17",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-17-jan-amalfi-166798",
+      "status": ""
+    },
+    {
+      "name": "JUNIOR + Guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-17",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-17-jan-cmc-presents-junior-guests-167719",
+      "status": ""
+    },
+    {
+      "name": "Soufian Saihi + Ricardo de Noronha in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-17",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sun-17-jan-roast-folk-soufian-saihi-ricardo-de-noronha-168576",
+      "status": ""
+    },
+    {
+      "name": "Sunday Sessions w/ Jeeves Biscotti in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-17",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sun-17-jan-sunday-sessions-w-jeeves-biscotti-168577",
+      "status": ""
+    },
+    {
+      "name": "Caleb Caudle in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-18",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-18-jan-caleb-caudle-163656",
+      "status": ""
+    },
+    {
+      "name": "DOOM OVER BRISTOL in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-18",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-18-jan-doom-over-bristol-167056",
+      "status": ""
+    },
+    {
+      "name": "Old-Time Session w/ Michael Warburton in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-18",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/mon-18-jan-old-time-session-w-michael-warburton-168579",
+      "status": ""
+    },
+    {
+      "name": "Foli - Bristol Djembe Players",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-18",
+      "venue": "The Jam Jar",
+      "tickets": "£10.80",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/mon-18-jan-foli-bristol-djembe-players-169258",
+      "status": ""
+    },
+    {
       "name": "Le Vent du Nord",
       "genres": [
         "Folk",
@@ -85,6 +965,61 @@
       "venue": "Bristol Beacon",
       "tickets": "£34.16 incl booking fee (previously published)",
       "url": "https://bristolbeacon.org/whats-on/le-vent-du-nord/",
+      "status": ""
+    },
+    {
+      "name": "Beatallica in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-19",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-19-jan-beatallica-165090",
+      "status": ""
+    },
+    {
+      "name": "Kin Club in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-19",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-19-jan-kin-club-167260",
+      "status": ""
+    },
+    {
+      "name": "Marcel Lucont’s Whine List",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-19",
+      "venue": "Strange Brew",
+      "tickets": "£17.25",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/tue-19-jan-marcel-lucont-s-whine-list-167848",
+      "status": ""
+    },
+    {
+      "name": "Mario Bakuna Band perform Getz / Gilberto in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-19",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/tue-19-jan-mario-bakuna-band-perform-getz-gilberto-163896",
+      "status": ""
+    },
+    {
+      "name": "Silhouette + supports in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-19",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/tue-19-jan-silhouette-supports-166853",
       "status": ""
     },
     {
@@ -101,6 +1036,105 @@
       "status": ""
     },
     {
+      "name": "Postman in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-20",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-20-jan-postman-167209",
+      "status": ""
+    },
+    {
+      "name": "Stan Elliott in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-20",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-20-jan-stan-elliott-the-mystery-hearts-four-legged-fruit--169159",
+      "status": ""
+    },
+    {
+      "name": "Big Squeeze tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-20",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-20-jan-big-squeeze-bristol--168974",
+      "status": ""
+    },
+    {
+      "name": "PROMPTER in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-20",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/wed-20-jan-prompter-167297",
+      "status": ""
+    },
+    {
+      "name": "RUSH Night 01 - Leo Hall & The Red Aces + SUPPORT in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-21",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-21-jan-rush-night-01-leo-hall-the-red-aces-support-167683",
+      "status": ""
+    },
+    {
+      "name": "dBs in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-21",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-21-jan-phase-1-dbs-live-169117",
+      "status": ""
+    },
+    {
+      "name": "DUMMY + COLD LIGHT + STOOP in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-21",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/thu-21-jan-dummy-cold-light-stoop-164445",
+      "status": ""
+    },
+    {
+      "name": "Dirty Weather Blues Revue in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-21",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/thu-21-jan-dirty-weather-blues-revue-168403",
+      "status": ""
+    },
+    {
+      "name": "MERCHANT: instruments over DJs of garage/jungle tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-21",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-21-jan-merchant-live-instruments-over-djs-of-garage-jungle--169163",
+      "status": ""
+    },
+    {
       "name": "Too Many Zooz",
       "genres": [
         "Jazz",
@@ -111,6 +1145,72 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.theklabristol.co.uk/gigs/too-many-zooz-2/",
+      "status": ""
+    },
+    {
+      "name": "MASH ☻ Leo Alys + Marta-Liisa + Seb Waters in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-22",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-22-jan-mash-leo-alys-marta-liisa-seb-waters-168195",
+      "status": ""
+    },
+    {
+      "name": "The Bug vs Ghost Dubs, i-sha, lifeisfeedback vs Monika Badly & CGC at Strange Brew",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-22",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-22-jan-the-bug-vs-ghost-dubs-i-sha-lifeisfeedback-vs-monika-badly-cgc-in-dub--167277",
+      "status": ""
+    },
+    {
+      "name": "The Bug vs Ghost Dubs, i-sha, lifeisfeedback vs Monika Badly & CGC tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-22",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-22-jan-the-bug-vs-ghost-dubs-i-sha-lifeisfeedback-vs-monika-badly-cgc-in-dub--167277",
+      "status": ""
+    },
+    {
+      "name": "The Hucklebuck + DJ Kameleon in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-22",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/fri-22-jan-the-hucklebuck-dj-kameleon--166467",
+      "status": ""
+    },
+    {
+      "name": "Beautiful People presents: DÉEP BRISTOL tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-22",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-22-jan-beautiful-people-presents-d-ep-bristol-169417",
+      "status": ""
+    },
+    {
+      "name": "Da Fuchaman and His Fire Blaze Band in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-22",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-22-jan-da-fuchaman-and-his-fire-blaze-band-166185",
       "status": ""
     },
     {
@@ -127,6 +1227,105 @@
       "status": ""
     },
     {
+      "name": "A Nashville Country Experience in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-23",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-23-jan-a-nashville-country-experience-162374",
+      "status": ""
+    },
+    {
+      "name": "Crows-An-Wra in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-23",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-23-jan-crows-an-wra-165911",
+      "status": ""
+    },
+    {
+      "name": "GIMIC // MOULD // Resurrection Men at Strange Brew",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-23",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-23-jan-gimic-mould-resurrection-men-165576",
+      "status": ""
+    },
+    {
+      "name": "GIMIC // MOULD // Resurrection Men in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-23",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-23-jan-gimic-mould-resurrection-men-165576",
+      "status": ""
+    },
+    {
+      "name": "Stretch Collective w/Edward, E.lina + More tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-23",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-23-jan-stretch-collective-w-edward-e-lina-more-167185",
+      "status": ""
+    },
+    {
+      "name": "Stone Cold Hustle + VooKoo DJs til late in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-23",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sat-23-jan-stone-cold-hustle-vookoo-djs-til-late--168584",
+      "status": ""
+    },
+    {
+      "name": "Afla Sackey & Afrik Bawantu at The Jam Jar",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-23",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-23-jan-afla-sackey-afrik-bawantu-166585",
+      "status": ""
+    },
+    {
+      "name": "Afla Sackey & Afrik Bawantu in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-23",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-23-jan-afla-sackey-afrik-bawantu-166585",
+      "status": ""
+    },
+    {
+      "name": "Sunken Smile + Support in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-23",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sat-23-jan-sunken-smile-support-167971",
+      "status": ""
+    },
+    {
       "name": "RAHUL SUNTAH: Piano Fantasia Live in Bristol",
       "genres": [
         "Live music"
@@ -135,6 +1334,50 @@
       "venue": "Victoria Rooms",
       "tickets": "Not announced",
       "url": "https://www.skiddle.com/whats-on/Bristol/Victoria-Rooms/RAHUL-SUNTAH-Piano-Fantasia-Live-in-Bristol/43217653/",
+      "status": ""
+    },
+    {
+      "name": "Chrom in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-24",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-24-jan-chrom-163213",
+      "status": ""
+    },
+    {
+      "name": "City Lake in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-24",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-24-jan-city-lake-168123",
+      "status": ""
+    },
+    {
+      "name": "Ambient Transmissions in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-24",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sun-24-jan-ambient-transmissions-168591",
+      "status": ""
+    },
+    {
+      "name": "Swamp Puppies in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-24",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sun-24-jan-roast-folk-swamp-puppies-168587",
       "status": ""
     },
     {
@@ -152,6 +1395,28 @@
       "status": "MISSED"
     },
     {
+      "name": "Blowin' a Hooley BURNS NIGHT CEILIDH with Fitty Gomash in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-24",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sun-24-jan-blowin-a-hooley-burns-night-ceilidh-with-fitty-gomash-166760",
+      "status": ""
+    },
+    {
+      "name": "Blowin' a Hooley family BURNS ceilidh in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-24",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sun-24-jan-blowin-a-hooley-family-burns-ceilidh-166769",
+      "status": ""
+    },
+    {
       "name": "The Psychedelic Furs + The Jesus & Mary Chain",
       "genres": [
         "Post-punk",
@@ -161,6 +1426,28 @@
       "venue": "Bristol Beacon",
       "tickets": "£51.30 incl booking fee (previously published)",
       "url": "https://bristolbeacon.org/whats-on/the-jesus-and-mary-chain-the-psychedelic-furs/",
+      "status": ""
+    },
+    {
+      "name": "Slap Rash in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-25",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-25-jan-slap-rash-165697",
+      "status": ""
+    },
+    {
+      "name": "Foli - Bristol Djembe Players",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-25",
+      "venue": "The Jam Jar",
+      "tickets": "£10.80",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/mon-25-jan-foli-bristol-djembe-players-169259",
       "status": ""
     },
     {
@@ -177,6 +1464,28 @@
       "status": ""
     },
     {
+      "name": "OK Ewan in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-26",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-26-jan-ok-ewan-166481",
+      "status": ""
+    },
+    {
+      "name": "TamoJunto - brand new Samba de Roda band in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-26",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/tue-26-jan-tamojunto-brand-new-samba-de-roda-band-169497",
+      "status": ""
+    },
+    {
       "name": "Almost Monday",
       "genres": [
         "Indie",
@@ -187,6 +1496,204 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.theklabristol.co.uk/gigs/almost-monday/",
+      "status": ""
+    },
+    {
+      "name": "CEEBO in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-27",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-27-jan-ceebo-163373",
+      "status": ""
+    },
+    {
+      "name": "Tummyache in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-27",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-27-jan-tummyache-164890",
+      "status": ""
+    },
+    {
+      "name": "Jean Carn – Free Love: 50 Years of Soul + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-27",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/wed-27-jan-jean-carn-live-free-love-50-years-of-soul-special-guests-166471",
+      "status": ""
+    },
+    {
+      "name": "JP & Capitol Swing in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-27",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/wed-27-jan-jp-capitol-swing-169025",
+      "status": ""
+    },
+    {
+      "name": "Mama’s Broke at The Jam Jar",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-27",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-27-jan-mama-s-broke-158361",
+      "status": ""
+    },
+    {
+      "name": "Mama’s Broke in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-27",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-27-jan-mama-s-broke-158361",
+      "status": ""
+    },
+    {
+      "name": "BIG ASS TRUCK I.E in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-28",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-28-jan-big-ass-truck-i-e--161502",
+      "status": ""
+    },
+    {
+      "name": "Bruno and The Outrageous Methods of Presentation in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-28",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-28-jan-bruno-and-the-outrageous-methods-of-presentation-165460",
+      "status": ""
+    },
+    {
+      "name": "Fireworks play 'Gospel' + Beauty School in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-28",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/thu-28-jan-fireworks-play-gospel-15th-anniversary-beauty-school-158614",
+      "status": ""
+    },
+    {
+      "name": "Jazz Funk Soul Society X Merchant in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-28",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/thu-28-jan-jazz-funk-soul-society-x-merchant-168563",
+      "status": ""
+    },
+    {
+      "name": "Ko Shin Moon at The Jam Jar",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-28",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-28-jan-the-jam-jar-presents-ko-shin-moon-167958",
+      "status": ""
+    },
+    {
+      "name": "Ko Shin Moon in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-28",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-28-jan-the-jam-jar-presents-ko-shin-moon-167958",
+      "status": ""
+    },
+    {
+      "name": "Keywest in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-29",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-29-jan-keywest-138766",
+      "status": ""
+    },
+    {
+      "name": "Deer Tick + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-29",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-29-jan-deer-tick-special-guests-164058",
+      "status": ""
+    },
+    {
+      "name": "Dissonance: The DJ Producer, Equinox, Distant Planet at Strange Brew",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-29",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-29-jan-dissonance-the-dj-producer-equinox-distant-planet-164684",
+      "status": ""
+    },
+    {
+      "name": "Dissonance: The DJ Producer, Equinox, Distant Planet tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-29",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-29-jan-dissonance-the-dj-producer-equinox-distant-planet-164684",
+      "status": ""
+    },
+    {
+      "name": "The Shingalings + DJ Paulo Fernandez til late in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-29",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/fri-29-jan-the-shingalings-dj-paulo-fernandez-til-late--168564",
+      "status": ""
+    },
+    {
+      "name": "Brama in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-29",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-29-jan-brama-support-163926",
       "status": ""
     },
     {
@@ -210,6 +1717,72 @@
       "venue": "Bristol Beacon",
       "tickets": "Not announced",
       "url": "https://bristolbeacon.org/whats-on/this-is-the-kit-2027/",
+      "status": ""
+    },
+    {
+      "name": "A Tribute to The Strokes in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-30",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-30-jan-the-adults-are-talking-a-tribute-to-the-strokes-168248",
+      "status": ""
+    },
+    {
+      "name": "Connor's 30th Birthday Fun Time in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-30",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-30-jan-connor-s-30th-birthday-fun-time-162968",
+      "status": ""
+    },
+    {
+      "name": "Disco Isn't Dead with Bradley Zero tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-30",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-30-jan-disco-isn-t-dead-with-bradley-zero-167043",
+      "status": ""
+    },
+    {
+      "name": "SHING02 + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-30",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-30-jan-shing02-special-guests-166771",
+      "status": ""
+    },
+    {
+      "name": "The Zu Zu Men + DJ Tom Riley til late in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-30",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sat-30-jan-the-zu-zu-men-dj-tom-riley-til-late-169022",
+      "status": ""
+    },
+    {
+      "name": "The Middle Twenty in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-30",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sat-30-jan-the-middle-twenty-165223",
       "status": ""
     },
     {
@@ -238,6 +1811,72 @@
       "status": ""
     },
     {
+      "name": "1000 Rabbits for Missing Link in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-31",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-31-jan-1000-rabbits-for-missing-link-168213",
+      "status": ""
+    },
+    {
+      "name": "Adfeilion in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-31",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-31-jan-adfeilion-166507",
+      "status": ""
+    },
+    {
+      "name": "Mean Ghouls in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-31",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-31-jan-mean-ghouls-167184",
+      "status": ""
+    },
+    {
+      "name": "Riskee & The Ridicule in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-31",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-31-jan-riskee-the-ridicule-165972",
+      "status": ""
+    },
+    {
+      "name": "Nurse / Spike / Ubiquitous Meh / & The New Dark Age in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-31",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sun-31-jan-nurse-spike-ubiquitous-meh-the-new-dark-age-168092",
+      "status": ""
+    },
+    {
+      "name": "LYLE in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-01-31",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sun-31-jan-roast-folk-lyle--169029",
+      "status": ""
+    },
+    {
       "name": "Up Next, ft. – local band showcase",
       "genres": [
         "Local bands",
@@ -250,6 +1889,83 @@
       "tickets": "£10 advance / £10 on the door; 14:00 doors",
       "url": "https://thefleece.co.uk/whats-on/gigs/up-next-ft-2/",
       "status": "MISSED"
+    },
+    {
+      "name": "Head Cloud in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-01",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-1-feb-head-cloud-167684",
+      "status": ""
+    },
+    {
+      "name": "M2TM Heat 1 in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-01",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-1-feb-m2tm-heat-1-164523",
+      "status": ""
+    },
+    {
+      "name": "Foli - Bristol Djembe Players",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-01",
+      "venue": "The Jam Jar",
+      "tickets": "£10.80",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/mon-1-feb-foli-bristol-djembe-players-169260",
+      "status": ""
+    },
+    {
+      "name": "Last Days of Sanity in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-02",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-2-feb-last-days-of-sanity-168856",
+      "status": ""
+    },
+    {
+      "name": "Cikho in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-03",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-3-feb-cikho-169195",
+      "status": ""
+    },
+    {
+      "name": "Katie Gregson-MacLeod in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-03",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-3-feb-katie-gregson-macleod-164907",
+      "status": ""
+    },
+    {
+      "name": "Tommy Lefroy + TROUT in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-03",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/wed-3-feb-tommy-lefroy-trout-164398",
+      "status": ""
     },
     {
       "name": "Ariel Posen",
@@ -265,6 +1981,17 @@
       "status": ""
     },
     {
+      "name": "Prince Daddy & The Hyena in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-04",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-4-feb-prince-daddy-the-hyena-165025",
+      "status": ""
+    },
+    {
       "name": "Ingested",
       "genres": [
         "Live music"
@@ -273,6 +2000,28 @@
       "venue": "The Fleece",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/ingested-tickets/bristol-the-fleece/2027-02-04-18-30",
+      "status": ""
+    },
+    {
+      "name": "Chúpame El Dedo at The Jam Jar",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-04",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-4-feb-ch-pame-el-dedo-166762",
+      "status": ""
+    },
+    {
+      "name": "Chúpame El Dedo in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-04",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-4-feb-ch-pame-el-dedo-166762",
       "status": ""
     },
     {
@@ -289,6 +2038,28 @@
       "status": ""
     },
     {
+      "name": "Ex-Presidents play Nirvana Unplugged + Nevermind in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-05",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-5-feb-ex-presidents-play-nirvana-unplugged-nevermind-153979",
+      "status": ""
+    },
+    {
+      "name": "Trivax in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-05",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-5-feb-trivax-164632",
+      "status": ""
+    },
+    {
       "name": "Sambroso All Stars: The Buena Vista - Bristol",
       "genres": [
         "Live music"
@@ -297,6 +2068,39 @@
       "venue": "Strange Brew",
       "tickets": "£22.50",
       "url": "https://www.skiddle.com/whats-on/Bristol/Strange-Brew/Sambroso-All-Stars-The-Buena-Vista---Bristol/43238109/",
+      "status": ""
+    },
+    {
+      "name": "Sambroso Allstars present The Buena Vista in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-05",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-5-feb-sambroso-allstars-present-the-buena-vista-day-1-friday--168257",
+      "status": ""
+    },
+    {
+      "name": "Earthly Measures with Léna C & Cervo tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-05",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-5-feb-earthly-measures-with-l-na-c-cervo-168864",
+      "status": ""
+    },
+    {
+      "name": "Curbside Lambsear in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-05",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/fri-5-feb-curbside-lambsear-164340",
       "status": ""
     },
     {
@@ -313,6 +2117,28 @@
       "status": ""
     },
     {
+      "name": "Hey Pixies in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-06",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-6-feb-hey-pixies-151237",
+      "status": ""
+    },
+    {
+      "name": "DUBKASM//20TH Stokes Croft Sub Session SPECIAL tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-06",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sat-6-feb-dubkasm-20th-stokes-croft-sub-session-special-169090",
+      "status": ""
+    },
+    {
       "name": "Definitely Oasis",
       "genres": [
         "Tribute",
@@ -323,6 +2149,50 @@
       "venue": "Thekla",
       "tickets": "£16.50",
       "url": "https://www.theklabristol.co.uk/gigs/definitely-oasis/",
+      "status": ""
+    },
+    {
+      "name": "Moscow Death Brigade in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-07",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-7-feb-moscow-death-brigade-163199",
+      "status": ""
+    },
+    {
+      "name": "Torus in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-07",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-7-feb-torus-168995",
+      "status": ""
+    },
+    {
+      "name": "Church Andrews & Matt Davies, Tara Cunningham and Norman Church in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-07",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sun-7-feb-odda-church-andrews-matt-davies-tara-cunningham-and-norman-church-169337",
+      "status": ""
+    },
+    {
+      "name": "Champion Trees in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-07",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sun-7-feb-champion-trees-165527",
       "status": ""
     },
     {
@@ -339,6 +2209,83 @@
       "status": ""
     },
     {
+      "name": "Only Up in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-08",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-8-feb-only-up-168305",
+      "status": ""
+    },
+    {
+      "name": "Calling All Captains in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-09",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-9-feb-calling-all-captains-166816",
+      "status": ""
+    },
+    {
+      "name": "Soak + Support TBC in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-09",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/tue-9-feb-soak-support-tbc-162948",
+      "status": ""
+    },
+    {
+      "name": "Karate Boogaloo in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-09",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/tue-9-feb-erratic-batting-karate-boogaloo-colemine-recs--161795",
+      "status": ""
+    },
+    {
+      "name": "Mothermary in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-10",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-10-feb-mothermary-165868",
+      "status": ""
+    },
+    {
+      "name": "Magic Pony Productions, Elizabeth Davis & more in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-10",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/wed-10-feb-south-of-north-records-magic-pony-productions-elizabeth-davis-more-166758",
+      "status": ""
+    },
+    {
+      "name": "Line Dancing in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-10",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/wed-10-feb-cowboy-my-choreo-line-dancing--169036",
+      "status": ""
+    },
+    {
       "name": "She Wants Revenge",
       "genres": [
         "Live music"
@@ -347,6 +2294,17 @@
       "venue": "The Fleece",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/she-wants-revenge-tickets/bristol-the-fleece/2027-02-10-19-30",
+      "status": ""
+    },
+    {
+      "name": "True Mountain Laurel + Support TBC in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-10",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/wed-10-feb-true-mountain-laurel-support-tbc-162175",
       "status": ""
     },
     {
@@ -360,6 +2318,83 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/do-nothing-tickets/bristol-thekla/2027-02-10-19-00",
+      "status": ""
+    },
+    {
+      "name": "Kino Courts in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-11",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-11-feb-kino-courts-168858",
+      "status": ""
+    },
+    {
+      "name": "WIKI + SUPPORT in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-11",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-11-feb-wiki-support-167709",
+      "status": ""
+    },
+    {
+      "name": "Doon Kanda, Silver Waves, Cement in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-11",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/thu-11-feb-etn-doon-kanda-silver-waves-cement-169166",
+      "status": ""
+    },
+    {
+      "name": "Hilang Child in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-11",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/thu-11-feb-helen-ganya-live-band-support-hilang-child-169017",
+      "status": ""
+    },
+    {
+      "name": "Pancho and Inventory in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-12",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-12-feb-pancho-and-inventory-161686",
+      "status": ""
+    },
+    {
+      "name": "Rialto + Support TBC in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-12",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-12-feb-rialto-support-tbc-163986",
+      "status": ""
+    },
+    {
+      "name": "Tenalach in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-12",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-12-feb-tenalach-167293",
       "status": ""
     },
     {
@@ -387,6 +2422,61 @@
       "status": ""
     },
     {
+      "name": "Echochamber in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-13",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-13-feb-echochamber-165371",
+      "status": ""
+    },
+    {
+      "name": "Pleasure Principles w/ Adam Curtain, Ruby Ruby + Residents tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-13",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-13-feb-pleasure-principles-w-adam-curtain-ruby-ruby-residents-167815",
+      "status": ""
+    },
+    {
+      "name": "Boy Kill Boy in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-13",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-13-feb-boy-kill-boy-164597",
+      "status": ""
+    },
+    {
+      "name": "Carnival with Gustavo Andrade & The Brasukas in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-13",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-13-feb-carnival-with-gustavo-andrade-the-brasukas-167284",
+      "status": ""
+    },
+    {
+      "name": "Kiosk + Buffee + Dolly Thorne + Lifeloose < 3 in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-13",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sat-13-feb-cellar-door-kiosk-buffee-dolly-thorne-lifeloose-3-165872",
+      "status": ""
+    },
+    {
       "name": "Split Dogs",
       "genres": [
         "Live music"
@@ -395,6 +2485,28 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/split-dogs-tickets/bristol-thekla/2027-02-13-18-30",
+      "status": ""
+    },
+    {
+      "name": "Suicide Commando in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-14",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-14-feb-suicide-commando-163104",
+      "status": ""
+    },
+    {
+      "name": "The Velveteers + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-14",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sun-14-feb-the-velveteers-special-guests-163458",
       "status": ""
     },
     {
@@ -433,6 +2545,94 @@
       "status": ""
     },
     {
+      "name": "Ferb in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-16",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-16-feb-ferb-168923",
+      "status": ""
+    },
+    {
+      "name": "Lili Refrain in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-16",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-16-feb-lili-refrain-169231",
+      "status": ""
+    },
+    {
+      "name": "Marta in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-16",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/tue-16-feb-joy-presents-marta-166649",
+      "status": ""
+    },
+    {
+      "name": "Beaux Gris Gris & The Apocalypse in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-17",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-17-feb-beaux-gris-gris-the-apocalypse-155331",
+      "status": ""
+    },
+    {
+      "name": "USA Nails in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-17",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-17-feb-usa-nails-162934",
+      "status": ""
+    },
+    {
+      "name": "Bristol Community Big Band in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-17",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/wed-17-feb-bristol-community-big-band-169031",
+      "status": ""
+    },
+    {
+      "name": "Wes Banderson in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-17",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-17-feb-wes-banderson-152758",
+      "status": ""
+    },
+    {
+      "name": "Holy Motors in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-17",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/wed-17-feb-holy-motors-165529",
+      "status": ""
+    },
+    {
       "name": "Greg Freeman",
       "genres": [
         "Live music"
@@ -444,6 +2644,83 @@
       "status": ""
     },
     {
+      "name": "COLOSSAL SQUID + SUPPORT in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-18",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-18-feb-colossal-squid-support-167126",
+      "status": ""
+    },
+    {
+      "name": "Gyeongsu & June + Reymour in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-18",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/thu-18-feb-gyeongsu-june-reymour-169079",
+      "status": ""
+    },
+    {
+      "name": "Big Squeeze tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-18",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-18-feb-big-squeeze-bristol--168977",
+      "status": ""
+    },
+    {
+      "name": "Harpy in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-19",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-19-feb-harpy-164737",
+      "status": ""
+    },
+    {
+      "name": "One Man Boycott in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-19",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-19-feb-one-man-boycott-166859",
+      "status": ""
+    },
+    {
+      "name": "BAGS INC. presents DJ GODFATHER tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-19",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-19-feb-bags-inc-presents-dj-godfather-detroit--169305",
+      "status": ""
+    },
+    {
+      "name": "BexBlu & Paul Stephan in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-19",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-19-feb-bexblu-paul-stephan-166605",
+      "status": ""
+    },
+    {
       "name": "Bexblu & Paul Stephan World Tour - Bristol",
       "genres": [
         "Live music"
@@ -452,6 +2729,39 @@
       "venue": "Strange Brew",
       "tickets": "£15.00",
       "url": "https://www.skiddle.com/whats-on/Bristol/Strange-Brew/Bexblu--Paul-Stephan-World-Tour---Bristol/43123765/",
+      "status": ""
+    },
+    {
+      "name": "15 Years of Ru Robinson tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-19",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-19-feb-15-years-of-ru-robinson-168033",
+      "status": ""
+    },
+    {
+      "name": "Shniece & Run Come Down in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-19",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-19-feb-shniece-run-come-down-166192",
+      "status": ""
+    },
+    {
+      "name": "Long Tonic in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-19",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/fri-19-feb-long-tonic-166415",
       "status": ""
     },
     {
@@ -468,6 +2778,28 @@
       "status": ""
     },
     {
+      "name": "Ocean Grove in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-20",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-20-feb-ocean-grove-165076",
+      "status": ""
+    },
+    {
+      "name": "Vigilantes in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-20",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-20-feb-vigilantes-167884",
+      "status": ""
+    },
+    {
       "name": "The Gorillaz Experience in Bristol!",
       "genres": [
         "Live music"
@@ -476,6 +2808,28 @@
       "venue": "Lakota",
       "tickets": "£18.00",
       "url": "https://www.skiddle.com/whats-on/Bristol/Lakota/The-Gorillaz-Experience-in-Bristol/42718177/",
+      "status": ""
+    },
+    {
+      "name": "Happy Garden + Mr Fitz til late in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-20",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sat-20-feb-happy-garden-mr-fitz-til-late--169018",
+      "status": ""
+    },
+    {
+      "name": "St. Barbe in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-20",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-20-feb-st-barbe-167299",
       "status": ""
     },
     {
@@ -503,6 +2857,39 @@
       "status": ""
     },
     {
+      "name": "The Bones of J.R. Jones at Exchange",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-21",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-21-feb-the-bones-of-j-r-jones-155456",
+      "status": ""
+    },
+    {
+      "name": "The Bones of J.R. Jones in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-21",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-21-feb-the-bones-of-j-r-jones-155456",
+      "status": ""
+    },
+    {
+      "name": "Bones Ate Arfa in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-22",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-22-feb-bones-ate-arfa-166748",
+      "status": ""
+    },
+    {
       "name": "PISS",
       "genres": [
         "Live music"
@@ -511,6 +2898,39 @@
       "venue": "Electric Bristol",
       "tickets": "Not announced",
       "url": "https://www.headfirstbristol.co.uk/whats-on/electric-bristol/tue-23-feb-joy-presents-piss-168413",
+      "status": ""
+    },
+    {
+      "name": "In Color in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-23",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-23-feb-in-color-161975",
+      "status": ""
+    },
+    {
+      "name": "Yasmine Kabbara-Dolby in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-23",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-23-feb-yasmine-kabbara-dolby-168447",
+      "status": ""
+    },
+    {
+      "name": "PISS + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-23",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/tue-23-feb-upgraded-to-electric-bristol-piss-special-guests-166504",
       "status": ""
     },
     {
@@ -525,6 +2945,28 @@
       "status": ""
     },
     {
+      "name": "MERCY GIRL + SUPPORT in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-24",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-24-feb-mercy-girl-support-162936",
+      "status": ""
+    },
+    {
+      "name": "Muireann Bradley + Ellis Murphy in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-24",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/wed-24-feb-muireann-bradley-ellis-murphy-165505",
+      "status": ""
+    },
+    {
       "name": "The Last Internationale",
       "genres": [
         "Live music"
@@ -533,6 +2975,28 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/the-last-internationale-tickets/bristol-thekla/2027-02-24-18-30",
+      "status": ""
+    },
+    {
+      "name": "Lonely Mountain in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-25",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-25-feb-lonely-mountain-163560",
+      "status": ""
+    },
+    {
+      "name": "Hudson Freeman + Support TBC in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-25",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/thu-25-feb-hudson-freeman-support-tbc-162601",
       "status": ""
     },
     {
@@ -547,6 +3011,17 @@
       "status": ""
     },
     {
+      "name": "Adult Cinema in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-25",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-25-feb-adult-cinema-166312",
+      "status": ""
+    },
+    {
       "name": "Blind Channel",
       "genres": [
         "Live music"
@@ -555,6 +3030,72 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/blind-channel-tickets/bristol-thekla/2027-02-25-18-30",
+      "status": ""
+    },
+    {
+      "name": "The Spook School at Exchange",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-26",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-26-feb-the-spook-school-164328",
+      "status": ""
+    },
+    {
+      "name": "The Spook School in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-26",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-26-feb-the-spook-school-164328",
+      "status": ""
+    },
+    {
+      "name": "Wildernesses in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-26",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-26-feb-wildernesses-167161",
+      "status": ""
+    },
+    {
+      "name": "Victor Jones in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-26",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-26-feb-victor-jones-166180",
+      "status": ""
+    },
+    {
+      "name": "Head Rush Brass Band in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-26",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/fri-26-feb-head-rush-brass-band-169032",
+      "status": ""
+    },
+    {
+      "name": "The Brass Funkeys in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-26",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-26-feb-the-brass-funkeys-167571",
       "status": ""
     },
     {
@@ -569,6 +3110,50 @@
       "status": ""
     },
     {
+      "name": "Asleep At The Helm in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-27",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-27-feb-asleep-at-the-helm-164240",
+      "status": ""
+    },
+    {
+      "name": "Kerrank in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-27",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-27-feb-kerrank--161176",
+      "status": ""
+    },
+    {
+      "name": "Andy Stott + Jerome in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-27",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-27-feb-strange-brew-x-noods-radio-andy-stott-jerome-168152",
+      "status": ""
+    },
+    {
+      "name": "PTS ϟ Lorenzo Senni, DJ Scotch Egg, stargirlmorocco, Mad Girl tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-27",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-27-feb-pts-lorenzo-senni-dj-scotch-egg-stargirlmorocco-mad-girl-167342",
+      "status": ""
+    },
+    {
       "name": "Scientist",
       "genres": [
         "Live music"
@@ -577,6 +3162,28 @@
       "venue": "Thekla",
       "tickets": "£25.00",
       "url": "https://www.gigantic.com/scientist-tickets/bristol-thekla/2027-02-27-18-30",
+      "status": ""
+    },
+    {
+      "name": "Operator Single Launch in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-28",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-28-feb-operator-single-launch-168848",
+      "status": ""
+    },
+    {
+      "name": "Tramhaus in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-02-28",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-28-feb-tramhaus-159886",
       "status": ""
     },
     {
@@ -591,6 +3198,50 @@
       "status": ""
     },
     {
+      "name": "Eleusis in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-01",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-1-mar-eleusis-164503",
+      "status": ""
+    },
+    {
+      "name": "The Vaselines in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-01",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-1-mar-the-vaselines-157360",
+      "status": ""
+    },
+    {
+      "name": "Chanpan in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-02",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-2-mar-chanpan-165228",
+      "status": ""
+    },
+    {
+      "name": "Eric Roberson + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-02",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/tue-2-mar-eric-roberson-special-guests-165199",
+      "status": ""
+    },
+    {
       "name": "Lansdowne",
       "genres": [
         "Live music"
@@ -599,6 +3250,50 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/lansdowne-tickets/bristol-thekla/2027-03-02-18-30",
+      "status": ""
+    },
+    {
+      "name": "Black Doldrums at Exchange",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-03",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-3-mar-black-doldrums-160195",
+      "status": ""
+    },
+    {
+      "name": "Black Doldrums in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-03",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-3-mar-black-doldrums-160195",
+      "status": ""
+    },
+    {
+      "name": "Kerr Mercer in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-03",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-3-mar-kerr-mercer-165808",
+      "status": ""
+    },
+    {
+      "name": "DJ_Dave in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-03",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/wed-3-mar-dj-dave-167099",
       "status": ""
     },
     {
@@ -613,6 +3308,28 @@
       "status": ""
     },
     {
+      "name": "Night Teacher in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-04",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-4-mar-night-teacher-163864",
+      "status": ""
+    },
+    {
+      "name": "PENGSHUi in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-04",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-4-mar-pengshui-167295",
+      "status": ""
+    },
+    {
       "name": "Black Water County",
       "genres": [
         "Live music"
@@ -621,6 +3338,39 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/black-water-county-tickets/bristol-thekla/2027-03-04-18-30",
+      "status": ""
+    },
+    {
+      "name": "NEON FIELDS in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-05",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-5-mar-neon-fields-live-158337",
+      "status": ""
+    },
+    {
+      "name": "Jack Mac's Funk Pack in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-05",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-5-mar-jack-mac-s-funk-pack-168815",
+      "status": ""
+    },
+    {
+      "name": "ROWENA WISE + SUPPORT in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-05",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/fri-5-mar-rowena-wise-support-159899",
       "status": ""
     },
     {
@@ -635,6 +3385,39 @@
       "status": ""
     },
     {
+      "name": "CLATTERS FEST '27 in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-06",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-6-mar-clatters-fest-27-165459",
+      "status": ""
+    },
+    {
+      "name": "Wishy + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-06",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-6-mar-wishy-special-guests-166270",
+      "status": ""
+    },
+    {
+      "name": "Pascual Paso in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-06",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sat-6-mar-pascual-paso-169498",
+      "status": ""
+    },
+    {
       "name": "Loveletter",
       "genres": [
         "Live music"
@@ -643,6 +3426,17 @@
       "venue": "The Croft",
       "tickets": "£10.00",
       "url": "https://www.skiddle.com/whats-on/Bristol/The-Croft/Loveletter/43122833/",
+      "status": ""
+    },
+    {
+      "name": "AMAMERE in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-06",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-6-mar-ghanaian-independence-day-amamere-168898",
       "status": ""
     },
     {
@@ -657,6 +3451,17 @@
       "status": ""
     },
     {
+      "name": "Dutch Uncles in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-07",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-7-mar-dutch-uncles-165198",
+      "status": ""
+    },
+    {
       "name": "Steve N Seagulls",
       "genres": [
         "Live music"
@@ -665,6 +3470,17 @@
       "venue": "The Fleece",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/steve-n-seagulls-tickets/bristol-the-fleece/2027-03-07-19-00",
+      "status": ""
+    },
+    {
+      "name": "AK Patterson in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-07",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sun-7-mar-ak-patterson-166626",
       "status": ""
     },
     {
@@ -679,6 +3495,17 @@
       "status": ""
     },
     {
+      "name": "Saults in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-09",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/tue-9-mar-saults-167179",
+      "status": ""
+    },
+    {
       "name": "The Rare Occasions",
       "genres": [
         "Live music"
@@ -690,6 +3517,39 @@
       "status": ""
     },
     {
+      "name": "Kat Abel + Leo Nathan in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-10",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-10-mar-kat-abel-leo-nathan-165032",
+      "status": ""
+    },
+    {
+      "name": "The Howlers in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-10",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-10-mar-the-howlers-155476",
+      "status": ""
+    },
+    {
+      "name": "Jim E Brown + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-10",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/wed-10-mar-jim-e-brown-special-guests-164477",
+      "status": ""
+    },
+    {
       "name": "PeelingFlesh",
       "genres": [
         "Live music"
@@ -698,6 +3558,17 @@
       "venue": "The Prospect Building",
       "tickets": "£26.50",
       "url": "https://www.skiddle.com/whats-on/Bristol/The-Prospect-Building/PeelingFlesh/42831927/",
+      "status": ""
+    },
+    {
+      "name": "Your Mate's Ex in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-11",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-11-mar-your-mate-s-ex-166118",
       "status": ""
     },
     {
@@ -723,6 +3594,61 @@
       "status": ""
     },
     {
+      "name": "Big Band of Boom in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-12",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-12-mar-big-band-of-boom-164700",
+      "status": ""
+    },
+    {
+      "name": "The Faith Estate in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-12",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-12-mar-the-faith-estate-168857",
+      "status": ""
+    },
+    {
+      "name": "The Meffs + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-12",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-12-mar-the-meffs-special-guests-163463",
+      "status": ""
+    },
+    {
+      "name": "Xaman X + DJs til late in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-12",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/fri-12-mar-xaman-x-djs-til-late--169033",
+      "status": ""
+    },
+    {
+      "name": "System 7 - in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-12",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-12-mar-system-7-live-167232",
+      "status": ""
+    },
+    {
       "name": "Chris Helme (The Seahorses)",
       "genres": [
         "Live music"
@@ -731,6 +3657,17 @@
       "venue": "The Louisiana",
       "tickets": "£18.00",
       "url": "https://www.skiddle.com/whats-on/Bristol/The-Louisiana-Bristol/Chris-Helme-The-Seahorses/42700163/",
+      "status": ""
+    },
+    {
+      "name": "Oliver Thomas + Southline + Tommy and the mariners in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-12",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/fri-12-mar-oliver-thomas-southline-tommy-and-the-mariners-160974",
       "status": ""
     },
     {
@@ -756,6 +3693,61 @@
       "status": ""
     },
     {
+      "name": "GNOD / SMOTE / THE SHITS at Strange Brew",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-13",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-13-mar-gnod-smote-the-shits-164676",
+      "status": ""
+    },
+    {
+      "name": "GNOD / SMOTE / THE SHITS in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-13",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-13-mar-gnod-smote-the-shits-164676",
+      "status": ""
+    },
+    {
+      "name": "Renegade Brass Band + DJs til late in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-13",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sat-13-mar-renegade-brass-band-djs-til-late--168640",
+      "status": ""
+    },
+    {
+      "name": "Luna Marble & Fire In Her Eyes in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-13",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-13-mar-luna-marble-fire-in-her-eyes-166565",
+      "status": ""
+    },
+    {
+      "name": "Ken Yates + ERNIE in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-13",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sat-13-mar-ken-yates-ernie-160406",
+      "status": ""
+    },
+    {
       "name": "Solemn Brigham",
       "genres": [
         "Hip-hop",
@@ -769,6 +3761,39 @@
       "status": "MISSED"
     },
     {
+      "name": "Iglu & Hartly in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-15",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-15-mar-iglu-hartly-164386",
+      "status": ""
+    },
+    {
+      "name": "Aqualung + Support TBC in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-16",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/tue-16-mar-aqualung-support-tbc-167088",
+      "status": ""
+    },
+    {
+      "name": "Sutej Singh in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-16",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/tue-16-mar-sutej-singh-166258",
+      "status": ""
+    },
+    {
       "name": "Kojaque",
       "genres": [
         "Live music"
@@ -777,6 +3802,28 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/kojaque-tickets/bristol-thekla/2027-03-16-18-30",
+      "status": ""
+    },
+    {
+      "name": "Blackout Problems in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-17",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-17-mar-blackout-problems-165045",
+      "status": ""
+    },
+    {
+      "name": "Roxanne de Bastion in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-17",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-17-mar-roxanne-de-bastion-164705",
       "status": ""
     },
     {
@@ -791,6 +3838,72 @@
       "status": ""
     },
     {
+      "name": "Collect 200 in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-18",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-18-mar-collect-200-166509",
+      "status": ""
+    },
+    {
+      "name": "The Fargo Railroad Company in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-18",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-18-mar-the-fargo-railroad-company-169075",
+      "status": ""
+    },
+    {
+      "name": "Funke and The Two Tone Baby in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-19",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-19-mar-funke-and-the-two-tone-baby-163334",
+      "status": ""
+    },
+    {
+      "name": "Andy Irvine at Bristol Folk House",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-19",
+      "venue": "Gigs And Live Music",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-folk-house/fri-19-mar-andy-irvine-163648",
+      "status": ""
+    },
+    {
+      "name": "Snayx + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-19",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-19-mar-snayx-special-guests-164834",
+      "status": ""
+    },
+    {
+      "name": "Konkolo Orchestra in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-19",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-19-mar-the-jam-jar-presents-konkolo-orchestra-167680",
+      "status": ""
+    },
+    {
       "name": "Erotic Secrets Of Pompeii",
       "genres": [
         "Live music"
@@ -799,6 +3912,17 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/erotic-secrets-of-pompeii-tickets/bristol-thekla/2027-03-19-18-30",
+      "status": ""
+    },
+    {
+      "name": "Eggfest 2027 in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-20",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-20-mar-eggfest-2027-168983",
       "status": ""
     },
     {
@@ -824,6 +3948,17 @@
       "status": ""
     },
     {
+      "name": "AJJ in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-21",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-21-mar-youth-anthems-ajj-165802",
+      "status": ""
+    },
+    {
       "name": "Dirty Sound Magnet",
       "genres": [
         "Live music"
@@ -832,6 +3967,39 @@
       "venue": "The Fleece",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/dirty-sound-magnet-tickets/bristol-the-fleece/2027-03-21-19-00",
+      "status": ""
+    },
+    {
+      "name": "Chaosbay in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-21",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sun-21-mar-chaosbay-164926",
+      "status": ""
+    },
+    {
+      "name": "Jeffrey Silverstein + Support TBC in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-22",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/mon-22-mar-jeffrey-silverstein-support-tbc-162957",
+      "status": ""
+    },
+    {
+      "name": "Hope Of The States in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-23",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-23-mar-hope-of-the-states-161802",
       "status": ""
     },
     {
@@ -846,6 +4014,94 @@
       "status": ""
     },
     {
+      "name": "The Menstrual Cramps in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-24",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-24-mar-the-menstrual-cramps-166458",
+      "status": ""
+    },
+    {
+      "name": "Violencia in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-24",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-24-mar-violencia-167999",
+      "status": ""
+    },
+    {
+      "name": "BLACK | LAKES in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-25",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-25-mar-black-lakes-162962",
+      "status": ""
+    },
+    {
+      "name": "Munki in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-25",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/thu-25-mar-munki-168343",
+      "status": ""
+    },
+    {
+      "name": "Lindigo in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-25",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-25-mar-the-jam-jar-presents-lindigo-169041",
+      "status": ""
+    },
+    {
+      "name": "Gorerotted in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-26",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-26-mar-gorerotted-167230",
+      "status": ""
+    },
+    {
+      "name": "Outta Pocket in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-26",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-26-mar-outta-pocket-169333",
+      "status": ""
+    },
+    {
+      "name": "Big Squeeze tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-26",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-26-mar-big-squeeze-bristol--169042",
+      "status": ""
+    },
+    {
       "name": "Wille The Bandits",
       "genres": [
         "Live music"
@@ -854,6 +4110,39 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/wille-the-bandits-tickets/bristol-thekla/2027-03-26-18-30",
+      "status": ""
+    },
+    {
+      "name": "Acid Mothers Temple / Japanese Television / Barbican Estate at Lost Horizon",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-27",
+      "venue": "Gigs And Live Music",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/losthorizon/sat-27-mar-acid-mothers-temple-japanese-television-barbican-estate-168091",
+      "status": ""
+    },
+    {
+      "name": "Strung Out + gob in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-27",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-27-mar-strung-out-gob-167593",
+      "status": ""
+    },
+    {
+      "name": "Beheaded in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-28",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-28-mar-beheaded-166730",
       "status": ""
     },
     {
@@ -868,6 +4157,28 @@
       "status": ""
     },
     {
+      "name": "Slumber in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-29",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-29-mar-slumber-168458",
+      "status": ""
+    },
+    {
+      "name": "The Ergs in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-29",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-29-mar-the-ergs-160872",
+      "status": ""
+    },
+    {
       "name": "The Kairos",
       "genres": [
         "Live music"
@@ -876,6 +4187,39 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/the-kairos-tickets/bristol-thekla/2027-03-29-19-00",
+      "status": ""
+    },
+    {
+      "name": "LOVE IS NOISE in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-30",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-30-mar-love-is-noise-168498",
+      "status": ""
+    },
+    {
+      "name": "WAKE in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-30",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-30-mar-wake-165369",
+      "status": ""
+    },
+    {
+      "name": "Dermot Henry + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-30",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/tue-30-mar-dermot-henry-special-guests-167207",
       "status": ""
     },
     {
@@ -890,6 +4234,39 @@
       "status": ""
     },
     {
+      "name": "Black Marble + Support TBC in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-31",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/wed-31-mar-black-marble-support-tbc-165250",
+      "status": ""
+    },
+    {
+      "name": "LULUC + SUPPORT in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-31",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-31-mar-luluc-support-168918",
+      "status": ""
+    },
+    {
+      "name": "Meryl Streek in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-01",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-1-apr-meryl-streek-166066",
+      "status": ""
+    },
+    {
       "name": "Iluka",
       "genres": [
         "Live music"
@@ -898,6 +4275,28 @@
       "venue": "The Fleece",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/iluka-tickets/bristol-the-fleece/2027-04-01-19-30",
+      "status": ""
+    },
+    {
+      "name": "HIGH PARASITE & NAILED TO OBSCURITY in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-02",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-2-apr-high-parasite-nailed-to-obscurity-169103",
+      "status": ""
+    },
+    {
+      "name": "Saccade, April 2-4 at Various Venues, Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-02",
+      "venue": "Gigs And Live Music",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/various-venues-bristol/fri-2-apr-accidental-meetings-saccade-april-2-4-168507",
       "status": ""
     },
     {
@@ -915,6 +4314,17 @@
       "status": "MISSED"
     },
     {
+      "name": "Heavy Metal Yoga Retreat",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-03",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-3-apr-heavy-metal-yoga-retreat-168901",
+      "status": ""
+    },
+    {
       "name": "downcast - Exchange Basement, Bristol",
       "genres": [
         "Live music"
@@ -923,6 +4333,17 @@
       "venue": "Exchange",
       "tickets": "£10.00",
       "url": "https://www.skiddle.com/whats-on/Bristol/Exchange-Bristol/downcast---Exchange-Basement-Bristol/43195166/",
+      "status": ""
+    },
+    {
+      "name": "The Undercover Hippy + Special Guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-03",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-3-apr-the-undercover-hippy-special-guests-167733",
       "status": ""
     },
     {
@@ -937,6 +4358,28 @@
       "status": ""
     },
     {
+      "name": "Three For Silver in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-04",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-4-apr-three-for-silver-163200",
+      "status": ""
+    },
+    {
+      "name": "ANTICHRIST SIEGE MACHINE in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-05",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-5-apr-antichrist-siege-machine-167886",
+      "status": ""
+    },
+    {
       "name": "Prima Queen",
       "genres": [
         "Live music"
@@ -945,6 +4388,28 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/prima-queen-tickets/bristol-thekla/2027-04-05-19-00",
+      "status": ""
+    },
+    {
+      "name": "Hallan in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-06",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-6-apr-hallan-165881",
+      "status": ""
+    },
+    {
+      "name": "Apes of the State + Pigeon Pit at Loco Klub",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-06",
+      "venue": "Gigs And Live Music",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/loco-klub/tue-6-apr-apes-of-the-state-pigeon-pit-165577",
       "status": ""
     },
     {
@@ -959,6 +4424,28 @@
       "status": ""
     },
     {
+      "name": "Dead on A Sunday in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-08",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-8-apr-dead-on-a-sunday-165273",
+      "status": ""
+    },
+    {
+      "name": "Cactus Lee in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-08",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/thu-8-apr-cactus-lee-166860",
+      "status": ""
+    },
+    {
       "name": "Mosh Spice (Spice Girls Metal Tribute) - Exchange, Bristol",
       "genres": [
         "Live music"
@@ -967,6 +4454,17 @@
       "venue": "Exchange",
       "tickets": "£15.00",
       "url": "https://www.skiddle.com/whats-on/Bristol/Exchange-Bristol/Mosh-Spice-Spice-Girls-Metal-Tribute---Exchange-Bristol/42461167/",
+      "status": ""
+    },
+    {
+      "name": "Tara Lily in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-09",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-9-apr-tara-lily-167305",
       "status": ""
     },
     {
@@ -992,6 +4490,17 @@
       "status": ""
     },
     {
+      "name": "Outer Town Festival 2027 in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-10",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-10-apr-outer-town-festival-2027-165717",
+      "status": ""
+    },
+    {
       "name": "Lila Ike - live in Bristol",
       "genres": [
         "Live music"
@@ -1014,6 +4523,28 @@
       "status": ""
     },
     {
+      "name": "The Parachute Testers in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-13",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-13-apr-the-parachute-testers-164312",
+      "status": ""
+    },
+    {
+      "name": "RIP Magic + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-13",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/tue-13-apr-rip-magic-special-guests-166186",
+      "status": ""
+    },
+    {
       "name": "Lynks",
       "genres": [
         "Live music"
@@ -1022,6 +4553,17 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/lynks-tickets/bristol-thekla/2027-04-13-18-30",
+      "status": ""
+    },
+    {
+      "name": "Charm of Finches in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-14",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-14-apr-charm-of-finches-166868",
       "status": ""
     },
     {
@@ -1036,6 +4578,17 @@
       "status": ""
     },
     {
+      "name": "Lightning Bug in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-15",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-15-apr-lightning-bug-166899",
+      "status": ""
+    },
+    {
       "name": "Deco",
       "genres": [
         "Live music"
@@ -1047,6 +4600,39 @@
       "status": ""
     },
     {
+      "name": "Bureau De Change in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-16",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-16-apr-bureau-de-change-167236",
+      "status": ""
+    },
+    {
+      "name": "Shanghai Treason + Support in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-16",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-16-apr-shanghai-treason-support-154450",
+      "status": ""
+    },
+    {
+      "name": "Ryley Walker + Julien Desprez in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-16",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-16-apr-ryley-walker-trio-julien-desprez-166732",
+      "status": ""
+    },
+    {
       "name": "Mansur Brown",
       "genres": [
         "Live music"
@@ -1055,6 +4641,50 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/mansur-brown-tickets/bristol-thekla/2027-04-16-18-30",
+      "status": ""
+    },
+    {
+      "name": "Gen and the Degenerates + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-17",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-17-apr-gen-and-the-degenerates-special-guests-161687",
+      "status": ""
+    },
+    {
+      "name": "Birty + DJ Alchemyth til late in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-17",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sat-17-apr-birty-dj-alchemyth-til-late--169035",
+      "status": ""
+    },
+    {
+      "name": "Total Hip Replacement & Anyankofo in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-17",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-17-apr-total-hip-replacement-anyankofo-169104",
+      "status": ""
+    },
+    {
+      "name": "Slate + Support TBC in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-17",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sat-17-apr-slate-support-tbc-167670",
       "status": ""
     },
     {
@@ -1102,6 +4732,61 @@
       "status": ""
     },
     {
+      "name": "Rhododendron in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-19",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/mon-19-apr-joy-presents-rhododendron-167066",
+      "status": ""
+    },
+    {
+      "name": "GENITAL SHAME at Exchange",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-20",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-20-apr-genital-shame-166655",
+      "status": ""
+    },
+    {
+      "name": "GENITAL SHAME in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-20",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-20-apr-genital-shame-166655",
+      "status": ""
+    },
+    {
+      "name": "GENITAL SHAME at Exchange",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-20",
+      "venue": "Gigs And Live Music",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-20-apr-genital-shame-166655",
+      "status": ""
+    },
+    {
+      "name": "IRON LUNG / SARSOUR / GILDED CAGE / BYFORD DOLPHIN INCIDENT in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-20",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/tue-20-apr-iron-lung-sarsour-gilded-cage-byford-dolphin-incident-169157",
+      "status": ""
+    },
+    {
       "name": "Alfie Jukes",
       "genres": [
         "Live music"
@@ -1110,6 +4795,17 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/alfie-jukes-tickets/bristol-thekla/2027-04-20-18-30",
+      "status": ""
+    },
+    {
+      "name": "Lust For Youth in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-21",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-21-apr-lust-for-youth-168361",
       "status": ""
     },
     {
@@ -1124,6 +4820,28 @@
       "status": ""
     },
     {
+      "name": "The Doris Brendel Band & Haze in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-22",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-22-apr-the-doris-brendel-band-haze-165910",
+      "status": ""
+    },
+    {
+      "name": "Big Squeeze tickets",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-22",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-22-apr-big-squeeze-bristol--169043",
+      "status": ""
+    },
+    {
       "name": "Darren Kiely",
       "genres": [
         "Live music"
@@ -1132,6 +4850,28 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/darren-kiely-tickets/bristol-thekla/2027-04-22-18-30",
+      "status": ""
+    },
+    {
+      "name": "Electric Swing Circus in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-23",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-23-apr-electric-swing-circus-165282",
+      "status": ""
+    },
+    {
+      "name": "Nównøis • TASTE IT + El Knight + zenobiasounds in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-23",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-23-apr-n-wn-is-taste-it-live-el-knight-zenobiasounds-167568",
       "status": ""
     },
     {
@@ -1146,6 +4886,28 @@
       "status": ""
     },
     {
+      "name": "Stick in The Wheel at Strange Brew",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-24",
+      "venue": "Gigs And Live Music",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-24-apr-stick-in-the-wheel-166995",
+      "status": ""
+    },
+    {
+      "name": "Stick in The Wheel in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-24",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-24-apr-stick-in-the-wheel-166995",
+      "status": ""
+    },
+    {
       "name": "The Twang",
       "genres": [
         "Live music"
@@ -1154,6 +4916,17 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/the-twang-tickets/bristol-thekla/2027-04-24-18-30",
+      "status": ""
+    },
+    {
+      "name": "Gypsy Pistoleros + Crystal Pistol in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-26",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-26-apr-gypsy-pistoleros-crystal-pistol-169023",
       "status": ""
     },
     {
@@ -1193,6 +4966,39 @@
       "status": ""
     },
     {
+      "name": "Nizlopi in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-27",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/tue-27-apr-nizlopi-164130",
+      "status": ""
+    },
+    {
+      "name": "Cheap Dirty Horse in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-28",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-28-apr-cheap-dirty-horse-165883",
+      "status": ""
+    },
+    {
+      "name": "King Falcon in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-28",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-28-apr-king-falcon-167060",
+      "status": ""
+    },
+    {
       "name": "Vapors Of Morphine",
       "genres": [
         "Live music"
@@ -1204,6 +5010,28 @@
       "status": ""
     },
     {
+      "name": "VENUS GRRRLS in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-29",
+      "venue": "Exchange",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-29-apr-venus-grrrls-155417",
+      "status": ""
+    },
+    {
+      "name": "Goblin Band in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-29",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-29-apr-goblin-band-168569",
+      "status": ""
+    },
+    {
       "name": "Arxx",
       "genres": [
         "Live music"
@@ -1212,6 +5040,17 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/arxx-tickets/bristol-thekla/2027-04-29-18-30",
+      "status": ""
+    },
+    {
+      "name": "Bess Atwell + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-30",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-30-apr-bess-atwell-special-guests-168191",
       "status": ""
     },
     {
@@ -1234,6 +5073,17 @@
       "venue": "Strange Brew",
       "tickets": "Not announced",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-1-may-scott-lavene-support-tbc-167836",
+      "status": ""
+    },
+    {
+      "name": "Jam on the Horizon 2027 in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-01",
+      "venue": "The Jam Jar",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-1-may-jam-on-the-horizon-2027-154558",
       "status": ""
     },
     {
@@ -1263,6 +5113,17 @@
       "tickets": "£32; 18:30 doors",
       "url": "https://www.theklabristol.co.uk/gigs/the-orb-2/",
       "status": "MISSED"
+    },
+    {
+      "name": "Paul Smith + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-03",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/mon-3-may-paul-smith-maximo-park-special-guests-167107",
+      "status": ""
     },
     {
       "name": "Cherryholt",
@@ -1342,6 +5203,17 @@
       "status": ""
     },
     {
+      "name": "River Roots in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-09",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sun-9-may-roast-folk-river-roots-167997",
+      "status": ""
+    },
+    {
       "name": "Valley",
       "genres": [
         "Live music"
@@ -1353,6 +5225,28 @@
       "status": ""
     },
     {
+      "name": "Reinis Jaunais & The Flamenco Thief in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-12",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/wed-12-may-reinis-jaunais-the-flamenco-thief-169522",
+      "status": ""
+    },
+    {
+      "name": "Sync24 + AES Dana in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-13",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/thu-13-may-sync24-aes-dana-163999",
+      "status": ""
+    },
+    {
       "name": "Glasvegas",
       "genres": [
         "Live music"
@@ -1361,6 +5255,17 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/glasvegas-tickets/bristol-thekla/2027-05-13-18-30",
+      "status": ""
+    },
+    {
+      "name": "Hyphen + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-14",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-14-may-hyphen-special-guests-168041",
       "status": ""
     },
     {
@@ -1377,6 +5282,72 @@
       "tickets": "Ticketing announced; 18+; 13:00–23:00",
       "url": "https://visitbristol.co.uk/event/where-we-belong-festival/389350301/",
       "status": "MISSED"
+    },
+    {
+      "name": "ICHI at The Cube",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-15",
+      "venue": "Gigs And Live Music",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-cube/sat-15-may-ichi-166977",
+      "status": ""
+    },
+    {
+      "name": "Sam Amidon + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-15",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-15-may-sam-amidon-special-guests-167952",
+      "status": ""
+    },
+    {
+      "name": "Azhaar & Global Wave in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-17",
+      "venue": "The Canteen",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/mon-17-may-azhaar-global-wave-169024",
+      "status": ""
+    },
+    {
+      "name": "The Grogans + special guests in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-18",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/tue-18-may-the-grogans-special-guests-167035",
+      "status": ""
+    },
+    {
+      "name": "Cerys Hafana - Greenbank Folk Club at St Anne's Church Eastville",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-21",
+      "venue": "Gigs And Live Music",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/st-anne-s-church-eastville/fri-21-may-cerys-hafana-greenbank-folk-club-166423",
+      "status": ""
+    },
+    {
+      "name": "Karma Sheen in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-21",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/fri-21-may-karma-sheen-168373",
+      "status": ""
     },
     {
       "name": "Tom A Smith",
@@ -1412,6 +5383,17 @@
       "status": ""
     },
     {
+      "name": "Dutch Mustard - Surrender To Love Tour - Bristol in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-27",
+      "venue": "The Louisiana",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/thu-27-may-dutch-mustard-surrender-to-love-tour-bristol-166774",
+      "status": ""
+    },
+    {
       "name": "FEET",
       "genres": [
         "Indie",
@@ -1424,6 +5406,17 @@
       "tickets": "£16; 18:30 doors",
       "url": "https://www.theklabristol.co.uk/gigs/feet-4/",
       "status": "MISSED"
+    },
+    {
+      "name": "An Evening With Robert Forster",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-28",
+      "venue": "Strange Brew",
+      "tickets": "£32.40",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-28-may-an-evening-with-robert-forster-166064",
+      "status": ""
     },
     {
       "name": "Love Saves The Day 2027",
@@ -1440,6 +5433,17 @@
       "tickets": "Tickets on sale; 29–30 May; 18+",
       "url": "https://www.lovesavestheday.org/",
       "status": "MISSED"
+    },
+    {
+      "name": "Dot 2 Dot Festival 2027 in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-29",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-29-may-dot-2-dot-festival-2027-167702",
+      "status": ""
     },
     {
       "name": "Dot To Dot Festival 2027",
@@ -1463,6 +5467,17 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/the-black-seeds-tickets/bristol-thekla/2027-06-02-18-30",
+      "status": ""
+    },
+    {
+      "name": "Shez Raja ft. Guthrie Govan in Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-06-04",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-4-jun-shez-raja-ft-guthrie-govan-168979",
       "status": ""
     },
     {
@@ -1828,11 +5843,10 @@
       "status": ""
     }
   ],
-  "refreshedAt": "2026-12-22T18:14:17.798888+00:00",
-  "sourcesChecked": 14,
-  "sourcesFailed": 4,
+  "refreshedAt": "2026-12-22T18:15:50.978349+00:00",
+  "sourcesChecked": 20,
+  "sourcesFailed": 3,
   "sourceErrors": [
-    "https://gigxchange.app/gigs/directory/bristol?page=2: HTTP Error 503: Service Unavailable",
     "https://www.theklabristol.co.uk/live/: HTTP Error 403: Forbidden",
     "https://www.ticketmaster.co.uk/venue/254650: HTTP Error 403: Forbidden",
     "https://thefleece.co.uk/whats-on/gigs/: HTTP Error 403: Forbidden"
