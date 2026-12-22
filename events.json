@@ -399,7 +399,7 @@
         "Live music"
       ],
       "date": "2027-02-12",
-      "venue": "Louisiana Bristol",
+      "venue": "The Louisiana",
       "tickets": "£15.00",
       "url": "https://www.skiddle.com/whats-on/Bristol/Louisiana-Bristol/Holy-Coves-Spring-Tour-2027---Bristol/43127546/",
       "status": ""
@@ -458,7 +458,7 @@
         "Live music"
       ],
       "date": "2027-02-15",
-      "venue": "Lost Horizon HQ",
+      "venue": "Lost Horizon",
       "tickets": "£20.00",
       "url": "https://www.skiddle.com/whats-on/Bristol/Lost-Horizon-HQ/Obie-Trice-Live-At-Lost-Horizon/43224426/",
       "status": ""
@@ -572,7 +572,7 @@
       ],
       "date": "2027-02-25",
       "venue": "The Fleece",
-      "tickets": "Not announced",
+      "tickets": "£22.00",
       "url": "https://www.gigantic.com/signs-of-the-swarm-tickets/bristol-the-fleece/2027-02-25-19-00",
       "status": ""
     },
@@ -605,7 +605,7 @@
       ],
       "date": "2027-02-27",
       "venue": "Thekla",
-      "tickets": "Not announced",
+      "tickets": "£25.00",
       "url": "https://www.gigantic.com/scientist-tickets/bristol-thekla/2027-02-27-18-30",
       "status": ""
     },
@@ -769,7 +769,7 @@
         "Live music"
       ],
       "date": "2027-03-12",
-      "venue": "The Louisiana Bristol",
+      "venue": "The Louisiana",
       "tickets": "£18.00",
       "url": "https://www.skiddle.com/whats-on/Bristol/The-Louisiana-Bristol/Chris-Helme-The-Seahorses/42700163/",
       "status": ""
@@ -939,7 +939,7 @@
         "Live music"
       ],
       "date": "2027-04-03",
-      "venue": "Exchange Bristol",
+      "venue": "Exchange",
       "tickets": "£10.00",
       "url": "https://www.skiddle.com/whats-on/Bristol/Exchange-Bristol/downcast---Exchange-Basement-Bristol/43195166/",
       "status": ""
@@ -983,7 +983,7 @@
         "Live music"
       ],
       "date": "2027-04-09",
-      "venue": "Exchange Bristol",
+      "venue": "Exchange",
       "tickets": "£15.00",
       "url": "https://www.skiddle.com/whats-on/Bristol/Exchange-Bristol/Mosh-Spice-Spice-Girls-Metal-Tribute---Exchange-Bristol/42461167/",
       "status": ""
@@ -1240,17 +1240,6 @@
       "status": "MISSED"
     },
     {
-      "name": "Fred Wesley and the New JB's",
-      "genres": [
-        "Live music"
-      ],
-      "date": "2027-05-04",
-      "venue": "The Trinity Centre",
-      "tickets": "£33.50",
-      "url": "https://www.skiddle.com/whats-on/Bristol/The-Trinity-Centre/Fred-Wesley-and-the-New-JBs/43126966/",
-      "status": ""
-    },
-    {
       "name": "Cherryholt",
       "genres": [
         "Live music"
@@ -1259,6 +1248,17 @@
       "venue": "Thekla",
       "tickets": "Not announced",
       "url": "https://www.gigantic.com/cherryholt-tickets/bristol-thekla/2027-05-04-18-30",
+      "status": ""
+    },
+    {
+      "name": "Fred Wesley and the New JB's",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-04",
+      "venue": "Trinity Centre",
+      "tickets": "£33.50",
+      "url": "https://www.skiddle.com/whats-on/Bristol/The-Trinity-Centre/Fred-Wesley-and-the-New-JBs/43126966/",
       "status": ""
     },
     {
@@ -1759,7 +1759,7 @@
       "status": ""
     }
   ],
-  "refreshedAt": "2026-12-22T17:20:30.255582+00:00",
+  "refreshedAt": "2026-12-22T18:09:37.108861+00:00",
   "sourcesChecked": 15,
   "sourcesFailed": 3,
   "sourceErrors": [
