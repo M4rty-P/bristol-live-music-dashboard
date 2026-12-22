@@ -1722,7 +1722,7 @@
             : ' · unpriced events hidden');
         $('genreText').textContent =
           I.length === genres.length
-            ? 'All genres selected'
+            ? `All ${genres.length} genres selected`
             : I.length
               ? `${I.length} of ${genres.length} genres selected`
               : 'No genres selected — showing all events';
@@ -1730,7 +1730,7 @@
           I.length === genres.length ? 'Deselect all' : 'Select all';
         $('venueText').textContent =
           V.length === venues.length
-            ? 'All venues selected'
+            ? `All ${venues.length} venues selected`
             : V.length
               ? `${V.length} of ${venues.length} venues selected`
               : 'No venues selected — showing all events';
