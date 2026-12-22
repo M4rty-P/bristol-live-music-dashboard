@@ -3860,6 +3860,17 @@
       "status": ""
     },
     {
+      "name": "Andy Irvine at Bristol Folk House",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-19",
+      "venue": "Bristol Folk House",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-folk-house/fri-19-mar-andy-irvine-163648",
+      "status": ""
+    },
+    {
       "name": "Funke and The Two Tone Baby in Bristol",
       "genres": [
         "Live music"
@@ -4124,6 +4135,17 @@
       "status": ""
     },
     {
+      "name": "Acid Mothers Temple / Japanese Television / Barbican Estate at Lost Horizon",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-03-27",
+      "venue": "Lost Horizon",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/losthorizon/sat-27-mar-acid-mothers-temple-japanese-television-barbican-estate-168091",
+      "status": ""
+    },
+    {
       "name": "Strung Out + gob in Bristol",
       "genres": [
         "Live music"
@@ -4314,6 +4336,17 @@
       "status": "MISSED"
     },
     {
+      "name": "Saccade, April 2-4 at Various Venues, Bristol",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-02",
+      "venue": "Various venues",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/various-venues-bristol/fri-2-apr-accidental-meetings-saccade-april-2-4-168507",
+      "status": ""
+    },
+    {
       "name": "Heavy Metal Yoga Retreat",
       "genres": [
         "Live music"
@@ -4408,6 +4441,17 @@
       ],
       "date": "2027-04-06",
       "venue": "Gigs And Live Music",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/loco-klub/tue-6-apr-apes-of-the-state-pigeon-pit-165577",
+      "status": ""
+    },
+    {
+      "name": "Apes of the State + Pigeon Pit at Loco Klub",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-06",
+      "venue": "Loco Klub",
       "tickets": "Not announced",
       "url": "https://www.headfirstbristol.co.uk/whats-on/loco-klub/tue-6-apr-apes-of-the-state-pigeon-pit-165577",
       "status": ""
@@ -4897,6 +4941,17 @@
       "status": ""
     },
     {
+      "name": "Stick in The Wheel at Strange Brew",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-04-24",
+      "venue": "Strange Brew",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-24-apr-stick-in-the-wheel-166995",
+      "status": ""
+    },
+    {
       "name": "Stick in The Wheel in Bristol",
       "genres": [
         "Live music"
@@ -5306,6 +5361,17 @@
       "status": ""
     },
     {
+      "name": "ICHI at The Cube",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-15",
+      "venue": "The Cube",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-cube/sat-15-may-ichi-166977",
+      "status": ""
+    },
+    {
       "name": "Azhaar & Global Wave in Bristol",
       "genres": [
         "Live music"
@@ -5334,6 +5400,17 @@
       ],
       "date": "2027-05-21",
       "venue": "Gigs And Live Music",
+      "tickets": "Not announced",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/st-anne-s-church-eastville/fri-21-may-cerys-hafana-greenbank-folk-club-166423",
+      "status": ""
+    },
+    {
+      "name": "Cerys Hafana - Greenbank Folk Club at St Anne's Church Eastville",
+      "genres": [
+        "Live music"
+      ],
+      "date": "2027-05-21",
+      "venue": "St Anne's Church, Eastville",
       "tickets": "Not announced",
       "url": "https://www.headfirstbristol.co.uk/whats-on/st-anne-s-church-eastville/fri-21-may-cerys-hafana-greenbank-folk-club-166423",
       "status": ""
@@ -5843,7 +5920,7 @@
       "status": ""
     }
   ],
-  "refreshedAt": "2026-12-22T18:16:30.702088+00:00",
+  "refreshedAt": "2026-12-22T18:17:48.032490+00:00",
   "sourcesChecked": 20,
   "sourcesFailed": 3,
   "sourceErrors": [
