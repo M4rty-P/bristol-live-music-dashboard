@@ -3,6 +3,7 @@
 # Generated event data is committed even when it is a new untracked file.
 import datetime as dt
 import html
+from html.parser import HTMLParser
 import json
 import re
 import time
@@ -107,6 +108,94 @@ def event_from(item, source_url):
     return {"name": name, "genres": genres, "date": date.isoformat(),
             "venue": venue, "tickets": tickets, "url": url, "status": ""}
 
+class ListingParser(HTMLParser):
+    """Capture visible text and links so ticket pages without JSON-LD can be read."""
+    BLOCKS = {"br", "p", "div", "li", "h1", "h2", "h3", "h4", "section", "article"}
+
+    def __init__(self):
+        super().__init__()
+        self.parts, self.links, self.active, self.length = [], [], None, 0
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag in self.BLOCKS:
+            self._append("\n")
+        if tag == "a" and attrs.get("href"):
+            self.active = {"href": urllib.parse.urljoin("https://www.gigantic.com", attrs["href"]),
+                           "start": self.length, "text": ""}
+
+    def handle_endtag(self, tag):
+        if tag in self.BLOCKS:
+            self._append("\n")
+        if tag == "a" and self.active:
+            self.active["end"] = self.length
+            self.links.append(self.active)
+            self.active = None
+
+    def handle_data(self, data):
+        self._append(data)
+
+    def _append(self, value):
+        self.parts.append(value)
+        self.length += len(value)
+        if self.active is not None:
+            self.active["text"] += value
+
+    def text(self):
+        return html.unescape(" ".join("".join(self.parts).split()))
+
+
+def gigantic_events(page, source_url):
+    """Extract dated event cards from Gigantic venue pages without JSON-LD."""
+    parser = ListingParser()
+    parser.feed(page)
+    visible = parser.text()
+    if not visible:
+        return []
+    venue = "Thekla" if "/thekla" in source_url.lower() else "The Fleece"
+    dates = re.compile(
+        r"\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\.?\s+"
+        r"(\d{1,2})(?:st|nd|rd|th)?\s+"
+        r"(January|February|March|April|May|June|July|August|September|October|November|December)\s+(20\d{2})\b",
+        re.I)
+    months = {name.lower(): number for number, name in enumerate(
+        ("January", "February", "March", "April", "May", "June",
+         "July", "August", "September", "October", "November", "December"), 1)}
+    results = []
+    for match in dates.finditer(visible):
+        try:
+            date = dt.date(int(match.group(3)), months[match.group(2).lower()], int(match.group(1)))
+        except ValueError:
+            continue
+        if date.isoformat() < TODAY:
+            continue
+        pos = match.start()
+        candidates = [link for link in parser.links
+                      if abs(((link.get("start", 0) + link.get("end", 0)) // 2) - pos) < 900]
+        candidates.sort(key=lambda link: abs(((link.get("start", 0) + link.get("end", 0)) // 2) - pos))
+        chosen = None
+        for link in candidates:
+            href = link.get("href", "")
+            label = " ".join(link.get("text", "").split()).strip()
+            if ("gigantic.com" not in urllib.parse.urlparse(href).netloc.lower()
+                    or "/venue/" in href or not label
+                    or label.lower() in {"book tickets", "find more tickets & information",
+                                          "contact venue for tickets", "join waiting list"}):
+                continue
+            if len(label) > 3:
+                chosen = (label, href)
+                break
+        if not chosen:
+            continue
+        name, url = chosen
+        name = re.sub(r"\s+", " ", html.unescape(name)).strip(" -|")
+        if not name or name.lower() in {"thekla", "the fleece", "bristol"}:
+            continue
+        results.append({"name": name, "genres": ["Live music"], "date": date.isoformat(),
+                        "venue": venue, "tickets": "Not announced", "url": url, "status": ""})
+    return results
+
+
 def seed_events():
     source = INDEX.read_text(encoding="utf-8")
     match = re.search(r"const initialData = \[(.*?)\n      \];", source, re.S)
@@ -146,6 +235,8 @@ def main():
                 event = event_from(item, source)
                 if event:
                     discovered.append(event)
+            if "gigantic.com/venue/bristol/" in source:
+                discovered.extend(gigantic_events(page, source))
         except Exception as exc:
             failed.append(f"{source}: {exc}")
         time.sleep(0.25)
