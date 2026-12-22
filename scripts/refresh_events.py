@@ -288,13 +288,13 @@ def headfirst_events(page, source_url):
         if not venue or OUTSIDE.search(venue):
             continue
         after = body[link.get("end", link.get("start", 0)):link.get("end", link.get("start", 0)) + 260]
-        tag_match = re.search(r"—\\s*[^\\n]+\\n+([^\\n]+)", after)
+        tag_match = re.search(r"—\s*[^\n]+\n+([^\n]+)", after)
         tag_line = tag_match.group(1).casefold() if tag_match else ""
-        music_tags = re.search(r"\\b(rock|indie|pop|folk|jazz|metal|punk|blues|reggae|soul|funk|electronic|techno|house|disco|drum and bass|dnb|hip hop|rap|ska|world|afrobeat|ambient|country|classical|opera|singer-songwriter|r&b|gospel|dub|ska|grime|garage|psych|shoegaze|post-punk|hardcore|latin|salsa|cumbia|brass|bluegrass)\\b", tag_line)
-        non_music = re.search(r"\\b(comedy|theatre|theater|stand-up|poetry|workshops?|classes|yoga|film|talks?|discussion|art fair|visual art|markets?|exhibition)\\b", tag_line)
+        music_tags = re.search(r"\b(rock|indie|pop|folk|jazz|metal|punk|blues|reggae|soul|funk|electronic|techno|house|disco|drum and bass|dnb|hip hop|rap|ska|world|afrobeat|ambient|country|classical|opera|singer-songwriter|r&b|gospel|dub|ska|grime|garage|psych|shoegaze|post-punk|hardcore|latin|salsa|cumbia|brass|bluegrass)\b", tag_line)
+        non_music = re.search(r"\b(comedy|theatre|theater|stand-up|poetry|workshops?|classes|yoga|film|talks?|discussion|art fair|visual art|markets?|exhibition)\b", tag_line)
         if non_music and not music_tags:
             continue
-        genres = [x for x in re.split(r"\\s+", tag_line) if x][:6] or ["Live music"]
+        genres = [x for x in re.split(r"\s+", tag_line) if x][:6] or ["Live music"]
         key = (artist_key(title), event_date.isoformat(), title_key(venue))
         if key in seen:
             continue
