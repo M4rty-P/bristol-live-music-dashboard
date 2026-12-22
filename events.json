@@ -5245,7 +5245,7 @@
         "Outdoor concert"
       ],
       "date": "2027-05-15",
-      "venue": "Bristol Amphitheatre, Canons Marsh",
+      "venue": "Lloyds Amphitheatre",
       "tickets": "Ticketing announced; 18+; 13:00–23:00",
       "url": "https://visitbristol.co.uk/event/where-we-belong-festival/389350301/",
       "status": "MISSED"
@@ -5514,7 +5514,7 @@
         "Outdoor concert"
       ],
       "date": "2027-06-22",
-      "venue": "Canons Marsh Amphitheatre",
+      "venue": "Lloyds Amphitheatre",
       "tickets": "On sale; age 5+ (under-16s with adult)",
       "url": "https://www.bristolsounds.co.uk/2027/bastille-bristol-2027-06-22",
       "status": "MISSED"
@@ -5528,7 +5528,7 @@
         "Outdoor concert"
       ],
       "date": "2027-06-23",
-      "venue": "Canons Marsh Amphitheatre",
+      "venue": "Lloyds Amphitheatre",
       "tickets": "On sale; age 5+ (under-16s with adult)",
       "url": "https://www.bristolsounds.co.uk/2027/king-gizzard-the-lizard-wizard-bristol-2027-06-23",
       "status": "MISSED"
@@ -5542,7 +5542,7 @@
         "Outdoor concert"
       ],
       "date": "2027-06-25",
-      "venue": "Canons Marsh Amphitheatre",
+      "venue": "Lloyds Amphitheatre",
       "tickets": "On sale; age 5+ (under-16s with adult)",
       "url": "https://www.bristolsounds.co.uk/2027/roni-size-reprazent-bristol-2027-06-25",
       "status": "MISSED"
@@ -5556,7 +5556,7 @@
         "Outdoor concert"
       ],
       "date": "2027-06-26",
-      "venue": "Canons Marsh Amphitheatre",
+      "venue": "Lloyds Amphitheatre",
       "tickets": "Presale listed; general sale timing on event page; age 5+",
       "url": "https://www.bristolsounds.co.uk/2027/the-war-on-drugs-bristol-2027-06-26",
       "status": "MISSED"
@@ -5570,7 +5570,7 @@
         "Outdoor concert"
       ],
       "date": "2027-06-27",
-      "venue": "Canons Marsh Amphitheatre",
+      "venue": "Lloyds Amphitheatre",
       "tickets": "Ticketing listed; price/availability may change; age 5+",
       "url": "https://www.bristolsounds.co.uk/2027/paul-heaton-bristol-2027-06-27",
       "status": "MISSED"
@@ -5810,7 +5810,7 @@
       "status": ""
     }
   ],
-  "refreshedAt": "2026-12-22T18:28:07.390009+00:00",
+  "refreshedAt": "2026-12-22T18:28:58.892889+00:00",
   "sourcesChecked": 20,
   "sourcesFailed": 3,
   "sourceErrors": [
