@@ -340,8 +340,8 @@ def title_key(value):
 
 def artist_key(value):
     value = str(value or "").casefold()
-    value = re.split(r"\\s+\\+\\s+|\\s+\\(|\\s+-\\s+", value, maxsplit=1)[0]
-    value = re.sub(r"\\b(live|in|bristol|tickets?|tour|legacy)\\b", " ", value)
+    value = re.split(r"\s+\+\s+|\s+\(|\s+-\s+", value, maxsplit=1)[0]
+    value = re.sub(r"\b(live|in|bristol|tickets?|tour|legacy)\b", " ", value)
     return re.sub(r"[^a-z0-9]", "", value)
 
 def main():
