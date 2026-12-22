@@ -495,7 +495,7 @@
       <div class="refresh-status" id="refreshStatus" aria-live="polite"></div>
       <div class="filters">
         <div class="control">
-          <label for="search">Search</label
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px"><label for="search">Search</label><button id="clearFilters" type="button">Clear filters</button></div>
           ><div class="search-wrap">
             <input
               id="search"
@@ -1850,6 +1850,15 @@
           priceMax.value = priceMin.value;
         render();
       });
+      $('clearFilters').onclick = () => {
+        search.value = '';
+        genreList.querySelectorAll('input').forEach(box => { box.checked = true; });
+        venueList.querySelectorAll('input').forEach(box => { box.checked = true; });
+        if (!priceMin.disabled) priceMin.value = priceMin.min;
+        if (!priceMax.disabled) priceMax.value = priceMax.max;
+        includeUnpriced.checked = true;
+        render();
+      };
       $('searchClear').onclick = () => {
         search.value = '';
         render();
