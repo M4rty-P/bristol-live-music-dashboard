@@ -580,10 +580,18 @@ def split_event_artists(title):
     value = re.sub(r"\s+in Bristol\s*$", "", value, flags=re.I)
     value = re.sub(r"\s+(?:tickets?|live)\s*$", "", value, flags=re.I)
     value = re.sub(r"^(?:live presents?:?\s*|presenting:?\s*)", "", value, flags=re.I)
-    # Only explicit billing separators count as evidence of multiple acts.
-    # Ampersands are retained: they commonly occur inside a single act name.
-    # Only explicit billing separators indicate a multi-act event.
+    # Explicit billing separators and clearly formatted comma line-ups identify
+    # multi-act events. Keep ampersands inside ordinary band names intact.
     parts = re.split(r"\s+(?:\+|/|with|w/|b2b|vs\.?|versus|\|\|?)\s+", value, flags=re.I)
+    if len(parts) == 1 and re.search(r"\s//\s", value):
+        parts = re.split(r"\s+//\s+", value)
+    if len(parts) == 1 and (value.count(",") >= 2 or re.search(r"[:–—-].*,", value)):
+        tail = re.split(r"[:–—]\s*| - ", value, maxsplit=1)[-1]
+        candidate_parts = [x.strip() for x in re.split(r",\s*|\s+and\s+", tail, flags=re.I) if x.strip()]
+        if len(candidate_parts) >= 2:
+            parts = candidate_parts
+    if len(parts) == 1 and re.search(r"\s+&\s+(?:friends|more)\b", value, re.I):
+        parts = re.split(r"\s+&\s+", value, maxsplit=1)
     parts = [re.sub(r"\s+in Bristol\s*$", "", x, flags=re.I).strip(" -–—") for x in parts]
     parts = [re.sub(r"\s+at\s+The\s+.+$", "", x, flags=re.I).strip() for x in parts]
     return [x for x in parts if x]
