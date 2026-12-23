@@ -559,6 +559,14 @@ def valid_event_record(event):
     name = " ".join(str(event.get("name") or "").split()).strip()
     if re.search(r"\b(yoga|workshops?|classes|poetry|comedy|stand-up|theatre|theater|film|talks?|art fair|visual art|market|course|retreat|slow fashion)\b", name, re.I):
         return False
+    # Reject non-music art sessions, but retain music events by artists whose
+    # names contain "Art" when the listing contains clear performance evidence.
+    description = str(event.get("eventDescription") or "")
+    if re.search(r"\bart\b", name, re.I) and not re.search(
+        r"\b(?:live music|live band|concert|musician|performer|live set|support act|dj set)\b",
+        description, re.I
+    ):
+        return False
     if not name or name.casefold() in {
         "on sale soon", "register", "gift cards", "music", "genre", "home",
         "tickets", "book tickets", "last few tickets", "the grove, bristol, bs14rb",
