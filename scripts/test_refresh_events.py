@@ -5,6 +5,7 @@ from refresh_events import (
     genres_from_description,
     mb_key,
     split_event_artists,
+    description_candidate_urls,
     ARTIST_GENRE_OVERRIDES,
     ticket_details_from_description,
     valid_event_record,
@@ -269,6 +270,18 @@ class GenreClassificationTests(unittest.TestCase):
             split_event_artists("Asleep At The Helm"),
             ["Asleep At The Helm"],
         )
+
+    def test_thekla_description_uses_accessible_gigantic_ticket_page_first(self):
+        urls = description_candidate_urls(
+            {
+                "url": "https://www.theklabristol.co.uk/gigs/the-rezillos-3/",
+                "eventPages": [
+                    {"url": "https://www.theklabristol.co.uk/gigs/the-rezillos-3/"},
+                    {"url": "https://www.gigantic.com/the-rezillos-tickets/bristol-thekla/2027-01-15-19-00"},
+                ],
+            }
+        )
+        self.assertTrue(urls[0].startswith("https://www.gigantic.com/"))
 
     def test_verified_artist_overrides_cover_known_acts(self):
         expected = {
