@@ -5016,7 +5016,9 @@
         "Chris Tofu Mbe",
         "Tripl3 B & The Troubl3 Mak3rs"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "genres": [
         "Pop"
       ],
@@ -17263,7 +17265,7 @@
       "Soul"
     ]
   },
-  "refreshedAt": "2026-12-23T12:11:42.192994+00:00",
+  "refreshedAt": "2026-12-23T12:15:47.933818+00:00",
   "sourcesChecked": 16,
   "sourcesFailed": 0,
   "sourceErrors": []
