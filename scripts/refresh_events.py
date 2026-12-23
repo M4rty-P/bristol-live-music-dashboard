@@ -420,7 +420,10 @@ def event_page_candidates(item, event_url, source_url):
     for candidate in (event_url, source_url):
         if not candidate or not url_host(candidate):
             continue
-        kind = page_type(candidate, performer_host, organiser_host)
+        # A source/listing page must not be promoted to artist/promoter merely
+        # because its host also hosts the performer profile. Only the event URL
+        # itself can inherit that relationship.
+        kind = page_type(candidate, performer_host, organiser_host) if candidate == event_url and candidate != source_url else page_type(candidate)
         if kind and not any(x["url"] == candidate for x in candidates):
             candidates.append({"url": candidate, "type": kind})
     return candidates
@@ -486,6 +489,24 @@ def event_page_matches(event, page, candidate_url=""):
     return name_in_page or title_ratio >= 0.72 or word_coverage >= 0.82
 
 
+def event_page_type(url, page, event):
+    """Use matching page JSON-LD to distinguish artist/promoter event pages."""
+    for item in jsonld_events(page):
+        performer = item.get("performer") or {}
+        organiser = item.get("organizer") or item.get("organiser") or {}
+        if isinstance(performer, list):
+            performer = performer[0] if performer else {}
+        if isinstance(organiser, list):
+            organiser = organiser[0] if organiser else {}
+        performer_host = url_host(performer.get("url")) if isinstance(performer, dict) else ""
+        organiser_host = url_host(organiser.get("url")) if isinstance(organiser, dict) else ""
+        if performer_host or organiser_host:
+            kind = page_type(url, performer_host, organiser_host)
+            if kind in ("artist", "promoter"):
+                return kind
+    return page_type(url)
+
+
 def search_result_urls(page, base_url="https://html.duckduckgo.com"):
     """Extract ordinary HTTPS result URLs from DuckDuckGo's HTML response."""
     parser = ListingParser(base_url)
@@ -518,6 +539,7 @@ def discover_event_pages(event):
         str(event.get("name") or ""),
         str(event.get("date") or ""),
         str(event.get("venue") or ""),
+        " ".join((event.get("artists") or [])[:2]),
         "Bristol event tickets",
     ])
     search_url = "https://html.duckduckgo.com/html/?" + urllib.parse.urlencode({"q": query})
@@ -540,7 +562,7 @@ def discover_event_pages(event):
         except Exception:
             return None
         if event_page_matches(event, page, url):
-            return {"url": url, "type": page_type(url)}
+            return {"url": url, "type": event_page_type(url, page, event)}
         return None
 
     verified = []
@@ -1463,7 +1485,10 @@ def main():
     payload = {"events": events, "artistGenres": artist_genres,
                "refreshedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
                "sourcesChecked": checked, "sourcesFailed": len(failed),
-               "sourceErrors": failed[:10]}
+               "sourceErrors": failed[:10],
+               "pageDiscoveryChecked": discovery_checked,
+               "pageDiscoveryAdded": discovery_added,
+               "eventsWithMultipleEventPages": sum(1 for event in events if len(event.get("eventPages") or []) > 1)}
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Published {len(events)} future events; {checked}/{len(SOURCES)} sources responded.")
     if failed:
