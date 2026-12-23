@@ -433,6 +433,22 @@ class GenreClassificationTests(unittest.TestCase):
         self.assertEqual(result["genres"], ["Ska"])
         self.assertNotEqual(result["genres"], ["Various"])
 
+    def test_artist_influences_do_not_override_event_or_feed_genre(self):
+        result = classify_event_genres(
+            {
+                "name": "Electronic live set",
+                "artists": ["Example Artist"],
+                "sourceGenres": ["Electronic"],
+                "eventDescription": (
+                    "The artist draws on jazz, blues and funk influences "
+                    "within an electronic live set."
+                ),
+            },
+            {},
+        )
+        self.assertEqual(result["genres"], ["Electronic"])
+        self.assertEqual(result["otherGenres"], [])
+
     def test_event_genre_sequence_overrides_conflicting_feed_tag(self):
         result = classify_event_genres(
             {
