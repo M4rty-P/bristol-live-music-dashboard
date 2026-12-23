@@ -156,9 +156,9 @@ DESCRIPTION_GENRE_HINTS = [
 ]
 
 
-def fetch(url):
+def fetch(url, timeout=22):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/ld+json"})
-    with urllib.request.urlopen(req, timeout=22) as response:
+    with urllib.request.urlopen(req, timeout=timeout) as response:
         if response.status >= 400:
             raise RuntimeError(f"HTTP {response.status}")
         return response.read().decode("utf-8", "replace")
@@ -383,7 +383,9 @@ def page_type(url, performer_host="", organiser_host=""):
     )):
         return "venue"
     if any(host == h or host.endswith("." + h) for h in (
-        "gigantic.com", "ticketmaster.co.uk", "livenation.co.uk", "skiddle.com"
+        "gigantic.com", "ticketmaster.co.uk", "livenation.co.uk", "skiddle.com",
+        "residentadvisor.net", "ra.co", "dice.fm", "eventbrite.com",
+        "eventbrite.co.uk", "ents24.com", "ticketweb.uk", "seetickets.com"
     )):
         return "ticket"
     return "listing"
@@ -507,7 +509,7 @@ def discover_event_pages(event):
     ])
     search_url = "https://html.duckduckgo.com/html/?" + urllib.parse.urlencode({"q": query})
     try:
-        search_page = fetch(search_url)
+        search_page = fetch(search_url, timeout=10)
     except Exception as exc:
         print(f"Event-page search skipped for {event.get('name')!r}: {exc}")
         return []
@@ -518,18 +520,25 @@ def discover_event_pages(event):
     candidates = [
         url for url in search_result_urls(search_page)
         if url not in existing and url != event.get("url")
-    ][:8]
-    verified = []
-    for url in candidates:
+    ][:6]
+    def inspect(url):
         try:
-            page = fetch(url)
+            page = fetch(url, timeout=10)
         except Exception:
-            continue
+            return None
         if event_page_matches(event, page, url):
-            verified.append({"url": url, "type": page_type(url)})
-            if len(verified) >= 3:
-                break
-        time.sleep(0.15)
+            return {"url": url, "type": page_type(url)}
+        return None
+
+    verified = []
+    with ThreadPoolExecutor(max_workers=4) as executor:
+        futures = [executor.submit(inspect, url) for url in candidates]
+        for future in as_completed(futures):
+            candidate = future.result()
+            if candidate:
+                verified.append(candidate)
+                if len(verified) >= 2:
+                    break
     return verified
 
 
@@ -1266,7 +1275,7 @@ def main():
     discovery_queue.sort(key=lambda item: str(item.get("pageDiscoveryCheckedAt") or ""))
     discovery_checked = 0
     discovery_added = 0
-    for event in discovery_queue[:24]:
+    for event in discovery_queue[:12]:
         event["pageDiscoveryCheckedAt"] = discovery_now.isoformat()
         candidates = discover_event_pages(event)
         discovery_checked += 1
