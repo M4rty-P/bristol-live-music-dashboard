@@ -1651,7 +1651,7 @@
         includeUnpriced = $('includeUnpriced');
       const eventPrices = e => {
         const ticketText = String(e.tickets || '').trim();
-        if (/^(?:free(?:\s+(?:entry|admission))?|no cover)$/i.test(ticketText)) return [0];
+        if (/^(?:free(?:\s+(?:entry|admission))?(?: before .*)?|no cover)$/i.test(ticketText)) return [0];
         // Booking fees are not ticket prices and must not affect the slider.
         const basePriceText = ticketText.split(/\bbooking fee\b/i)[0];
         return [...basePriceText.matchAll(/£\s*([\d,]+(?:\.\d{1,2})?)/g)]
