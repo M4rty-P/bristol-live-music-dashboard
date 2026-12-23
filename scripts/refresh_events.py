@@ -64,7 +64,8 @@ EVENT_TITLE_GENRE_HINTS = [
     (re.compile(r"\b(indie|shoegaze)\b", re.I), "Indie"),
     (re.compile(r"\b(jazz|bebop|swing)\b", re.I), "Jazz"),
     (re.compile(r"\b(blues)\b", re.I), "Blues"),
-    (re.compile(r"\b(reggae|ska|rocksteady|lovers rock)\b", re.I), "Reggae"),
+    (re.compile(r"\bska\b", re.I), "Ska"),
+    (re.compile(r"\b(reggae|rocksteady|lovers rock)\b", re.I), "Reggae"),
     (re.compile(r"\bdancehall\b", re.I), "Dancehall"),
     (re.compile(r"\bdub\b", re.I), "Dub"),
     (re.compile(r"\b(drum ?& ?bass|drum and bass|dnb)\b", re.I), "Drum and bass"),
@@ -96,7 +97,7 @@ DESCRIPTION_GENRE_HINTS = [
     (re.compile(r"(?<!lovers )\brock\b", re.I), "Rock"),
     (re.compile(r"\b(electronic|electronica|synth-pop|synthpop)\b", re.I), "Electronic"),
     (re.compile(r"\btechno\b", re.I), "Techno"),
-    (re.compile(r"\b(deep house|house music|house DJ|house night|house set|house party)\b", re.I), "House"),
+    (re.compile(r"\b(deep house|underground house|house in all its forms|house music|house DJ|house night|house set|house party)\b", re.I), "House"),
     (re.compile(r"\b(drum & bass|drum and bass|dnb)\b", re.I), "Drum and bass"),
     (re.compile(r"\bjungle\b", re.I), "Jungle"),
     (re.compile(r"\bgarage\b", re.I), "Garage"),
@@ -115,6 +116,10 @@ DESCRIPTION_GENRE_HINTS = [
     (re.compile(r"\b(samba|salsa|cumbia|latin)\b", re.I), "Latin"),
     (re.compile(r"\bdisco\b", re.I), "Disco"),
     (re.compile(r"\b(ambient|drone)\b", re.I), "Ambient"),
+    (re.compile(r"\bpsychedelic\b", re.I), "Psychedelic"),
+    (re.compile(r"\b(electroclash|ghettotech)\b", re.I), "Electronic"),
+    (re.compile(r"\bsoukous\b", re.I), "Soukous"),
+    (re.compile(r"\bbroken beats?\b", re.I), "Broken beat"),
     (re.compile(r"\b(shoegaze|dream pop)\b", re.I), "Shoegaze"),
     (re.compile(r"\b(emo|emocore)\b", re.I), "Emo"),
     (re.compile(r"\b(math rock|post-rock)\b", re.I), "Post-rock"),
@@ -750,16 +755,20 @@ def classify_event_genres(event, artist_genres):
     if description_genres:
         source_genres = description_genres
     variety_signal = bool(re.search(
-        r"\b(?:open mic|all forms of|multi[- ]genre|genre[- ]spanning|"
-        r"takeover|variety night)\b",
+        r"\b(?:all forms of|multi[- ]genre|genre[- ]spanning|"
+        r"takeover|variety night|eclectic mix|genre[- ]bending|mash[- ]?up style)\b",
         description, re.I
     ))
     dj_or_open_format = bool(re.search(
         r"\b(?:dj|djs|takeover|open mic|live jam|clubnight|club night)\b",
         title + " " + description, re.I
     ))
+    open_mic_without_genre = bool(
+        re.search(r"\bopen mic\b", title + " " + description, re.I)
+        and not description_genres and not source_genres
+    )
     mixed_dj_event = dj_or_open_format and (
-        variety_signal or len(description_genres) >= 4
+        variety_signal or len(description_genres) >= 4 or open_mic_without_genre
     )
 
     per_act = [credible_genres(artist_genres.get(mb_key(act), [])) for act in acts]
