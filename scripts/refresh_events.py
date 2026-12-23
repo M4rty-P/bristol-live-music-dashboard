@@ -408,6 +408,25 @@ def page_type(url, performer_host="", organiser_host=""):
 PAGE_PRIORITY = {"artist": 0, "promoter": 1, "venue": 2, "ticket": 3, "listing": 4}
 
 
+def normalise_event_page_types(event):
+    """Correct legacy artist/promoter labels on known venue and ticket domains."""
+    pages = event.get("eventPages") or []
+    for item in pages:
+        if not isinstance(item, dict) or not item.get("url"):
+            continue
+        known_kind = page_type(item["url"])
+        if known_kind in ("venue", "ticket"):
+            item["type"] = known_kind
+        elif item.get("type") not in PAGE_PRIORITY:
+            item["type"] = known_kind or "listing"
+    if pages:
+        event["eventPages"] = pages
+        event["url"] = sorted(
+            pages, key=lambda item: PAGE_PRIORITY.get(item.get("type"), 9)
+        )[0]["url"]
+    return event
+
+
 def event_page_candidates(item, event_url, source_url):
     performer = item.get("performer") or {}
     organiser = item.get("organizer") or item.get("organiser") or {}
@@ -1304,6 +1323,9 @@ def main():
                     combined.append(candidate)
             old["eventPages"] = combined
             old["url"] = sorted(combined, key=lambda x: PAGE_PRIORITY.get(x.get("type"), 9))[0]["url"]
+    for event in merged.values():
+        normalise_event_page_types(event)
+
     # Discover independent event pages in a bounded, rotating batch. A candidate
     # is stored only after its own page confirms the exact date, venue and event
     # title; search snippets and artist homepages are never treated as evidence.
