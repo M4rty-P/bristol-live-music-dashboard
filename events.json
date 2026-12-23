@@ -258,12 +258,14 @@
       ],
       "performerNames": [],
       "otherGenres": [
+        "Ska",
         "Reggae",
         "Dancehall",
         "Soul",
         "Funk",
         "Latin",
-        "Disco"
+        "Disco",
+        "Soukous"
       ],
       "genreEtAl": true,
       "eventDescription": "Buy The Jam Jar NYE - Tropical Heatwave tickets directly from their Bristol clubnight promoter for £15+£1.20. Passes valid Thursday 31st December at The Jam Jar in Bristol. We With live music from Congolese Soukous sensation Kasai Masai! \"Sell out warning! A typically uproarious outernational NYE offering from the Jam Jar hive: Kasai Masai pulse with raw joy and cultural pride, spinning Congolese folkloric traditions into bright, rhythmic soukous and rumba. Rewire your brain with these UK ambassadors, and with much more TBA, this is the only place to see 2027 in FFO: Madalitso Band, Santrofi, King Sunny Ade.\" Join the Headfirst mailing list for our unbiased recommendations. A clubnight held at The Jam Jar on New Years Eve . The event starts at 21:00 . We're back with another famous Jam Jar New Year's bash, with live music, takeovers and DJ sets across 2 rooms. THE JAM JAR NYE - Tropical Heatwave! 9pm - 4am The Jam Jar, Bristol 18+ Tickets via headfirst - check entry time restrictions MAIN ROOM - THE JAM JAR KASAI MASAI - Live Congolese Soukous band IKAMBA - Afrohouse & electropical beats RIESH TAFARI - Dancehall & Bashment RU ROBINSON - African, Caribbean & Latin party grooves ROOM 2 - TWENDE TAKEOVER Ska, soul, funk, reggae, rocksteady, disco, salsa, cumbia, highlife SOJEBE RUBBA ALEX",
@@ -418,7 +420,7 @@
       "performerNames": [],
       "otherGenres": [
         "Garage",
-        "Reggae",
+        "Ska",
         "Dancehall",
         "Soul",
         "Funk",
@@ -554,7 +556,7 @@
     {
       "name": "The Singer/Songwriter Sessions",
       "genres": [
-        "Various"
+        "Folk"
       ],
       "date": "2027-01-04",
       "venue": "The Canteen",
@@ -575,7 +577,6 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Folk",
         "Acoustic"
       ],
       "genreEtAl": true,
@@ -1238,7 +1239,7 @@
     {
       "name": "Punks for Malawi",
       "genres": [
-        "Punk"
+        "Various"
       ],
       "date": "2027-01-11",
       "venue": "Exchange",
@@ -1259,6 +1260,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
+        "Punk",
         "Emo"
       ],
       "genreEtAl": true,
@@ -1853,6 +1855,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
+        "Ska",
         "Reggae",
         "Dub",
         "Soul",
@@ -1991,7 +1994,8 @@
         "Post-punk",
         "Indie",
         "Rock",
-        "Blues"
+        "Blues",
+        "Psychedelic"
       ],
       "genreEtAl": true,
       "eventDescriptionAttempts": 4,
@@ -2300,7 +2304,7 @@
       "otherGenres": [
         "Jazz",
         "Blues",
-        "Reggae",
+        "Ska",
         "Latin"
       ],
       "genreEtAl": true,
@@ -2573,6 +2577,7 @@
       "otherGenres": [
         "Rock",
         "Ambient",
+        "Psychedelic",
         "Post-rock"
       ],
       "genreEtAl": true,
@@ -2930,6 +2935,7 @@
       "otherGenres": [
         "Folk",
         "Soul",
+        "Psychedelic",
         "Acoustic"
       ],
       "genreEtAl": true,
@@ -3093,6 +3099,7 @@
         "Pop",
         "Rock",
         "Disco",
+        "Psychedelic",
         "Shoegaze",
         "Experimental"
       ],
@@ -3333,7 +3340,7 @@
     {
       "name": "Beautiful People presents: DÉEP BRISTOL",
       "genres": [
-        "Uncategorised"
+        "House"
       ],
       "date": "2027-01-22",
       "venue": "The Jam Jar",
@@ -4038,6 +4045,7 @@
         "Soul",
         "Funk",
         "Disco",
+        "Psychedelic",
         "Shoegaze"
       ],
       "genreEtAl": true,
@@ -4823,6 +4831,7 @@
       "performerNames": [],
       "otherGenres": [
         "Ambient",
+        "Psychedelic",
         "Experimental"
       ],
       "genreEtAl": true,
@@ -5706,7 +5715,8 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Latin"
+        "Latin",
+        "Psychedelic"
       ],
       "genreEtAl": true,
       "eventDescriptionAttempts": 4,
@@ -5738,7 +5748,8 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Latin"
+        "Latin",
+        "Psychedelic"
       ],
       "genreEtAl": true,
       "eventDescriptionAttempts": 4,
@@ -5898,7 +5909,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Reggae",
+        "Ska",
         "Country",
         "Latin"
       ],
@@ -5937,7 +5948,9 @@
         "Techno",
         "Jazz",
         "Soul",
-        "Afrobeat"
+        "Afrobeat",
+        "Psychedelic",
+        "Broken beat"
       ],
       "genreEtAl": true,
       "eventDescriptionAttempts": 4,
@@ -6299,7 +6312,8 @@
       "performerNames": [],
       "otherGenres": [
         "Jazz",
-        "Latin"
+        "Latin",
+        "Psychedelic"
       ],
       "genreEtAl": true,
       "eventDescriptionAttempts": 4,
@@ -6404,6 +6418,7 @@
         "Soul",
         "Funk",
         "Disco",
+        "Soukous",
         "Classical"
       ],
       "genreEtAl": true,
@@ -6600,7 +6615,7 @@
     {
       "name": "Kino Courts",
       "genres": [
-        "Uncategorised"
+        "Psychedelic"
       ],
       "date": "2027-02-11",
       "venue": "Exchange",
@@ -6958,7 +6973,7 @@
     {
       "name": "Boy Kill Boy",
       "genres": [
-        "Uncategorised"
+        "Electronic"
       ],
       "date": "2027-02-13",
       "venue": "Strange Brew",
@@ -7399,7 +7414,8 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Rock"
+        "Rock",
+        "Psychedelic"
       ],
       "genreEtAl": true,
       "eventDescription": "Buy USA Nails tickets directly from their Bristol gig promoter for £15+£1.20. Passes valid Wednesday 17th February at Exchange in Bristol. USA Nails Routine Flesh intimate album release show in Exchange With support from Mould \"Sell out warning! Blistering post-hardcore sonic assault! This is how we like our bands! USA Nails deliver that winning combo of snotty vocals, menacing guitar feedback and feral drumming to such a damaging degree that it’s borderline psychedelic. Essential FFO: Metz, Unsane, Cocaine Piss, Mclusky.\" Join the Headfirst mailing list for our unbiased recommendations. A gig held at Exchange on Wednesday 17th February . The event starts at 19:15 . USA Nails Routine Flesh intimate album release show in Exchange's basement With support from Mould 7pm doors £15 Adv London noise-rock quartet USA Nails return with new album ‘Routine Flesh’, out February 12th 2027 via One Little Independent Records and SKiN GRAFT Records in North and South America. Across twelve tracks, ‘Routine Flesh’ is preoccupied with mortality and the things that shape us: the bodies we inherit and watch deteriorate, the beliefs we absorb, the environments we grow up in, and the experiences that leave marks long after they have happened. Ageing, religion, healthcare, trauma, isolation, love and online radicalisation all feed into a record that asks how much control we really have over the people we become. With Mould Succinct hits for the short attention spanned. Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email [email protected]",
@@ -7594,6 +7610,7 @@
         "Rock",
         "Electronic",
         "Hip-hop",
+        "Psychedelic",
         "Experimental"
       ],
       "genreEtAl": true,
@@ -7723,7 +7740,8 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Techno"
+        "Techno",
+        "Electronic"
       ],
       "genreEtAl": true,
       "eventDescriptionAttempts": 4,
@@ -8021,7 +8039,7 @@
     {
       "name": "Happy Garden + Mr Fitz til late",
       "genres": [
-        "Jazz"
+        "Various"
       ],
       "date": "2027-02-20",
       "venue": "The Canteen",
@@ -8043,6 +8061,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
+        "Jazz",
         "Afrobeat",
         "Classical"
       ],
@@ -9039,7 +9058,8 @@
         "Pop",
         "Hip-hop",
         "Dub",
-        "Ambient"
+        "Ambient",
+        "Psychedelic"
       ],
       "genreEtAl": true,
       "eventDescriptionAttempts": 4,
@@ -9050,7 +9070,7 @@
     {
       "name": "Scientist",
       "genres": [
-        "Reggae"
+        "Ska"
       ],
       "date": "2027-02-27",
       "venue": "Thekla",
@@ -9079,6 +9099,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
+        "Reggae",
         "Dub"
       ],
       "genreEtAl": true,
@@ -10440,8 +10461,9 @@
       "otherGenres": [
         "Post-punk",
         "Rock",
-        "Reggae",
-        "Dub"
+        "Ska",
+        "Dub",
+        "Psychedelic"
       ],
       "genreEtAl": true,
       "eventDescriptionAttempts": 4,
@@ -10537,7 +10559,8 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Ambient"
+        "Ambient",
+        "Psychedelic"
       ],
       "genreEtAl": true,
       "eventDescriptionAttempts": 4,
@@ -10705,6 +10728,7 @@
       "otherGenres": [
         "Folk",
         "Ambient",
+        "Psychedelic",
         "Experimental"
       ],
       "genreEtAl": true,
@@ -10741,6 +10765,7 @@
       "otherGenres": [
         "Folk",
         "Ambient",
+        "Psychedelic",
         "Experimental"
       ],
       "genreEtAl": true,
@@ -10807,7 +10832,8 @@
       "performerNames": [],
       "otherGenres": [
         "Jazz",
-        "Folk"
+        "Folk",
+        "Psychedelic"
       ],
       "genreEtAl": true,
       "eventDescriptionAttempts": 4,
@@ -11858,7 +11884,8 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Blues"
+        "Blues",
+        "Psychedelic"
       ],
       "genreEtAl": true,
       "eventDescription": "Buy Wille & The Bandits tickets at Thekla, Bristol for 26th March 2027, 18:30 at Gigantic Tickets Buy tickets and see event information for Wille & The Bandits. Home Blues Wille & The Bandits DHP Presents Salt Roots World Tour Friday 26th March 2027 Thekla, Bristol Thekla The Grove 2 East Mud Dock Bristol UK BS14RB Doors: 18:30 Wille and the Bandits are back on the road in 2027 with the Salt Roots Tour — bringing their explosive, genre-defying live show to stages across the UK. Following an extraordinary 2026 — touring the UK alongside legendary vocalist Beth Hart, taking Salt Roots across Europe and the USA, and performing a star-studded show on Los Angeles’ iconic Sunset Boulevard — the band return home ready to take things even further. Born on the wild Atlantic coast of Cornwall, Wille and the Bandits have forged an unmistakable sound, blending deep-rooted blues, psychedelic rock, infectious grooves, soulful songwriting and soaring slide guitar. Their music is as untamed and unpredictable as the Cornish coastline they call home. Renowned for their electrifying performances, Wille and the Bandits have earned a reputation as one of the UK’s most compelling live acts, captivating audiences everywhere from intimate venues to major international festivals. Raw, soulful and fiercely independent, this is a band at their best on stage — bringing the spirit of the Atlantic with them wherever they go. Salt Roots Tour 2027 — loud, live and untamed. ENTER YOUR DISCOUNT/PROMO CODE BELOW: Looking to reedem your gift certifcate? Your gift voucher number is needed later during the checkout process. Click here for more information Thekla The Grove 2 East Mud Dock Bristol UK BS14RB Location north_east This event takes place on Friday 26th March 2027. The event is being held at Thekla in Bristol. Tickets go on sale on Friday 9th October at 11:00am. Availability is subject to demand. Ticket availability is shown in real time on this page. If tickets are available, you can book securely online through Gigantic. A maximum of 6 tickets can be purchased per customer for this event. This event takes place on Friday 26th March 2027. \"}},{\"@type\":\"Question\",\"name\":\"Where is this event being held?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" The event is being held at Thekla in Bristol. \"}},{\"@type\":\"Question\",\"name\":\"When do tickets go on sale?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" Tickets go on sale on Friday 9th October at 11:00am. Availability is subject to demand. \"}},{\"@type\":\"Question\",\"name\":\"Are tickets still available?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" Ticket availability is shown in real time on this page. If tickets are available, you can book securely online through Gigantic. \"}},{\"@type\":\"Question\",\"name\":\"What is the ticket limit?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" A maximum of 6 tickets can be purchased per customer for this event. \"}}]} Buying Tickets Events near you Events on sale today Events on sale this week Events by location Events by genre Buy gift vouchers Buy VIP experiences Customer support Help centre Buying tickets safely Protect your tickets Sell your tickets Helping charities Track your order Login to your account Keep up to date Blog X Instagram Facebook TikTok Linkedin Subscribe to our newsletter Create & Ticket your event Whether you're a promoter, a venue, a musician, or a festival organiser, we’re the ticket agency that’s always on your side. Rest assured, there's no event too big or too small for us, whether it's an intimate event to a room of 50, or an outdoor festival for tens of thousands.",
@@ -11893,6 +11920,7 @@
       "performerNames": [],
       "otherGenres": [
         "Soul",
+        "Psychedelic",
         "Experimental"
       ],
       "genreEtAl": true,
@@ -13344,6 +13372,7 @@
       "otherGenres": [
         "Folk",
         "Ambient",
+        "Psychedelic",
         "Experimental",
         "Acoustic"
       ],
@@ -15323,6 +15352,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
+        "Psychedelic",
         "Classical"
       ],
       "genreEtAl": true,
@@ -16294,7 +16324,7 @@
     {
       "name": "The Dualers",
       "genres": [
-        "Reggae"
+        "Ska"
       ],
       "date": "2027-09-24",
       "venue": "Thekla",
@@ -16315,6 +16345,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
+        "Reggae",
         "Dub"
       ],
       "genreEtAl": true,
@@ -16437,7 +16468,8 @@
       "otherGenres": [
         "Rock",
         "Electronic",
-        "Blues"
+        "Blues",
+        "Psychedelic"
       ],
       "genreEtAl": true,
       "eventDescriptionAttempts": 4,
@@ -16685,7 +16717,7 @@
       "comedy rock"
     ]
   },
-  "refreshedAt": "2026-12-23T09:21:50.557487+00:00",
+  "refreshedAt": "2026-12-23T09:24:29.302119+00:00",
   "sourcesChecked": 16,
   "sourcesFailed": 8,
   "sourceErrors": [
