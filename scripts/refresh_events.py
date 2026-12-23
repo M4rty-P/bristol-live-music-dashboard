@@ -241,6 +241,18 @@ def explicit_event_genres(description):
         if genres:
             candidates.append((match.start(), genres))
 
+    # A clear event format followed by a genre list ("a night of reggae,
+    # dancehall and dub") is event-level evidence, not a passing influence.
+    for match in re.finditer(
+        r"\\b(?:night|session|party|show|event|festival|set|concert)\\s+of\\s+(?P<clause>[^.!?]{1,120})",
+        text, re.I,
+    ):
+        clause = match.group("clause")
+        if not re.search(r"\\binfluences?\\b|\\binspired by\\b", clause, re.I):
+            genres = genres_from_description(clause)
+            if genres:
+                candidates.append((match.start(), genres))
+
     # Event copy often describes a coherent DJ set or bill as a sequence:
     # "sets going from garage to jungle". Preserve that order.
     for match in re.finditer(
