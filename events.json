@@ -5512,7 +5512,9 @@
       "artists": [
         "Cikho"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -6429,7 +6431,9 @@
       "artists": [
         "Mothermary"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -8306,7 +8310,9 @@
       "artists": [
         "In Color"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -8334,7 +8340,9 @@
       "artists": [
         "Yasmine Kabbara-Dolby"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -9220,7 +9228,9 @@
       "artists": [
         "The Vaselines"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -9928,7 +9938,9 @@
       "artists": [
         "Twinnie"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -10119,7 +10131,9 @@
       "artists": [
         "The Rare Occasions"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -10618,7 +10632,9 @@
       "artists": [
         "Anna Erhard"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Folk"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -11378,7 +11394,9 @@
       "artists": [
         "Mr Fantasy"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -11558,7 +11576,9 @@
       "artists": [
         "Sofy"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -12292,7 +12312,9 @@
       "artists": [
         "Iluka"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Folk"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -12386,7 +12408,9 @@
         "April 2-4 at Various Venues",
         "Bristol"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "R&B"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -12969,7 +12993,9 @@
       "artists": [
         "First Time Flyers"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -13214,7 +13240,9 @@
       "artists": [
         "Deco"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -13504,7 +13532,9 @@
       "artists": [
         "Xana"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -13596,7 +13626,9 @@
       "artists": [
         "Charlie Jeer"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -13759,7 +13791,9 @@
       "artists": [
         "Alfie Jukes"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -13906,7 +13940,9 @@
       "artists": [
         "Darren Kiely"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -14215,7 +14251,9 @@
       "artists": [
         "Ider"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -14683,7 +14721,9 @@
       "artists": [
         "Cherryholt"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -16487,7 +16527,9 @@
       "artists": [
         "T Pau"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -16643,7 +16685,7 @@
       "comedy rock"
     ]
   },
-  "refreshedAt": "2026-12-23T09:16:09.895108+00:00",
+  "refreshedAt": "2026-12-23T09:18:33.001655+00:00",
   "sourcesChecked": 16,
   "sourcesFailed": 8,
   "sourceErrors": [
