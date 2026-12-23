@@ -29,12 +29,12 @@ def validate_events(events):
         tickets = str(event.get("tickets") or "Not announced").strip()
         description = str(event.get("eventDescription") or "")
         if tickets == "Not announced" and re.search(
-            r"£\\s*\\d|\\b(?:free entry|free admission|pay what you can|pay what you want|pwyc)\\b|\\b0p\\s*\\+\\s*0p\\b",
+            r"£\s*\d|\b(?:free entry|free admission|pay what you can|pay what you want|pwyc)\b|\b0p\s*\+\s*0p\b",
             description,
             re.I,
         ):
             errors.append(f"Explicit ticket information left unparsed: {name}")
-        if tickets == "Free" and re.search(r"£\\s*[1-9]\\d*(?:\\.\\d{1,2})?", description):
+        if tickets == "Free" and re.search(r"£\s*[1-9]\d*(?:\.\d{1,2})?", description):
             errors.append(f"Paid public price hidden by a free-only label: {name}")
 
     def matches(fragment):
@@ -65,7 +65,7 @@ def validate_events(events):
             errors.append("DUBKASM should retain its timed free-entry offer.")
 
     for event in matches("dBs"):
-        if not re.fullmatch(r"£4(?:\\.00)?", str(event.get("tickets") or "")):
+        if not re.fullmatch(r"£4(?:\.00)?", str(event.get("tickets") or "")):
             errors.append("dBs should show £4 public entry, not Free or Not announced.")
 
     for event in events:
