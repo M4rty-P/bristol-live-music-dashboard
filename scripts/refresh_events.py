@@ -49,6 +49,32 @@ UA = "Mozilla/5.0 (compatible; BristolLiveMusicDashboard/1.0; +https://github.co
 # reliably identify the act. Keys use mb_key(); order is primary genre first.
 ARTIST_GENRE_OVERRIDES = {
     "marcusjames": ["Electronic", "Alternative electronic", "Jazz"],
+    # Verified artist classifications used when MusicBrainz is unavailable.
+    "obietrice": ["Hip-hop", "Rap"],
+    "originalkoffee": ["Reggae", "Dancehall"],
+    "lilaike": ["Reggae", "Soul"],
+    "fredwesley": ["Funk", "Jazz"],
+    "shewantsrevenge": ["Post-punk", "Indie"],
+    "riskeeandtheridicule": ["Punk", "Hip-hop"],
+    "asleepatthehelm": ["Metal", "Hardcore"],
+    "keywest": ["Pop", "Rock", "Folk"],
+    "lustforyouth": ["Electronic", "Indie"],
+    "love": ["Psychedelic", "Folk", "Rock"],
+    "gorerotted": ["Metal", "Hardcore"],
+    "mcfly": ["Pop", "Rock"],
+    "the1975": ["Pop", "Indie"],
+    "dubkasm": ["Dub", "Reggae"],
+    "absoluteamy": ["Soul", "R&B"],
+    "robertarkinscommitments": ["Soul"],
+    "chrishelme": ["Indie", "Rock"],
+    "justradiohead": ["Alternative rock"],
+    "atributetothestrokes": ["Indie", "Rock"],
+    "suicidecommando": ["Electronic", "Industrial"],
+    "beheaded": ["Metal", "Hardcore"],
+    "outtapocket": ["Hardcore", "Metal"],
+    "lightningbug": ["Shoegaze", "Indie"],
+    "igluandhartly": ["Indie", "Pop"],
+    "blackoutproblems": ["Alternative rock", "Indie"],
 }
 
 # Clear genre clues in event titles are useful when no artist metadata exists.
@@ -62,11 +88,11 @@ EVENT_TITLE_GENRE_HINTS = [
     (re.compile(r"\bska\b", re.I), "Ska"),
     (re.compile(r"\b(reggae|rocksteady|lovers rock)\b", re.I), "Reggae"),
     (re.compile(r"\bdancehall\b", re.I), "Dancehall"),
-    (re.compile(r"\bdub\b", re.I), "Dub"),
+    (re.compile(r"\b(dub|dubkasm)\b", re.I), "Dub"),
     (re.compile(r"\b(drum ?& ?bass|drum and bass|dnb)\b", re.I), "Drum and bass"),
     (re.compile(r"\bjungle\s+(?:night|rave|party|session|djs?)\b", re.I), "Jungle"),
     (re.compile(r"\bgarage\s+(?:night|party|djs?|music)\b", re.I), "Garage"),
-    (re.compile(r"\b(hip-hop|hip hop|rap)\b", re.I), "Hip-hop"),
+    (re.compile(r"\b(hip-hop|hip hop|rap(?:per|pers|ping)?)\b", re.I), "Hip-hop"),
     (re.compile(r"\b(salsa|samba|cumbia|afrobeat)\b", re.I), "World"),
     (re.compile(r"\b(folk|bluegrass|singer.songwriter|americana)\b", re.I), "Folk"),
     (re.compile(r"\b(techno)\b", re.I), "Techno"),
@@ -83,14 +109,14 @@ DESCRIPTION_GENRE_HINTS = [
     (re.compile(r"\b(hardcore punk|hardcore|post-hardcore)\b", re.I), "Hardcore"),
     (re.compile(r"\b(punk|punk rock|pop punk|skate punk)\b", re.I), "Punk"),
     (re.compile(r"\b(post-punk)\b", re.I), "Post-punk"),
-    (re.compile(r"\b(heavy metal|metalcore|deathcore|metal)\b", re.I), "Metal"),
+    (re.compile(r"\b(heavy metal|metalcore|deathcore|alt-metal|nu-metal|metal)\b", re.I), "Metal"),
     (re.compile(r"\b(alternative rock)\b", re.I), "Alternative rock"),
     (re.compile(r"\b(prog(?:ressive)? rock)\b", re.I), "Rock"),
     (re.compile(r"\b(indie rock|indie pop|indie)\b", re.I), "Indie"),
     (re.compile(r"\b(art pop|pop music|pop band|pop artist|pop act|pop)\b", re.I), "Pop"),
     (re.compile(r"\b(r&b|rhythm and blues|contemporary r&b)\b", re.I), "R&B"),
     (re.compile(r"(?<!lovers )\brock\b", re.I), "Rock"),
-    (re.compile(r"\b(electronic|electronica|synth-pop|synthpop)\b", re.I), "Electronic"),
+    (re.compile(r"\b(electronic|electronica|electro|synth-pop|synthpop)\b", re.I), "Electronic"),
     (re.compile(r"\btechno\b", re.I), "Techno"),
     (re.compile(r"\b(deep house|underground house|house in all its forms|house music|house DJ|house night|house set|house party)\b", re.I), "House"),
     (re.compile(r"\b(drum & bass|drum and bass|dnb)\b", re.I), "Drum and bass"),
@@ -692,7 +718,10 @@ def split_event_artists(title):
     if len(parts) == 1 and re.search(r"\s+&\s+(?:friends|more)\b", value, re.I):
         parts = re.split(r"\s+&\s+", value, maxsplit=1)
     parts = [re.sub(r"\s+in Bristol\s*$", "", x, flags=re.I).strip(" -–—") for x in parts]
-    parts = [re.sub(r"\s+at\s+The\s+.+$", "", x, flags=re.I).strip() for x in parts]
+    # Remove only known venue suffixes. A generic "at The ..." rule corrupted
+    # artist names such as "Asleep At The Helm".
+    venue_suffix = r"\s+at\s+(?:The\s+)?(?:Exchange|Thekla|The Fleece|The Louisiana|Strange Brew|The Canteen|The Jam Jar|Trinity Centre|Bristol Beacon|Lost Horizon|Lakota|Loco Klub|The Croft)(?:\s+Basement)?(?:,?\s+Bristol)?$"
+    parts = [re.sub(venue_suffix, "", x, flags=re.I).strip() for x in parts]
     return [x for x in parts if x]
 
 
