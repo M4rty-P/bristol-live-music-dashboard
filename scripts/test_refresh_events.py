@@ -30,6 +30,18 @@ class TicketClassificationTests(unittest.TestCase):
             "Pay what you can",
         )
 
+    def test_zero_price_is_free(self):
+        self.assertEqual(
+            ticket_details_from_description("Tickets available for 0p+0p"),
+            "Free",
+        )
+
+    def test_pound_denominated_booking_fee_is_retained(self):
+        self.assertEqual(
+            ticket_details_from_description("Tickets £16+£1.25"),
+            "£16 + £1.25 booking fee",
+        )
+
 
 class EventValidationTests(unittest.TestCase):
     def test_non_music_art_session_is_rejected(self):
@@ -119,6 +131,12 @@ class GenreClassificationTests(unittest.TestCase):
         self.assertEqual(
             genres_from_description("World garage and jungle DJs"),
             ["Jungle", "Garage"],
+        )
+
+    def test_pop_and_singer_songwriter_description_genres(self):
+        self.assertEqual(
+            genres_from_description("Art Pop with singer songwriter support"),
+            ["Pop", "Folk"],
         )
 
 
