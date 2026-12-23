@@ -237,7 +237,7 @@
     {
       "name": "The Jam Jar NYE - Tropical Heatwave",
       "genres": [
-        "Various"
+        "Ska"
       ],
       "date": "2026-12-31",
       "venue": "The Jam Jar",
@@ -258,7 +258,6 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Ska",
         "Reggae",
         "Dancehall",
         "Soul",
@@ -398,7 +397,7 @@
     {
       "name": "LA BOMBA’s alternative NYE",
       "genres": [
-        "Various"
+        "Garage"
       ],
       "date": "2027-01-02",
       "venue": "The Jam Jar",
@@ -419,7 +418,6 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Garage",
         "Ska",
         "Dancehall",
         "Soul",
@@ -992,7 +990,7 @@
     {
       "name": "DOGWATER",
       "genres": [
-        "Various"
+        "Uncategorised"
       ],
       "date": "2027-01-08",
       "venue": "The Jam Jar",
@@ -1522,7 +1520,7 @@
     {
       "name": "Barrel House Vipers",
       "genres": [
-        "Jazz"
+        "Blues"
       ],
       "date": "2027-01-13",
       "venue": "The Canteen",
@@ -1543,7 +1541,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Blues",
+        "Jazz",
         "Swing"
       ],
       "genreEtAl": true,
@@ -1647,8 +1645,8 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Jazz",
         "Folk",
+        "Jazz",
         "Country",
         "Experimental",
         "Classical",
@@ -1663,7 +1661,7 @@
     {
       "name": "Free Life District",
       "genres": [
-        "Various"
+        "Hardcore"
       ],
       "date": "2027-01-14",
       "venue": "Exchange",
@@ -1684,7 +1682,6 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Hardcore",
         "Punk",
         "Post-punk",
         "Blues"
@@ -1753,8 +1750,8 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Jazz",
         "Blues",
+        "Jazz",
         "Funk",
         "Country"
       ],
@@ -1833,7 +1830,7 @@
     {
       "name": "Ya Know What I Mean & Friends",
       "genres": [
-        "Various"
+        "Ska"
       ],
       "date": "2027-01-14",
       "venue": "The Jam Jar",
@@ -1855,7 +1852,6 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Ska",
         "Reggae",
         "Dub",
         "Soul",
@@ -2045,7 +2041,7 @@
     {
       "name": "Superficial Candid w/ Excelsior Ruth, Miss Tka , Amber and DJ Luke",
       "genres": [
-        "Various"
+        "Techno"
       ],
       "date": "2027-01-15",
       "venue": "Strange Brew",
@@ -2067,7 +2063,6 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Techno",
         "House",
         "Folk",
         "Disco"
@@ -2112,7 +2107,7 @@
     {
       "name": "Volta 45",
       "genres": [
-        "Various"
+        "Soul"
       ],
       "date": "2027-01-15",
       "venue": "The Jam Jar",
@@ -2133,7 +2128,6 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Soul",
         "Funk",
         "Latin",
         "Disco"
@@ -2280,7 +2274,7 @@
     {
       "name": "Port-O-Ska + DJ Alchemyth til late",
       "genres": [
-        "Various"
+        "Ska"
       ],
       "date": "2027-01-16",
       "venue": "The Canteen",
@@ -2302,9 +2296,8 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Jazz",
         "Blues",
-        "Ska",
+        "Jazz",
         "Latin"
       ],
       "genreEtAl": true,
@@ -2316,7 +2309,7 @@
     {
       "name": "Slippin' - Hugh Hardie, Submarine, Astralis, IN2U, MC Bluejay",
       "genres": [
-        "Various"
+        "Drum and bass"
       ],
       "date": "2027-01-16",
       "venue": "The Jam Jar",
@@ -2341,7 +2334,6 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Drum and bass",
         "Jungle",
         "Blues",
         "Soul",
@@ -2379,8 +2371,8 @@
       "otherGenres": [
         "Electronic",
         "Hip-hop",
-        "Jazz",
         "Folk",
+        "Jazz",
         "Soul",
         "Acoustic"
       ],
@@ -5323,7 +5315,7 @@
     {
       "name": "LYLE",
       "genres": [
-        "Jazz"
+        "Folk"
       ],
       "date": "2027-01-31",
       "venue": "The Canteen",
@@ -5344,7 +5336,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Folk"
+        "Jazz"
       ],
       "genreEtAl": true,
       "eventDescriptionAttempts": 4,
@@ -5890,7 +5882,7 @@
     {
       "name": "Sambroso Allstars present The Buena Vista",
       "genres": [
-        "Jazz"
+        "Ska"
       ],
       "date": "2027-02-05",
       "venue": "Strange Brew",
@@ -5911,7 +5903,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Ska",
+        "Jazz",
         "Country",
         "Latin"
       ],
@@ -5924,7 +5916,7 @@
     {
       "name": "Earthly Measures with Léna C & Cervo",
       "genres": [
-        "Various"
+        "Electronic"
       ],
       "date": "2027-02-05",
       "venue": "The Jam Jar",
@@ -5946,7 +5938,6 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Electronic",
         "Techno",
         "Jazz",
         "Soul",
@@ -6066,7 +6057,7 @@
       ],
       "date": "2027-02-06",
       "venue": "The Canteen",
-      "tickets": "Not announced",
+      "tickets": "Free before 9:30",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sat-6-feb-dubkasm-20th-stokes-croft-sub-session-special-169090",
       "status": "",
       "eventPages": [
@@ -6393,7 +6384,7 @@
     {
       "name": "Karate Boogaloo",
       "genres": [
-        "Various"
+        "Jungle"
       ],
       "date": "2027-02-09",
       "venue": "The Jam Jar",
@@ -6414,7 +6405,6 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Jungle",
         "Hip-hop",
         "Jazz",
         "Soul",
@@ -6462,7 +6452,7 @@
     {
       "name": "Magic Pony Productions, Elizabeth Davis & more",
       "genres": [
-        "Various"
+        "Rock"
       ],
       "date": "2027-02-10",
       "venue": "Strange Brew",
@@ -6484,7 +6474,6 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Rock",
         "Electronic",
         "Garage",
         "Dub",
@@ -7432,7 +7421,7 @@
     {
       "name": "Bristol Community Big Band",
       "genres": [
-        "Jazz"
+        "Blues"
       ],
       "date": "2027-02-17",
       "venue": "The Canteen",
@@ -7453,7 +7442,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Blues",
+        "Jazz",
         "Swing",
         "Latin"
       ],
@@ -7725,7 +7714,7 @@
     {
       "name": "BAGS INC. presents DJ GODFATHER",
       "genres": [
-        "Various"
+        "Techno"
       ],
       "date": "2027-02-19",
       "venue": "Strange Brew",
@@ -7746,7 +7735,6 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Techno",
         "Electronic"
       ],
       "genreEtAl": true,
@@ -8673,8 +8661,8 @@
       "performerNames": [],
       "otherGenres": [
         "Electronic",
-        "Jazz",
-        "Folk"
+        "Folk",
+        "Jazz"
       ],
       "genreEtAl": true,
       "eventDescription": "Buy Adult Cinema tickets directly from their Bristol gig promoter for £25+£1.85. Passes valid Thursday 25th February at The Jam Jar in Bristol. Adult Cinema is Southend multi-instrumentalist Mike Weston, who wrote, played and recorded every note of four albums himself. It Classic and prog rock for fans of Pink Floyd and Led Zeppelin. One-man studio project Adult Cinema plays live with a full band for the first time. A gig held at The Jam Jar on Thursday 25th February . The event starts at 20:00 . Adult Cinema is Southend multi-instrumentalist Mike Weston, who wrote, played and recorded every note of four albums himself. It's classic and prog rock for fans of Pink Floyd and Led Zeppelin, with trad jazz, psych-folk and electronica in the mix. PROG magazine called his latest album, 365, a \"blockbuster concept suite\". Now, for the first time, Mike takes it on the road with a five-piece band of seasoned stage and session players.",
@@ -9035,7 +9023,7 @@
     {
       "name": "PTS ϟ Lorenzo Senni, DJ Scotch Egg, stargirlmorocco, Mad Girl",
       "genres": [
-        "Various"
+        "Hardcore"
       ],
       "date": "2027-02-27",
       "venue": "Strange Brew",
@@ -9059,7 +9047,6 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Hardcore",
         "Punk",
         "Pop",
         "Hip-hop",
@@ -9301,7 +9288,7 @@
     {
       "name": "Eric Roberson + special guests",
       "genres": [
-        "Various"
+        "R&B"
       ],
       "date": "2027-03-02",
       "venue": "Strange Brew",
@@ -9323,7 +9310,6 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "R&B",
         "House",
         "Hip-hop",
         "Soul",
@@ -9621,7 +9607,7 @@
     {
       "name": "NEON FIELDS",
       "genres": [
-        "Various"
+        "Metal"
       ],
       "date": "2027-03-05",
       "venue": "Exchange",
@@ -9640,7 +9626,6 @@
       "sourceGenres": [],
       "performerNames": [],
       "otherGenres": [
-        "Metal",
         "Alternative rock",
         "Pop",
         "Rock",
@@ -10172,7 +10157,7 @@
     {
       "name": "Kat Abel + Leo Nathan",
       "genres": [
-        "Jazz"
+        "Folk"
       ],
       "date": "2027-03-10",
       "venue": "Exchange",
@@ -10194,7 +10179,7 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Folk",
+        "Jazz",
         "Soul",
         "Acoustic"
       ],
@@ -10837,8 +10822,8 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Jazz",
         "Folk",
+        "Jazz",
         "Psychedelic"
       ],
       "genreEtAl": true,
@@ -13602,8 +13587,8 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Jazz",
         "Folk",
+        "Jazz",
         "Experimental"
       ],
       "genreEtAl": true,
@@ -15232,7 +15217,7 @@
     {
       "name": "Azhaar & Global Wave",
       "genres": [
-        "Various"
+        "Folk"
       ],
       "date": "2027-05-17",
       "venue": "The Canteen",
@@ -15254,7 +15239,6 @@
       "performerNames": [],
       "otherGenres": [
         "Jazz",
-        "Folk",
         "Funk",
         "Latin",
         "Acoustic"
@@ -15324,8 +15308,8 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Jazz",
         "Folk",
+        "Jazz",
         "Experimental"
       ],
       "genreEtAl": true,
@@ -16723,15 +16707,10 @@
       "comedy rock"
     ]
   },
-  "refreshedAt": "2026-12-23T09:27:58.594494+00:00",
+  "refreshedAt": "2026-12-23T09:32:18.944610+00:00",
   "sourcesChecked": 16,
-  "sourcesFailed": 8,
+  "sourcesFailed": 3,
   "sourceErrors": [
-    "https://www.headfirstbristol.co.uk/whats-on/exchange: HTTP Error 403: Forbidden",
-    "https://www.headfirstbristol.co.uk/whats-on/strange-brew: HTTP Error 403: Forbidden",
-    "https://www.headfirstbristol.co.uk/whats-on/the-louisiana: HTTP Error 403: Forbidden",
-    "https://www.headfirstbristol.co.uk/whats-on/the-canteen: HTTP Error 403: Forbidden",
-    "https://www.headfirstbristol.co.uk/whats-on/jam-jar: HTTP Error 403: Forbidden",
     "https://www.theklabristol.co.uk/live/: HTTP Error 403: Forbidden",
     "https://www.ticketmaster.co.uk/venue/254650: HTTP Error 403: Forbidden",
     "https://thefleece.co.uk/whats-on/gigs/: HTTP Error 403: Forbidden"
