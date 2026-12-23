@@ -247,6 +247,29 @@ def url_host(value):
     return parsed.netloc.lower().removeprefix("www.") if parsed.scheme == "https" else ""
 
 
+DESCRIPTION_HOSTS = {
+    "headfirstbristol.co.uk", "theklabristol.co.uk", "thefleece.co.uk",
+    "thelouisiana.net", "bristolbeacon.org", "gigantic.com", "skiddle.com",
+}
+
+
+def description_candidate_urls(event):
+    primary = str(event.get("url") or "")
+    candidates = [primary] + [
+        str(item.get("url") or "") for item in event.get("eventPages", [])
+        if isinstance(item, dict)
+    ]
+    urls = list(dict.fromkeys(
+        url for url in candidates
+        if url and url_host(url) in DESCRIPTION_HOSTS
+    ))
+    # Thekla detail pages routinely return 403, while their Gigantic ticket
+    # pages are accessible and often carry the event copy and ticket details.
+    if url_host(primary) == "theklabristol.co.uk":
+        urls.sort(key=lambda url: 0 if url_host(url) == "gigantic.com" else 1)
+    return urls
+
+
 def page_type(url, performer_host="", organiser_host=""):
     host = url_host(url)
     path = urllib.parse.urlparse(str(url or "")).path.strip("/")
@@ -925,45 +948,62 @@ def main():
             old["url"] = sorted(combined, key=lambda x: PAGE_PRIORITY.get(x.get("type"), 9))[0]["url"]
     # Fetch missing event-page descriptions in batches; cached descriptions are
     # retained in events.json so future refreshes continue through the backlog.
-    description_queue = [
-        event for event in merged.values()
-        if event.get("eventDescriptionVersion") != 4
-        and int(event.get("eventDescriptionAttempts", 0) or 0) < 6
-        and url_host(event.get("url")) in ("headfirstbristol.co.uk", "theklabristol.co.uk",
-                                           "thefleece.co.uk", "thelouisiana.net",
-                                           "bristolbeacon.org", "gigantic.com", "skiddle.com")
-    ]
-    # Fetch all eligible event pages concurrently. Sequential batches left most
-    # Headfirst pages untouched and repeatedly retried pages with empty metadata.
+    description_queue = []
+    for event in merged.values():
+        version = event.get("eventDescriptionVersion")
+        if version == 5 or (version == 4 and event.get("eventDescription")):
+            continue
+        urls = description_candidate_urls(event)
+        has_ticket_fallback = any(url_host(url) == "gigantic.com" for url in urls)
+        attempts = int(event.get("eventDescriptionAttempts", 0) or 0)
+        if urls and (attempts < 6 or has_ticket_fallback):
+            description_queue.append(event)
+
+    # Try alternate event-page candidates when the primary page is blocked or
+    # lacks a useful description. This recovers details from accessible ticket pages.
     def fetch_description(event):
-        for retry in range(4):
-            try:
-                page = fetch(event["url"])
-                return event, event_page_description(page), True
-            except urllib.error.HTTPError as exc:
-                if exc.code not in (429, 500, 502, 503, 504) or retry == 3:
-                    print(f"Event description skipped for {event.get('name')!r}: {exc}")
-                    return event, "", False
-                retry_after = exc.headers.get("Retry-After", "")
+        urls = description_candidate_urls(event)
+        used_fallback = False
+        for url in urls:
+            used_fallback = url != event.get("url")
+            for retry in range(3):
                 try:
-                    delay = min(60, max(2, int(retry_after)))
-                except (TypeError, ValueError):
-                    delay = min(60, 3 * (2 ** retry))
-                print(f"Retrying event page for {event.get('name')!r} after HTTP {exc.code} in {delay}s")
-                time.sleep(delay)
-            except Exception as exc:
-                print(f"Event description skipped for {event.get('name')!r}: {exc}")
-                return event, "", False
+                    page = fetch(url)
+                    description = event_page_description(page)
+                    if description:
+                        return event, description, True, url, used_fallback
+                    break
+                except urllib.error.HTTPError as exc:
+                    if exc.code not in (429, 500, 502, 503, 504) or retry == 2:
+                        print(f"Event description skipped for {event.get('name')!r} at {url}: {exc}")
+                        break
+                    retry_after = exc.headers.get("Retry-After", "")
+                    try:
+                        delay = min(60, max(2, int(retry_after)))
+                    except (TypeError, ValueError):
+                        delay = min(60, 3 * (2 ** retry))
+                    print(f"Retrying event page for {event.get('name')!r} after HTTP {exc.code} in {delay}s")
+                    time.sleep(delay)
+                except Exception as exc:
+                    print(f"Event description skipped for {event.get('name')!r} at {url}: {exc}")
+                    break
+        return event, "", False, "", used_fallback
 
     with ThreadPoolExecutor(max_workers=2) as executor:
         futures = [executor.submit(fetch_description, event) for event in description_queue]
         for future in as_completed(futures):
-            event, description, fetched = future.result()
+            event, description, fetched, source_url, used_fallback = future.result()
             event["eventDescriptionAttempts"] = int(event.get("eventDescriptionAttempts", 0) or 0) + 1
             if fetched:
                 event["eventDescription"] = description
                 event["eventDescriptionFetched"] = True
-                event["eventDescriptionVersion"] = 4
+                event["eventDescriptionVersion"] = 5 if used_fallback else 4
+                event["eventDescriptionSourceUrl"] = source_url
+            elif used_fallback:
+                # Mark inaccessible fallback candidates as checked to avoid
+                # hammering the same blocked pages on every scheduled refresh.
+                event["eventDescriptionVersion"] = 5
+                event["eventDescriptionFetched"] = False
 
     # Enrich matching events with Bristol Music Weekly's event-specific notes.
     if bmw_page:
