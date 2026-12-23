@@ -16989,10 +16989,8 @@
       "Soul"
     ]
   },
-  "refreshedAt": "2026-12-23T10:04:53.075841+00:00",
-  "sourcesChecked": 15,
-  "sourcesFailed": 1,
-  "sourceErrors": [
-    "https://www.visitbristol.info/whats-on/: HTTP Error 403: Forbidden"
-  ]
+  "refreshedAt": "2026-12-23T10:32:39.932098+00:00",
+  "sourcesChecked": 16,
+  "sourcesFailed": 0,
+  "sourceErrors": []
 }
