@@ -542,9 +542,10 @@ def event_from(item, source_url):
     artists = [x for x in artists if x]
     venue = re.sub(r"^Bristol\s+(?!Beacon\b)", "", venue, flags=re.I)
     pages = event_page_candidates(item, event_url, source_url)
-    return {"name": name, "artists": artists, "performerNames": artists, "sourceGenres": genres, "genres": genres, "date": date.isoformat(),
-            "venue": venue, "tickets": tickets, "url": event_url,
-            "eventPages": pages, "status": ""}
+    return {"name": name, "artists": artists, "performerNames": artists, "sourceGenres": genres,
+            "genreSourceType": page_type(event_url, performer_host, organiser_host) or "listing",
+            "genres": genres, "date": date.isoformat(), "venue": venue, "tickets": tickets,
+            "url": event_url, "eventPages": pages, "status": ""}
 
 class ListingParser(HTMLParser):
     """Capture visible text and links so ticket pages without JSON-LD can be read."""
@@ -646,7 +647,7 @@ def gigantic_events(page, source_url):
             "name": name,
             "genres": [],
             "artists": split_event_artists(name), "performerNames": [], "sourceGenres": [],
-            "date": date.isoformat(),
+            "genreSourceType": "ticket", "date": date.isoformat(),
             "venue": venue,
             "tickets": "Not announced",
             "url": href,
@@ -731,7 +732,8 @@ def headfirst_events(page, source_url):
         if key in seen:
             continue
         seen.add(key)
-        results.append({"name": title, "artists": artists, "performerNames": [], "sourceGenres": genres, "genres": genres, "date": event_date.isoformat(),
+        results.append({"name": title, "artists": artists, "performerNames": [], "sourceGenres": genres,
+                        "genreSourceType": "listing", "genres": genres, "date": event_date.isoformat(),
                         "venue": venue, "tickets": "Not announced", "url": href, "status": ""})
     return results
 def seed_events():
@@ -1061,6 +1063,7 @@ def main():
         event["venue"] = canonical_venue(event["venue"])
         event["name"] = re.sub(r"\s+in Bristol\s*$", "", str(event.get("name") or ""), flags=re.I).strip()
         event["sourceGenres"] = credible_genres(event.get("sourceGenres") or event.get("genres"))
+        event["genreSourceType"] = event.get("genreSourceType") or "legacy"
         event["tickets"] = re.sub(r"\s*\(previously published\)", "", str(event.get("tickets") or ""), flags=re.I).strip()
         event["performerNames"] = list(dict.fromkeys(event.get("performerNames") or []))
         parsed_url = urllib.parse.urlparse(str(event.get("url") or ""))
@@ -1086,9 +1089,16 @@ def main():
             merged[key] = event
         else:
             old = merged.get(key) or merged[similar_key]
-            old["sourceGenres"] = list(dict.fromkeys(
-                credible_genres(old.get("sourceGenres")) + credible_genres(event.get("sourceGenres"))
-            ))
+            # Do not blend unrelated aggregator tags. Keep the genre evidence
+            # from the strongest available event source; event-copy evidence is
+            # evaluated separately by classify_event_genres().
+            old_genres = credible_genres(old.get("sourceGenres"))
+            incoming_genres = credible_genres(event.get("sourceGenres"))
+            old_rank = PAGE_PRIORITY.get(old.get("genreSourceType"), 9)
+            incoming_rank = PAGE_PRIORITY.get(event.get("genreSourceType"), 9)
+            if incoming_genres and (not old_genres or incoming_rank < old_rank):
+                old["sourceGenres"] = incoming_genres
+                old["genreSourceType"] = event.get("genreSourceType") or "legacy"
             old["performerNames"] = list(dict.fromkeys(
                 (old.get("performerNames") or []) + (event.get("performerNames") or [])
             ))
@@ -1187,9 +1197,6 @@ def main():
                 existing = event.get("eventDescription", "")
                 if note not in existing:
                     event["eventDescription"] = " ".join(filter(None, [existing, note]))[:5000]
-                    event["sourceGenres"] = list(dict.fromkeys(
-                        credible_genres(event.get("sourceGenres")) + genres_from_description(note)
-                    ))
 
 
 
