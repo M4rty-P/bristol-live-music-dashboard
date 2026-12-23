@@ -10,6 +10,8 @@ from refresh_events import (
     ticket_details_from_description,
     scheduled_performance_dates,
     valid_event_record,
+    event_page_matches,
+    search_result_urls,
 )
 
 
@@ -536,6 +538,52 @@ class GenreClassificationTests(unittest.TestCase):
         self.assertEqual(result["genres"], ["Soul"])
         self.assertEqual(result["otherGenres"], [])
         self.assertFalse(result["genreEtAl"])
+
+
+class EventPageDiscoveryValidationTests(unittest.TestCase):
+    EVENT = {
+        "name": "Winter Whine 9: Handstand Papi B2B Yusuf Suave",
+        "date": "2026-12-27",
+        "venue": "Strange Brew",
+    }
+
+    def page(self, title=None, date="27 December 2026", venue="Strange Brew"):
+        title = title or self.EVENT["name"]
+        return (
+            "<html><head><title>" + title + "</title></head>"
+            "<body><h1>" + title + "</h1><p>" + date + " at " + venue +
+            " in Bristol</p></body></html>"
+        )
+
+    def test_accepts_page_confirming_title_date_and_venue(self):
+        self.assertTrue(event_page_matches(self.EVENT, self.page()))
+
+    def test_rejects_same_event_title_with_wrong_date(self):
+        self.assertFalse(event_page_matches(
+            self.EVENT, self.page(date="28 December 2026")
+        ))
+
+    def test_rejects_same_event_title_and_date_at_wrong_venue(self):
+        self.assertFalse(event_page_matches(
+            self.EVENT, self.page(venue="Thekla")
+        ))
+
+    def test_rejects_page_with_date_and_venue_but_unrelated_event(self):
+        self.assertFalse(event_page_matches(
+            self.EVENT,
+            self.page(title="A completely different concert at Strange Brew")
+        ))
+
+    def test_search_result_parser_unwraps_duckduckgo_redirects(self):
+        page = (
+            '<a class="result__a" href="//duckduckgo.com/l/?uddg='
+            'https%3A%2F%2Fexample.com%2Fevent%3Fid%3D7">Event</a>'
+        )
+        self.assertEqual(
+            search_result_urls(page),
+            ["https://example.com/event?id=7"],
+        )
+
 
 
 if __name__ == "__main__":
