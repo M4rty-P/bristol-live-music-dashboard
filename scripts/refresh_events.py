@@ -106,7 +106,7 @@ DESCRIPTION_GENRE_HINTS = [
     (re.compile(r"\b(hardcore punk|hardcore|post-hardcore)\b", re.I), "Hardcore"),
     (re.compile(r"\b(punk|punk rock|pop punk|skate punk)\b", re.I), "Punk"),
     (re.compile(r"\b(post-punk)\b", re.I), "Post-punk"),
-    (re.compile(r"\b(heavy metal|metalcore|deathcore|alt-metal|nu-metal|metal)\b", re.I), "Metal"),
+    (re.compile(r"\b(heavy metal|metalcore|deathcore|alt-metallers?|alt-metal|nu-metal|metal)\b", re.I), "Metal"),
     (re.compile(r"\b(alternative rock)\b", re.I), "Alternative rock"),
     (re.compile(r"\b(prog(?:ressive)? rock)\b", re.I), "Rock"),
     (re.compile(r"\b(indie rock|indie pop|indie)\b", re.I), "Indie"),
@@ -800,8 +800,14 @@ def classify_event_genres(event, artist_genres):
         re.search(r"\bopen mic\b", title + " " + description, re.I)
         and not description_genres and not source_genres
     )
-    mixed_dj_event = dj_or_open_format and (
-        variety_signal or open_mic_without_genre
+    multi_artist_showcase = bool(re.search(
+        r"\b(?:\d+|several|multiple)\s+(?:independent\s+)?(?:artists|acts|bands|musicians)\b",
+        description, re.I
+    ))
+    mixed_dj_event = (
+        dj_or_open_format and (variety_signal or open_mic_without_genre)
+    ) or (
+        multi_artist_showcase and not description_genres and not source_genres
     )
 
     per_act = [credible_genres(artist_genres.get(mb_key(act), [])) for act in acts]
@@ -982,14 +988,21 @@ def main():
 
 
 
-    # Recover ticket details from event-specific page copy where JSON-LD offers
-    # omit the price. Only replace missing/unknown values; preserve explicit
-    # ticketing information already collected from ticket providers.
+    # Recover ticket details from event-specific copy. Preserve provider data,
+    # but do not let a generic "Free" marker hide an explicit public price.
     for event in merged.values():
         current = str(event.get("tickets") or "").strip()
-        if current in ("", "Not announced"):
-            recovered = ticket_details_from_description(event.get("eventDescription", ""))
-            if recovered != "Not announced":
+        description = event.get("eventDescription", "")
+        recovered = ticket_details_from_description(description)
+        if recovered != "Not announced":
+            if current in ("", "Not announced"):
+                event["tickets"] = recovered
+            elif current == "Free" and re.search(
+                r"£\s*\d+(?:\.\d{1,2})?\s+(?:for the )?public\b",
+                description, re.I
+            ):
+                event["tickets"] = recovered
+            elif "booking fee" in recovered and current.startswith(recovered.split(" + ", 1)[0]):
                 event["tickets"] = recovered
 
     # Rebuild artist names from trustworthy performer metadata or the cleaned event title.
