@@ -847,7 +847,11 @@ def classify_event_genres(event, artist_genres):
     acts = event.get("artists") or []
     source_genres = credible_genres(event.get("sourceGenres"))
     description = event.get("eventDescription", "") or ""
-    description_genres = genres_from_description(description)
+    # Event pages can append venue-wide recommendations and other listings.
+    # Only use the opening event-content section as genre evidence; footer genres
+    # must never override the event's structured genre metadata.
+    genre_evidence_text = description[:3000]
+    description_genres = genres_from_description(genre_evidence_text)
     # Do not mistake an artist's name for a genre (e.g. the band Jungle).
     artist_names = {str(name).strip().casefold() for name in acts if str(name).strip()}
     description_genres = [
@@ -974,7 +978,7 @@ def main():
         event["venue"] = canonical_venue(event["venue"])
         event["name"] = re.sub(r"\s+in Bristol\s*$", "", str(event.get("name") or ""), flags=re.I).strip()
         event["sourceGenres"] = credible_genres(event.get("sourceGenres") or event.get("genres"))
-        event["tickets"] = re.sub(r"\\s*\\(previously published\\)", "", str(event.get("tickets") or ""), flags=re.I).strip()
+        event["tickets"] = re.sub(r"\s*\(previously published\)", "", str(event.get("tickets") or ""), flags=re.I).strip()
         event["performerNames"] = list(dict.fromkeys(event.get("performerNames") or []))
         parsed_url = urllib.parse.urlparse(str(event.get("url") or ""))
         if parsed_url.netloc.lower().removeprefix("www.") == "headfirstbristol.co.uk":
