@@ -14,6 +14,7 @@ from refresh_events import (
     search_result_urls,
     event_page_candidates,
     event_page_type,
+    normalise_event_page_types,
 )
 
 
@@ -604,6 +605,17 @@ class EventPageDiscoveryValidationTests(unittest.TestCase):
             "url": "https://www.skiddle.com/gigs/Bristol-/",
             "type": "ticket",
         }])
+
+    def test_legacy_artist_label_on_skiddle_is_corrected_to_ticket(self):
+        event = {
+            "url": "https://www.skiddle.com/gigs/Bristol-/",
+            "eventPages": [{
+                "url": "https://www.skiddle.com/gigs/Bristol-/",
+                "type": "artist",
+            }],
+        }
+        normalise_event_page_types(event)
+        self.assertEqual(event["eventPages"][0]["type"], "ticket")
 
     def test_verified_event_page_uses_matching_jsonld_artist_host(self):
         page = (
