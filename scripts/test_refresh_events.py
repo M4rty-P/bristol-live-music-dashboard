@@ -12,6 +12,9 @@ from refresh_events import (
     valid_event_record,
     event_page_matches,
     search_result_urls,
+    event_page_candidates,
+    event_page_type,
+    normalise_event_page_types,
 )
 
 
@@ -558,6 +561,12 @@ class EventPageDiscoveryValidationTests(unittest.TestCase):
     def test_accepts_page_confirming_title_date_and_venue(self):
         self.assertTrue(event_page_matches(self.EVENT, self.page()))
 
+    def test_accepts_ordinal_and_abbreviated_date(self):
+        self.assertTrue(event_page_matches(
+            self.EVENT,
+            self.page(date="Sunday 27th Dec 2026"),
+        ))
+
     def test_rejects_same_event_title_with_wrong_date(self):
         self.assertFalse(event_page_matches(
             self.EVENT, self.page(date="28 December 2026")
@@ -582,6 +591,44 @@ class EventPageDiscoveryValidationTests(unittest.TestCase):
         self.assertEqual(
             search_result_urls(page),
             ["https://example.com/event?id=7"],
+        )
+
+
+
+    def test_source_listing_is_not_misclassified_as_artist_page(self):
+        pages = event_page_candidates(
+            {"performer": {"name": "Example DJ", "url": "https://www.skiddle.com/artist/example/"}},
+            "https://www.skiddle.com/gigs/Bristol-/",
+            "https://www.skiddle.com/gigs/Bristol-/",
+        )
+        self.assertEqual(pages, [{
+            "url": "https://www.skiddle.com/gigs/Bristol-/",
+            "type": "ticket",
+        }])
+
+    def test_legacy_artist_label_on_skiddle_is_corrected_to_ticket(self):
+        event = {
+            "url": "https://www.skiddle.com/gigs/Bristol-/",
+            "eventPages": [{
+                "url": "https://www.skiddle.com/gigs/Bristol-/",
+                "type": "artist",
+            }],
+        }
+        normalise_event_page_types(event)
+        self.assertEqual(event["eventPages"][0]["type"], "ticket")
+
+    def test_verified_event_page_uses_matching_jsonld_artist_host(self):
+        page = (
+            '<script type="application/ld+json">'
+            '{"@type":"Event","performer":{"@type":"MusicGroup",'
+            '"name":"Example Band","url":"https://artist.example.com/"}}'
+            '</script>'
+        )
+        self.assertEqual(
+            event_page_type(
+                "https://artist.example.com/events/example-show", page, self.EVENT
+            ),
+            "artist",
         )
 
 
