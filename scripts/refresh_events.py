@@ -326,12 +326,12 @@ def scheduled_performance_dates(description, primary_date):
     primary = dt.date.fromisoformat(primary_date)
     dates = {primary}
     pattern = re.compile(
-        r"\\b(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)?\\s*"
-        r"(\\d{1,2})\\s+and\\s+"
-        r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)?\\s*"
-        r"(\\d{1,2})\\s+"
+        r"\b(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)?\s*"
+        r"(\d{1,2})\s+and\s+"
+        r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)?\s*"
+        r"(\d{1,2})\s+"
         r"(January|February|March|April|May|June|July|August|September|October|November|December)"
-        r"\\s+(20\\d{2})\\b",
+        r"\s+(20\d{2})\b",
         re.I,
     )
     for match in pattern.finditer(text):
@@ -368,11 +368,11 @@ def ticket_details_from_description(description):
         # Include unavoidable booking/order/processing fees in the displayed
         # minimum payable amount. Optional extras are deliberately excluded.
         fee_patterns = [
-            (r"(?P<label>order processing|booking|service|transaction|handling|facility|administration|admin)\\s+fees?\\s*(?:of|:)?\\s*£\\s*(?P<amount>\\d+(?:\\.\\d{1,2})?)", None),
-            (r"£\\s*(?P<amount>\\d+(?:\\.\\d{1,2})?)\\s+(?P<label>order processing|booking|service|transaction|handling|facility|administration|admin)\\s+fees?", None),
-            (r"\\+\\s*(?P<amount>\\d+p)\\s*(?P<label>booking|service|transaction|handling|facility|order processing)\\s+fee", None),
-            (r"\\+\\s*£\\s*(?P<amount>\\d+(?:\\.\\d{1,2})?)\\s*(?P<label>booking|service|transaction|handling|facility|order processing)\\s+fee", None),
-            (r"(?:\\+|plus)\\s*£\\s*(?P<amount>\\d+(?:\\.\\d{1,2})?)", "booking"),
+            (r"(?P<label>order processing|booking|service|transaction|handling|facility|administration|admin)\s+fees?\s*(?:of|:)?\s*£\s*(?P<amount>\d+(?:\.\d{1,2})?)", None),
+            (r"£\s*(?P<amount>\d+(?:\.\d{1,2})?)\s+(?P<label>order processing|booking|service|transaction|handling|facility|administration|admin)\s+fees?", None),
+            (r"\+\s*(?P<amount>\d+p)\s*(?P<label>booking|service|transaction|handling|facility|order processing)\s+fee", None),
+            (r"\+\s*£\s*(?P<amount>\d+(?:\.\d{1,2})?)\s*(?P<label>booking|service|transaction|handling|facility|order processing)\s+fee", None),
+            (r"(?:\+|plus)\s*£\s*(?P<amount>\d+(?:\.\d{1,2})?)", "booking"),
         ]
         for pattern, default_label in fee_patterns:
             fee = re.search(pattern, clean, re.I)
