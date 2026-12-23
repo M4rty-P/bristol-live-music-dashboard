@@ -960,8 +960,6 @@ def classify_event_genres(event, artist_genres):
         # Once event copy explicitly identifies the bill's styles, do not carry
         # conflicting feed tags forward as secondary genres either.
         source_genres = explicit_genres
-    elif description_genres and not source_genres:
-        source_genres = description_genres
     variety_signal = bool(re.search(
         r"\b(?:all forms of|multi[- ]genre|genre[- ]spanning|"
         r"variety night|genre[- ]bending|mash[- ]?up style|"
@@ -975,7 +973,7 @@ def classify_event_genres(event, artist_genres):
     ))
     open_mic_without_genre = bool(
         re.search(r"\bopen mic\b", title + " " + description, re.I)
-        and not description_genres and not source_genres
+        and not explicit_genres and not source_genres
     )
     multi_artist_showcase = bool(re.search(
         r"\b(?:\d+|several|multiple)\s+(?:independent\s+)?(?:artists|acts|bands|musicians)\b",
@@ -984,7 +982,7 @@ def classify_event_genres(event, artist_genres):
     mixed_dj_event = (
         dj_or_open_format and (variety_signal or open_mic_without_genre)
     ) or (
-        multi_artist_showcase and not description_genres and not source_genres
+        multi_artist_showcase and not explicit_genres and not source_genres
     )
 
     per_act = [credible_genres(artist_genres.get(mb_key(act), [])) for act in acts]
