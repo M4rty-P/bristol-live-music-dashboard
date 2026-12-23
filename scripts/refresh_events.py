@@ -272,8 +272,6 @@ def ticket_details_from_description(description):
     lower = clean.casefold()
     if re.search(r"\b(?:free entry|free admission|admission is free|no cover charge)\b", lower):
         return "Free"
-    if re.search(r"\b0p\s*\+\s*0p\b", lower):
-        return "Free"
     if re.search(r"\b(?:pay what you can|pay what you want|pwyc|pay-what-you-can)\b", lower):
         suggested = re.search(r"(?:suggested donation|suggested price|from)\s*£\s*(\d+(?:\.\d{1,2})?)", clean, re.I)
         return "Pay what you can" + (f" (suggested £{suggested.group(1)})" if suggested else "")
@@ -295,7 +293,22 @@ def ticket_details_from_description(description):
             if fee.group(2):
                 return f"£{amount} + {fee.group(2)}p booking fee"
             return f"£{amount} + £{fee.group(1)} booking fee"
+        # Preserve multi-tier prices such as £2/£5/£10 or £15/18.
+        tier = re.search(
+            r"£\s*(\d+(?:\.\d{1,2})?)\s*/\s*(?:£\s*)?(\d+(?:\.\d{1,2})?)(?:\s*/\s*(?:£\s*)?(\d+(?:\.\d{1,2})?))?",
+            clean, re.I
+        )
+        if tier:
+            values = [float(x) for x in tier.groups() if x]
+            return f"£{min(values):g}–£{max(values):g}"
+        # Early-bird/advance/door tiers can be separated by descriptive text.
+        values = re.findall(r"£\s*(\d+(?:\.\d{1,2})?)", clean, re.I)
+        if len(values) >= 2 and re.search(r"early bird|advance|adv\b|on the door|door price", lower):
+            amounts = [float(x) for x in values]
+            return f"£{min(amounts):g}–£{max(amounts):g}"
         return f"£{amount}"
+    if re.search(r"\b0p\s*\+\s*0p\b", lower):
+        return "Free"
     if re.search(r"\bfree (?:gig|event|show)\b", lower):
         return "Free"
     return "Not announced"
@@ -677,13 +690,31 @@ def mb_key(value):
     return re.sub(r"[^a-z0-9]", "", str(value or "").casefold())
 
 
+def musicbrainz_json(url):
+    """Fetch MusicBrainz JSON with bounded retries for transient service failures."""
+    last_error = None
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=20) as response:
+                return json.loads(response.read().decode("utf-8", "replace"))
+        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as exc:
+            last_error = exc
+            status = getattr(exc, "code", None)
+            transient = status in (429, 500, 502, 503, 504) or isinstance(exc, (urllib.error.URLError, TimeoutError))
+            if not transient or attempt == 3:
+                raise
+            delay = min(20, 2 ** (attempt + 1))
+            print(f"Retrying MusicBrainz after {exc!s} in {delay}s")
+            time.sleep(delay)
+    raise last_error
+
+
 def musicbrainz_artist_genres(name):
     """Return community genre tags for an exact MusicBrainz artist match."""
     query = urllib.parse.urlencode({"query": f'artist:"{name}"', "fmt": "json", "limit": 5})
     search_url = "https://musicbrainz.org/ws/2/artist/?" + query
-    req = urllib.request.Request(search_url, headers={"User-Agent": UA, "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=15) as response:
-        matches = json.loads(response.read().decode("utf-8", "replace")).get("artists", [])
+    matches = musicbrainz_json(search_url).get("artists", [])
     exact = [x for x in matches if mb_key(x.get("name")) == mb_key(name)]
     if not exact:
         return []
@@ -693,9 +724,7 @@ def musicbrainz_artist_genres(name):
         return []
     time.sleep(1.1)
     lookup_url = f"https://musicbrainz.org/ws/2/artist/{mbid}?inc=genres&fmt=json"
-    req = urllib.request.Request(lookup_url, headers={"User-Agent": UA, "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=15) as response:
-        record = json.loads(response.read().decode("utf-8", "replace"))
+    record = musicbrainz_json(lookup_url)
     genres = sorted(record.get("genres", []), key=lambda x: int(x.get("count", 0) or 0), reverse=True)
     return [x.get("name", "").strip() for x in genres if x.get("name")][:8]
 
