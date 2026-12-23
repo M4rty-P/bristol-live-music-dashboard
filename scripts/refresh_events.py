@@ -320,6 +320,33 @@ def event_page_candidates(item, event_url, source_url):
     return candidates
 
 
+def scheduled_performance_dates(description, primary_date):
+    """Return explicit additional performance dates stated in an event description."""
+    text = html.unescape(str(description or ""))
+    primary = dt.date.fromisoformat(primary_date)
+    dates = {primary}
+    pattern = re.compile(
+        r"\\b(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)?\\s*"
+        r"(\\d{1,2})\\s+and\\s+"
+        r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)?\\s*"
+        r"(\\d{1,2})\\s+"
+        r"(January|February|March|April|May|June|July|August|September|October|November|December)"
+        r"\\s+(20\\d{2})\\b",
+        re.I,
+    )
+    for match in pattern.finditer(text):
+        month = dt.datetime.strptime(match.group(3), "%B").month
+        year = int(match.group(4))
+        for day in (int(match.group(1)), int(match.group(2))):
+            try:
+                candidate = dt.date(year, month, day)
+            except ValueError:
+                continue
+            if candidate >= primary:
+                dates.add(candidate)
+    return sorted(dates)
+
+
 def ticket_details_from_description(description):
     """Recover explicit ticket prices and free/PWYC status from event copy."""
     text = html.unescape(str(description or ""))
@@ -910,8 +937,24 @@ def main():
         time.sleep(0.25)
     if checked == 0:
         raise RuntimeError("Every source failed; preserving the previously published event list.")
-    merged = {}
+    # Expand event pages that explicitly advertise multiple performance dates.
+    # Each date becomes its own event record; different dates are never duplicates.
+    expanded = []
     for event in previous + discovered:
+        if not isinstance(event, dict):
+            continue
+        try:
+            dates = scheduled_performance_dates(
+                event.get("eventDescription", ""), event.get("date", "")
+            )
+        except (TypeError, ValueError):
+            dates = []
+        for performance_date in dates or []:
+            item = dict(event)
+            item["date"] = performance_date.isoformat()
+            expanded.append(item)
+    merged = {}
+    for event in expanded:
         if not isinstance(event, dict) or not valid_event_record(event):
             continue
         try:
