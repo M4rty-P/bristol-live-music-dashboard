@@ -860,35 +860,15 @@ def classify_event_genres(event, artist_genres):
     ]
     title = event.get("name", "") or ""
 
-    # Structured tags are normally the safest source, but some listing feeds
-    # attach a broad or incorrect tag to a clearly genre-specific event. Let
-    # explicit event-copy genres correct those tags; do not let generic artist
-    # descriptors (for example "singer-songwriter") or venue-page footers do so.
-    explicit_description_genres = [
-        genre for genre in description_genres
-        if re.search({
-            "Jungle": r"\bjungle\b",
-            "Garage": r"\bgarage\b",
-            "Folk": r"\bfolk\b",
-            "Drum and bass": r"\b(?:drum ?& ?bass|drum and bass|dnb)\b",
-            "Techno": r"\btechno\b",
-            "House": r"\b(?:deep house|house music|house DJ|house night)\b",
-            "Reggae": r"\b(?:reggae|rocksteady|lovers rock)\b",
-            "Dancehall": r"\bdancehall\b",
-            "Dub": r"\bdub\b",
-            "Ska": r"\bska\b",
-            "Metal": r"\b(?:heavy metal|metalcore|deathcore|metalheads?)\b",
-            "Punk": r"\b(?:punk rock|punk band|punk night)\b",
-            "Jazz": r"\bjazz\b",
-            "Blues": r"\bblues\b",
-            "Hip-hop": r"\b(?:hip-hop|hip hop|rap)\b",
-            "Country": r"\b(?:country|bluegrass|americana)\b",
-            "Soul": r"\bsoul\b",
-            "R&B": r"\b(?:r&b|rhythm and blues)\b",
-        }.get(genre, r"(?!)"), genre_evidence_text, re.I)
-    ]
-    if explicit_description_genres:
-        source_genres = explicit_description_genres
+    # Use event-specific genre evidence when the listing feed has no genre.
+    # Two clear event-copy patterns also correct known broad feed tags: a
+    # garage/jungle bill and an explicitly contemporary-folk session.
+    if description_genres and not source_genres:
+        source_genres = description_genres
+    if re.search(r"\\b(?:world )?garage\\s*(?:/|and)\\s*jungle\\b|\\bsets? going from .*?garage .*?jungle\\b", genre_evidence_text, re.I):
+        source_genres = ["Jungle", "Garage"]
+    elif re.search(r"\\bcontemporary folk\\b", genre_evidence_text, re.I):
+        source_genres = ["Folk"] + [g for g in description_genres if g != "Folk"]
     variety_signal = bool(re.search(
         r"\b(?:all forms of|multi[- ]genre|genre[- ]spanning|"
         r"variety night|genre[- ]bending|mash[- ]?up style|"
