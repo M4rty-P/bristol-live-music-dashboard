@@ -44,8 +44,6 @@ jobs:
   refresh:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
     steps:
       - name: Check out dashboard
         uses: actions/checkout@v4
@@ -71,11 +69,30 @@ jobs:
           git commit -m "Refresh Bristol live music event database"
           git pull --rebase --autostash origin main
           git push origin main
+
+  build:
+    if: github.event_name != 'pull_request'
+    needs: refresh
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out latest dashboard
+        uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload refreshed dashboard
         uses: actions/upload-pages-artifact@v3
         with:
           path: "."
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
       - name: Publish refreshed dashboard
+        id: deployment
         uses: actions/deploy-pages@v4
