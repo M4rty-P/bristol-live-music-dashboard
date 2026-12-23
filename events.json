@@ -8755,7 +8755,9 @@
         "Signs Of The Swarm",
         "Face yourself"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Rock"
+      ],
       "performerNames": [
         "Oceans ate alaska",
         "Ten56",
@@ -16989,7 +16991,7 @@
       "Soul"
     ]
   },
-  "refreshedAt": "2026-12-23T09:46:19.599510+00:00",
+  "refreshedAt": "2026-12-23T09:48:34.766347+00:00",
   "sourcesChecked": 16,
   "sourcesFailed": 0,
   "sourceErrors": []
