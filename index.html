@@ -419,13 +419,14 @@
         background: #e5f3e9;
         color: #21613c;
       }
-      .tag.missed {
-        background: #eef0f3;
-        color: #566174;
-      }
       .tag.added {
-        background: #e8f1ff;
-        color: #155ca5;
+        background: #dceaff;
+        color: #174f91;
+        border: 1px solid #a9c8f0;
+        font-size: 0.68rem;
+        font-weight: 750;
+        letter-spacing: 0.025em;
+        padding: 2px 7px;
       }
       .genre {
         font-size: 0.78rem;
@@ -1828,13 +1829,11 @@
           let tr = document.createElement('tr'),
             td = document.createElement('td');
           td.textContent = e.name;
-          if (e.status) {
+          if (e.status && e.status !== 'MISSED') {
             let s = document.createElement('span');
-            s.className = e.status === 'MISSED'
-              ? 'tag missed'
-              : e.status === 'ADDED'
-                ? 'tag added'
-                : 'tag';
+            s.className = e.status === 'NEW' || e.status === 'ADDED'
+              ? 'tag added'
+              : 'tag';
             s.textContent = e.status;
             td.append(s);
           }
