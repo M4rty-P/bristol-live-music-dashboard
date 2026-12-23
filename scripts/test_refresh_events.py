@@ -4,6 +4,7 @@ from refresh_events import (
     classify_event_genres,
     genres_from_description,
     ticket_details_from_description,
+    valid_event_record,
 )
 
 
@@ -28,6 +29,20 @@ class TicketClassificationTests(unittest.TestCase):
             ticket_details_from_description("Pay what you can on the door"),
             "Pay what you can",
         )
+
+
+class EventValidationTests(unittest.TestCase):
+    def test_non_music_art_session_is_rejected(self):
+        self.assertFalse(valid_event_record({
+            "name": "Bristol Sunday Art",
+            "eventDescription": "Come and draw, paint and share with other like-minded people.",
+        }))
+
+    def test_art_named_performer_is_retained_when_performance_is_clear(self):
+        self.assertTrue(valid_event_record({
+            "name": "Art Garfunkel",
+            "eventDescription": "A live concert with the singer and musician.",
+        }))
 
 
 class GenreClassificationTests(unittest.TestCase):
