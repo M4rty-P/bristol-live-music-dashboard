@@ -65,6 +65,12 @@ def validate_events(events):
     for event in matches("dBs"):
         if not re.fullmatch(r"£4(?:\.00)?", str(event.get("tickets") or "")):
             errors.append("dBs should show £4 public entry, not Free or Not announced.")
+        if (event.get("genres") or [None])[0] != "Various":
+            errors.append("dBs seven-artist showcase should be classified as Various.")
+
+    for event in matches("LOVE IS NOISE"):
+        if (event.get("genres") or [None])[0] != "Metal":
+            errors.append("LOVE IS NOISE should be classified as Metal from its alt-metal billing.")
 
     for event in events:
         if event.get("name") == "Jungle" and event.get("date") == "2027-06-19":
