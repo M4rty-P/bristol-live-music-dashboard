@@ -698,18 +698,18 @@ def mb_key(value):
 def musicbrainz_json(url):
     """Fetch MusicBrainz JSON with bounded retries for transient service failures."""
     last_error = None
-    for attempt in range(4):
+    for attempt in range(3):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=20) as response:
+            with urllib.request.urlopen(req, timeout=12) as response:
                 return json.loads(response.read().decode("utf-8", "replace"))
         except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as exc:
             last_error = exc
             status = getattr(exc, "code", None)
             transient = status in (429, 500, 502, 503, 504) or isinstance(exc, (urllib.error.URLError, TimeoutError))
-            if not transient or attempt == 3:
+            if not transient or attempt == 2:
                 raise
-            delay = min(20, 2 ** (attempt + 1))
+            delay = 2 ** (attempt + 1)
             print(f"Retrying MusicBrainz after {exc!s} in {delay}s")
             time.sleep(delay)
     raise last_error
@@ -976,13 +976,21 @@ def main():
     # Work through the backlog promptly while staying within MusicBrainz's
     # conservative request rate. Failed/no-match lookups are not cached, so
     # they can be retried after artist-name cleanup or a later source refresh.
+    consecutive_mb_failures = 0
     for artist in unresolved[:20]:
         try:
             found_genres = musicbrainz_artist_genres(artist)
+            consecutive_mb_failures = 0
             if found_genres:
                 artist_genres[mb_key(artist)] = found_genres
         except Exception as exc:
+            consecutive_mb_failures += 1
             print(f"MusicBrainz lookup skipped for {artist!r}: {exc}")
+            # If the metadata service is down, stop rather than retrying the
+            # same failing endpoint for every remaining artist in this run.
+            if consecutive_mb_failures >= 3:
+                print("MusicBrainz appears unavailable; pausing artist enrichment until the next refresh.")
+                break
         time.sleep(1.1)
 
     for event in merged.values():
