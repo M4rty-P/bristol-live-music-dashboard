@@ -168,7 +168,7 @@ def event_page_description(page):
     patterns = [
         r"<meta[^>]+(?:name|property)=[\"'](?:description|og:description|twitter:description)[\"'][^>]+content=[\"'](.*?)[\"']",
         r"<meta[^>]+content=[\"'](.*?)[\"'][^>]+(?:name|property)=[\"'](?:description|og:description|twitter:description)[\"']",
-        r"\"description\"\s*:\s*\"((?:\\\\.|[^\"\\\\])*)\""
+        r"\"description\"\s*:\s*\"((?:\\.|[^\"\\])*)\""
     ]
     values = []
     for pattern in patterns:
@@ -343,9 +343,9 @@ def ticket_details_from_description(description):
         fee_patterns = [
             (r"(?P<label>order processing|booking|service|transaction|handling|facility|administration|admin)\\s+fees?\\s*(?:of|:)?\\s*£\\s*(?P<amount>\\d+(?:\\.\\d{1,2})?)", None),
             (r"£\\s*(?P<amount>\\d+(?:\\.\\d{1,2})?)\\s+(?P<label>order processing|booking|service|transaction|handling|facility|administration|admin)\\s+fees?", None),
-            (r"\\+\\s*(?P<amount>\\d+)p\\s*(?P<label>booking|service|transaction|handling|facility|order processing)\\s+fee", None),
+            (r"\\+\\s*(?P<amount>\\d+p)\\s*(?P<label>booking|service|transaction|handling|facility|order processing)\\s+fee", None),
             (r"\\+\\s*£\\s*(?P<amount>\\d+(?:\\.\\d{1,2})?)\\s*(?P<label>booking|service|transaction|handling|facility|order processing)\\s+fee", None),
-            (r"\\+\\s*£\\s*(?P<amount>\\d+(?:\\.\\d{1,2})?)", "booking"),
+            (r"(?:\\+|plus)\\s*£\\s*(?P<amount>\\d+(?:\\.\\d{1,2})?)", "booking"),
         ]
         for pattern, default_label in fee_patterns:
             fee = re.search(pattern, clean, re.I)
@@ -1068,7 +1068,7 @@ def main():
                 description, re.I
             ):
                 event["tickets"] = recovered
-            elif "booking fee" in recovered and current.startswith(recovered.split(" + ", 1)[0]):
+            elif "(incl." in recovered:
                 event["tickets"] = recovered
 
     # Apply verified checkout totals after description recovery so routine refreshes
