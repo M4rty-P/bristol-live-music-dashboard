@@ -169,7 +169,7 @@ class GenreClassificationTests(unittest.TestCase):
                 "artists": ["dBs Live"],
                 "sourceGenres": [],
                 "eventDescription": (
-                    "A night of emerging talent. Seven artists scheduled to perform."
+                    "A night of emerging talent. 7 artists scheduled to perform."
                 ),
             },
             {},
