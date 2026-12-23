@@ -22,10 +22,24 @@ class TicketClassificationTests(unittest.TestCase):
             "£68.93",
         )
 
-    def test_explicit_price_and_booking_fee(self):
+    def test_explicit_price_and_booking_fee_includes_mandatory_fee(self):
         self.assertEqual(
             ticket_details_from_description("Advance tickets £7 + 60p booking fee"),
-            "£7 + 60p booking fee",
+            "£7.60 (incl. £0.60 booking fee)",
+        )
+
+    def test_order_processing_fee_is_added_to_ticket_price(self):
+        self.assertEqual(
+            ticket_details_from_description(
+                "General admission from £68.93; order processing fee £2.25"
+            ),
+            "£71.18 (incl. £2.25 order processing fee)",
+        )
+
+    def test_fee_after_amount_is_included(self):
+        self.assertEqual(
+            ticket_details_from_description("Tickets £16 plus £1.25 booking fee"),
+            "£17.25 (incl. £1.25 booking fee)",
         )
 
     def test_unknown_is_not_free(self):
