@@ -16,6 +16,12 @@ class TicketClassificationTests(unittest.TestCase):
     def test_explicit_free_entry(self):
         self.assertEqual(ticket_details_from_description("Free entry!"), "Free")
 
+    def test_general_admission_from_price_is_recovered(self):
+        self.assertEqual(
+            ticket_details_from_description("General admission from £68.93"),
+            "£68.93",
+        )
+
     def test_explicit_price_and_booking_fee(self):
         self.assertEqual(
             ticket_details_from_description("Advance tickets £7 + 60p booking fee"),
@@ -287,6 +293,17 @@ class GenreClassificationTests(unittest.TestCase):
             split_event_artists("Asleep At The Helm"),
             ["Asleep At The Helm"],
         )
+
+    def test_ticketmaster_and_visit_bristol_pages_are_price_sources(self):
+        urls = description_candidate_urls({
+            "url": "https://www.ticketmaster.co.uk/jungle-bristol-19-06-2027/event/37006577E31F8389",
+            "eventPages": [
+                {"url": "https://visitbristol.co.uk/event/jungle-in-queen-square/357698301/"},
+            ],
+        })
+        self.assertEqual(len(urls), 2)
+        self.assertIn("ticketmaster.co.uk", urls[0])
+        self.assertIn("visitbristol.co.uk", urls[1])
 
     def test_thekla_description_uses_accessible_gigantic_ticket_page_first(self):
         urls = description_candidate_urls(
