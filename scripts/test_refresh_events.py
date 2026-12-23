@@ -284,10 +284,10 @@ class GenreClassificationTests(unittest.TestCase):
             ["Pop", "Folk"],
         )
 
-    def test_singer_songwriter_sessions_are_not_various_due_to_open_mic_add_on(self):
+    def test_contemporary_folk_session_is_not_various_due_to_open_mic_add_on(self):
         result = classify_event_genres(
             {
-                "name": "The Singer/Songwriter Sessions",
+                "name": "Contemporary Folk Sessions",
                 "artists": ["The Singer/Songwriter Sessions"],
                 "sourceGenres": ["Indie"],
                 "eventDescription": (
@@ -387,8 +387,8 @@ class GenreClassificationTests(unittest.TestCase):
     def test_ska_band_with_late_dj_keeps_ska_primary(self):
         result = classify_event_genres(
             {
-                "name": "Port-O-Ska + DJ Alchemyth til late",
-                "artists": ["Port-O-Ska", "DJ Alchemyth"],
+                "name": "Seven-piece Ska Band + late DJ",
+                "artists": ["Example Ska Band", "DJ Example"],
                 "sourceGenres": [],
                 "eventDescription": (
                     "Port-O-Ska is a seven-piece band playing tribute to the birth "
