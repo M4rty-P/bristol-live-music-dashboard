@@ -192,11 +192,84 @@ def event_page_description(page):
 
 
 def genres_from_description(description):
-    found = []
+    """Return recognised genres in the order they are actually mentioned."""
+    text = description or ""
+    matches = []
     for pattern, genre in DESCRIPTION_GENRE_HINTS:
-        if pattern.search(description or "") and genre not in found:
+        for match in pattern.finditer(text):
+            matches.append((match.start(), match.end(), genre))
+    found = []
+    for _, _, genre in sorted(matches):
+        if genre not in found:
             found.append(genre)
     return found
+
+
+def explicit_event_genres(description):
+    """Extract genres explicitly describing the event, not incidental influences.
+
+    This is deliberately language-based rather than tied to individual event
+    names. Explicit descriptions of what an act is playing take precedence over
+    broad or erroneous tags supplied by an event aggregator.
+    """
+    text = " ".join(str(description or "").split())[:3000]
+    candidates = []
+
+    # Direct declarations such as "playing ska music" or "a tribute to the
+    # birth of ska music" identify the event's defining genre. Stop at the
+    # word "music" so later-mentioned influences cannot displace it.
+    direct = re.compile(
+        r"\\b(?:playing|performing|tribute to(?: the birth of)?|"
+        r"dedicated to)\\s+(?:the\\s+)?(?P<genre>[a-z][a-z -]{1,35}?)\\s+music\\b",
+        re.I,
+    )
+    for match in direct.finditer(text):
+        genres = genres_from_description(match.group("genre"))
+        if genres:
+            candidates.append((match.start(), [genres[0]]))
+
+    # Genre-led descriptions such as "contemporary folk and singer-songwriter
+    # music" or "a night of reggae, dancehall and dub".
+    for match in re.finditer(
+        r"\\b(?:contemporary\\s+)?(?P<genre>folk|punk|ska|reggae|jazz|"
+        r"blues|soul|funk|country|classical|gospel|metal|hip-hop|house|"
+        r"techno|disco|electronic|ambient)\\s+and\\s+"
+        r"(?:singer[- ]songwriter|[a-z -]{2,25})\\s+music\\b",
+        text, re.I,
+    ):
+        genres = genres_from_description(match.group(0))
+        if genres:
+            candidates.append((match.start(), genres))
+
+    # Event copy often describes a coherent DJ set or bill as a sequence:
+    # "sets going from garage to jungle". Preserve that order.
+    for match in re.finditer(
+        r"\\b(?:sets? going from|moving from)\\s+(?P<clause>[^.!?]{1,120})",
+        text, re.I,
+    ):
+        clause = re.split(r"\\b(?:will feature|featuring|with live)\\b", match.group("clause"), maxsplit=1, flags=re.I)[0]
+        genres = genres_from_description(clause)
+        if genres:
+            candidates.append((match.start(), genres))
+
+    # A DJ/record selection described as a list ("with reggae, rocksteady,
+    # lovers rock, dancehall and dub — all on vinyl") is also explicit event
+    # evidence. Restrict this rule to clear list/selection wording.
+    for match in re.finditer(
+        r"\\bwith\\s+(?P<clause>[^.!?]{1,150}?)(?=\\s*[-—:]\\s*(?:all|on vinyl|the music)|[.!?]|$)",
+        text, re.I,
+    ):
+        clause = match.group("clause")
+        if re.search(r",|\\band\\b", clause, re.I):
+            genres = genres_from_description(clause)
+            if genres:
+                candidates.append((match.start(), genres))
+
+    if not candidates:
+        return []
+    # The earliest clear event-defining statement wins. Later influences,
+    # support acts and venue copy are not allowed to rewrite it.
+    return candidates[0][1]
 
 
 
@@ -860,19 +933,16 @@ def classify_event_genres(event, artist_genres):
     ]
     title = event.get("name", "") or ""
 
-    # Use event-specific genre evidence when the listing feed has no genre.
-    # Two clear event-copy patterns also correct known broad feed tags: a
-    # garage/jungle bill and an explicitly contemporary-folk session.
-    if description_genres and not source_genres:
+    # Explicit event-copy declarations outrank aggregator tags. Generic
+    # language rules handle any act/event; there are no event-name exceptions.
+    explicit_genres = explicit_event_genres(genre_evidence_text)
+    if explicit_genres:
+        source_genres = explicit_genres + [
+            genre for genre in source_genres
+            if genre.casefold() not in {item.casefold() for item in explicit_genres}
+        ]
+    elif description_genres and not source_genres:
         source_genres = description_genres
-    if re.search(r"\b(?:world )?garage\s*(?:/|and)\s*jungle\b|\bsets? going from .*?garage .*?jungle\b", genre_evidence_text, re.I):
-        source_genres = ["Jungle", "Garage"]
-    elif re.search(r"\bcontemporary folk\b", genre_evidence_text, re.I):
-        source_genres = ["Folk"] + [g for g in description_genres if g != "Folk"]
-    elif re.search(r"\bplaying (?:a tribute to )?(?:the birth of )?ska music\b|\btribute to the birth of ska\b", genre_evidence_text, re.I):
-        source_genres = ["Ska"] + [g for g in description_genres if g != "Ska"]
-    elif re.search(r"\b(?:with|playing)\s+reggae,\s*rocksteady,\s*lovers rock,\s*dancehall and dub\b", genre_evidence_text, re.I):
-        source_genres = ["Reggae", "Dancehall", "Dub"]
     variety_signal = bool(re.search(
         r"\b(?:all forms of|multi[- ]genre|genre[- ]spanning|"
         r"variety night|genre[- ]bending|mash[- ]?up style|"
