@@ -796,7 +796,7 @@ def classify_event_genres(event, artist_genres):
         description, re.I
     ))
     dj_or_open_format = bool(re.search(
-        r"\b(?:dj|djs|takeover|open mic|live jam|clubnight|club night)\b",
+        r"\b(?:dj(?:s|ing)?|takeover|open mic|live jam|clubnight|club night)\b",
         title + " " + description, re.I
     ))
     open_mic_without_genre = bool(
