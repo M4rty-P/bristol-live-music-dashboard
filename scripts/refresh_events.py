@@ -865,9 +865,9 @@ def classify_event_genres(event, artist_genres):
     # garage/jungle bill and an explicitly contemporary-folk session.
     if description_genres and not source_genres:
         source_genres = description_genres
-    if re.search(r"\\b(?:world )?garage\\s*(?:/|and)\\s*jungle\\b|\\bsets? going from .*?garage .*?jungle\\b", genre_evidence_text, re.I):
+    if re.search(r"\b(?:world )?garage\s*(?:/|and)\s*jungle\b|\bsets? going from .*?garage .*?jungle\b", genre_evidence_text, re.I):
         source_genres = ["Jungle", "Garage"]
-    elif re.search(r"\\bcontemporary folk\\b", genre_evidence_text, re.I):
+    elif re.search(r"\bcontemporary folk\b", genre_evidence_text, re.I):
         source_genres = ["Folk"] + [g for g in description_genres if g != "Folk"]
     variety_signal = bool(re.search(
         r"\b(?:all forms of|multi[- ]genre|genre[- ]spanning|"
