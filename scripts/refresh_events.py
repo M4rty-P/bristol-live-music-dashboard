@@ -869,6 +869,10 @@ def classify_event_genres(event, artist_genres):
         source_genres = ["Jungle", "Garage"]
     elif re.search(r"\bcontemporary folk\b", genre_evidence_text, re.I):
         source_genres = ["Folk"] + [g for g in description_genres if g != "Folk"]
+    elif re.search(r"\bplaying (?:a tribute to )?(?:the birth of )?ska music\b|\btribute to the birth of ska\b", genre_evidence_text, re.I):
+        source_genres = ["Ska"] + [g for g in description_genres if g != "Ska"]
+    elif re.search(r"\b(?:with|playing)\s+reggae,\s*rocksteady,\s*lovers rock,\s*dancehall and dub\b", genre_evidence_text, re.I):
+        source_genres = ["Reggae", "Dancehall", "Dub"]
     variety_signal = bool(re.search(
         r"\b(?:all forms of|multi[- ]genre|genre[- ]spanning|"
         r"variety night|genre[- ]bending|mash[- ]?up style|"
