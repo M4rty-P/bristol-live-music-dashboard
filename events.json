@@ -4662,13 +4662,12 @@
       "artists": [
         "Keywest"
       ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [
-        "Rock",
-        "Folk"
+      "sourceGenres": [
+        "Pop"
       ],
-      "genreEtAl": true,
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescriptionAttempts": 4,
       "eventDescription": "Buy Keywest tickets directly from their Bristol gig promoter for £29.50+£2.40. Passes valid Friday 29th January at Exchange in Bristol. Keywest return to Bristol for an unforgettable headline performance! Plus supports TBA 7pm doors £29.50 Adv Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact access@exchangebristol.com Keywest return to Bristol for an unforgettable headline performance! A gig held at Exchange on Friday 29th January . The event starts at 19:15 .",
       "eventDescriptionFetched": true,
@@ -4920,12 +4919,12 @@
       "artists": [
         "A Tribute to The Strokes"
       ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [
-        "Rock"
+      "sourceGenres": [
+        "Indie"
       ],
-      "genreEtAl": true,
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescriptionAttempts": 4,
       "eventDescription": "Buy A Tribute to The Strokes tickets directly from their Bristol gig promoter for £15+£1.20. Passes valid Saturday 30th January at Exchange in Bristol. The Adults are Talking A Tribute to The Strokes With support from Mariner 7pm doors £15/18 Adv Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact access@exchangebristol.com With support from Mariner A gig held at Exchange on Saturday 30th January . The event starts at 19:15 . The Adults are Talking A Tribute to The Strokes With support from Mariner 7pm doors £15/18 Adv Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact [email protected]",
       "eventDescriptionFetched": true,
@@ -6076,7 +6075,9 @@
       "artists": [
         "DUBKASM//20TH Stokes Croft Sub Session SPECIAL"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Dub"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -6542,12 +6543,12 @@
       "artists": [
         "She Wants Revenge"
       ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [
-        "Indie"
+      "sourceGenres": [
+        "Post-punk"
       ],
-      "genreEtAl": true,
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescription": "Buy and sell tickets safely for She Wants Revenge | Bristol taking place at 12 St Thomas St, Redcliffe, Bristol, United Kingdom She Wants Revenge tickets – Wed, 10 Feb 2027, 7:30 pm at The Fleece She Wants Revenge tickets She Wants Revenge Our safe-scan technology and partnerships with ticketing and payment providers help ensure only real tickets are for sale and transactions are secure. We cap prices to ensure you always pay a fair amount. 7 with Auto-purchase On sale now Looking to buy or sell? 15+ fans are on the waitlist Check out the line up, location and other details",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
@@ -6963,7 +6964,9 @@
         "Adam Curtain, Ruby Ruby",
         "Residents"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Electronic"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -7127,7 +7130,9 @@
       "artists": [
         "Suicide Commando"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Electronic"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -7253,14 +7258,14 @@
       "artists": [
         "Obie Trice"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Hip-hop"
+      ],
       "performerNames": [
         "Obie Trice"
       ],
-      "otherGenres": [
-        "Rap"
-      ],
-      "genreEtAl": true,
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescription": "",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
@@ -8954,12 +8959,12 @@
       "artists": [
         "Asleep At The Helm"
       ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [
-        "Hardcore"
+      "sourceGenres": [
+        "Metal"
       ],
-      "genreEtAl": true,
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescriptionAttempts": 4,
       "eventDescription": "Buy Asleep At The Helm tickets directly from their Bristol gig promoter for £10+80p. Passes valid Saturday 27th February at Exchange in Bristol. Asleep At The Helm Special guests Smiling Politely, Only The Righteous + Falling Empires £10 Adv 7pm doors Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email access@exchangebristol.com Special guests Smiling Politely, Only The Righteous + Falling Empires A gig held at Exchange on Saturday 27th February . The event starts at 19:15 . Asleep At The Helm Special guests Smiling Politely, Only The Righteous + Falling Empires £10 Adv 7pm doors Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email [email protected]",
       "eventDescriptionFetched": true,
@@ -10364,14 +10369,14 @@
       "artists": [
         "Original Koffee"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Reggae"
+      ],
       "performerNames": [
         "Original Koffee"
       ],
-      "otherGenres": [
-        "Dancehall"
-      ],
-      "genreEtAl": true,
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescription": "",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
@@ -10600,14 +10605,14 @@
       "artists": [
         "Chris Helme"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Indie"
+      ],
       "performerNames": [
         "Chris Helme"
       ],
-      "otherGenres": [
-        "Rock"
-      ],
-      "genreEtAl": true,
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescription": "",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
@@ -11054,12 +11059,12 @@
       "artists": [
         "Blackout Problems"
       ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [
-        "Indie"
+      "sourceGenres": [
+        "Alternative rock"
       ],
-      "genreEtAl": true,
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescriptionAttempts": 4,
       "eventDescription": "Buy Blackout Problems tickets directly from their Bristol gig promoter for £15+£1.20. Passes valid Wednesday 17th March at Exchange in Bristol. Blackout Problems Plus supports TBA 7pm doors £15 Adv Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact access@exchangebristol.com A gig held at Exchange on Wednesday 17th March . The event starts at 19:15 . Blackout Problems Plus supports TBA 7pm doors £15 Adv Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact [email protected]",
       "eventDescriptionFetched": true,
@@ -11808,12 +11813,12 @@
       "artists": [
         "Gorerotted"
       ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [
-        "Hardcore"
+      "sourceGenres": [
+        "Metal"
       ],
-      "genreEtAl": true,
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescriptionAttempts": 4,
       "eventDescription": "Buy Gorerotted tickets directly from their Bristol gig promoter for £22+£1.70. Passes valid Friday 26th March at Exchange in Bristol. Gorerotted With support from Crepitation, Foetal Juice and Eproctophilic Necrophile 7pm doors £22 Adv We are ecstatic to announce the first South West date for Goregrind hero With support from Crepitation, Foetal Juice and Eproctophilic Necrophile A gig held at Exchange on Friday 26th March . The event starts at 19:15 . Gorerotted With support from Crepitation, Foetal Juice and Eproctophilic Necrophile 7pm doors £22 Adv We are ecstatic to announce the first South West date for Goregrind hero's GOREROTTED since disbanding in 2008! FRIDAY 26TH MARCH 2027 - EXCHANGE, BRISTOL. - SAVE THE DATE! Public health warning!! 2026 sees Gorerotted back from the Dead, and they will once again be bringing the unholy racket of 'Mutilated In Minutes' and 'Only Tools And Corpses' to the stage! Tickets are extremely limited and expected to sell FAST so make sure to grab yours NOW from seetickets.com or headfirstbristol.co.uk to secure you're attendance! Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact [email protected]",
       "eventDescriptionFetched": true,
@@ -11838,12 +11843,12 @@
       "artists": [
         "Outta Pocket"
       ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [
-        "Metal"
+      "sourceGenres": [
+        "Hardcore"
       ],
-      "genreEtAl": true,
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescriptionAttempts": 4,
       "eventDescription": "Buy Outta Pocket tickets directly from their Bristol gig promoter for £14+£1.10. Passes valid Friday 26th March at Strange Brew in Bristol. Blowout x BYP Presents - Outta Pocket - Stoked to be bringing more Bay Area beatdown to you with our friends in BYP next March, where we Blowout x BYP presents Outta Pocket, Malignant Methods, Tempers Fray and Toothache at Strange Brew, Bristol A gig held at Strange Brew on Friday 26th March . The event starts at 19:00 . Blowout x BYP Presents - Outta Pocket - Stoked to be bringing more Bay Area beatdown to you with our friends in BYP next March, where we'll have Outta Pocket tearing through Bristol for the first time. Some of the UK's best joining on support with Malignant Methods, Tempers Fray and Toothache completing this generational line up. Pack it out, gonna be one to remember. Mar 26th 2027 Strange Brew, Bristol Doors 7pm / £18adv",
       "eventDescriptionFetched": true,
@@ -11999,12 +12004,12 @@
       "artists": [
         "Beheaded"
       ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [
-        "Hardcore"
+      "sourceGenres": [
+        "Metal"
       ],
-      "genreEtAl": true,
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescriptionAttempts": 5,
       "eventDescription": "Buy Beheaded tickets directly from their Bristol gig promoter for £18.50+£1.50. Passes valid Sunday 28th March at Exchange in Bristol. Beyond The Grave presents Beheaded With Basement Torture Killings, Sublime Cadaveric Decomposition, Anti-Sapien and Pestifier 7pm doors £18.50 Adv Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact access@exchangebristol… With Basement Torture Killings, Sublime Cadaveric Decomposition, Anti-Sapien and Pestifier A gig held at Exchange on Sunday 28th March . The event starts at 19:15 . Beyond The Grave presents Beheaded With Basement Torture Killings, Sublime Cadaveric Decomposition, Anti-Sapien and Pestifier 7pm doors £18.50 Adv Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact [email protected]",
       "eventDescriptionFetched": true,
@@ -13010,14 +13015,14 @@
       "artists": [
         "Lila Ike"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Reggae"
+      ],
       "performerNames": [
         "Lila Ike"
       ],
-      "otherGenres": [
-        "Soul"
-      ],
-      "genreEtAl": true,
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescription": "",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
@@ -13261,12 +13266,12 @@
       "artists": [
         "Lightning Bug"
       ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [
-        "Indie"
+      "sourceGenres": [
+        "Shoegaze"
       ],
-      "genreEtAl": true,
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescriptionAttempts": 4,
       "eventDescription": "Buy Lightning Bug tickets directly from their Bristol gig promoter for £12+90p. Passes valid Thursday 15th April at Exchange in Bristol. Real Sounds presents Lightning Bug Plus supports TBA 7pm doors £12 Adv Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email access@exchangebristol.com Real Sounds presents A gig held at Exchange on Thursday 15th April . The event starts at 19:15 . Real Sounds presents Lightning Bug Plus supports TBA 7pm doors £12 Adv Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email [email protected]",
       "eventDescriptionFetched": true,
@@ -13873,12 +13878,12 @@
       "artists": [
         "Lust For Youth"
       ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [
-        "Indie"
+      "sourceGenres": [
+        "Electronic"
       ],
-      "genreEtAl": true,
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescriptionAttempts": 4,
       "eventDescription": "Buy Lust For Youth tickets directly from their Bristol gig promoter for £13+£1. Passes valid Wednesday 21st April at Exchange in Bristol. Real Sounds presents Lust For Youth Special guests TBA £13 Adv 7pm doors Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact access@exchangebristol.com Special guests TBA A gig held at Exchange on Wednesday 21st April . The event starts at 19:15 . Real Sounds presents Lust For Youth Special guests TBA £13 Adv 7pm doors Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact [email protected]",
       "eventDescriptionFetched": true,
@@ -14809,14 +14814,14 @@
       "artists": [
         "Fred Wesley"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Funk"
+      ],
       "performerNames": [
         "Fred Wesley"
       ],
-      "otherGenres": [
-        "Jazz"
-      ],
-      "genreEtAl": true,
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescription": "",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
@@ -15468,13 +15473,12 @@
       "artists": [
         "Love"
       ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [
-        "Folk",
-        "Rock"
+      "sourceGenres": [
+        "Psychedelic"
       ],
-      "genreEtAl": true,
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescription": "Buy Love - Forever Changes 60th Anniversary Tour tickets at The Fleece, Bristol for 27th May 2027, 19:30 at Gigantic Tickets Buy tickets and see event information for Love - Forever Changes 60th Anniversary Tour. Home 60s Love Thursday 27th May 2027 The Fleece, Bristol The Fleece 12 St. Thomas Street Bristol UK BS16JJ Doors at 19:30 ENTER YOUR DISCOUNT/PROMO CODE BELOW: Looking to reedem your gift certifcate? Your gift voucher number is needed later during the checkout process. Click here for more information The Fleece 12 St. Thomas Street Bristol UK BS16JJ Location north_east This event takes place on Thursday 27th May 2027. The event is being held at The Fleece in Bristol. Tickets go on sale on Friday 25th September at 10:00am. Availability is subject to demand. Ticket availability is shown in real time on this page. If tickets are available, you can book securely online through Gigantic. A maximum of 6 tickets can be purchased per customer for this event. This event takes place on Thursday 27th May 2027. \"}},{\"@type\":\"Question\",\"name\":\"Where is this event being held?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" The event is being held at The Fleece in Bristol. \"}},{\"@type\":\"Question\",\"name\":\"When do tickets go on sale?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" Tickets go on sale on Friday 25th September at 10:00am. Availability is subject to demand. \"}},{\"@type\":\"Question\",\"name\":\"Are tickets still available?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" Ticket availability is shown in real time on this page. If tickets are available, you can book securely online through Gigantic. \"}},{\"@type\":\"Question\",\"name\":\"What is the ticket limit?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\" A maximum of 6 tickets can be purchased per customer for this event. \"}}]} Buying Tickets Events near you Events on sale today Events on sale this week Events by location Events by genre Buy gift vouchers Buy VIP experiences Customer support Help centre Buying tickets safely Protect your tickets Sell your tickets Helping charities Track your order Login to your account Keep up to date Blog X Instagram Facebook TikTok Linkedin Subscribe to our newsletter Create & Ticket your event Whether you're a promoter, a venue, a musician, or a festival organiser, we’re the ticket agency that’s always on your side. Rest assured, there's no event too big or too small for us, whether it's an intimate event to a room of 50, or an outdoor festival for tens of thousands.",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
@@ -15786,7 +15790,9 @@
       "artists": [
         "Just Radiohead"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Alternative rock"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -16175,14 +16181,14 @@
       "artists": [
         "McFly"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Pop"
+      ],
       "performerNames": [
         "McFly"
       ],
-      "otherGenres": [
-        "Rock"
-      ],
-      "genreEtAl": true,
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescription": "",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
@@ -16341,14 +16347,14 @@
       "artists": [
         "Absolute Amy"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Soul"
+      ],
       "performerNames": [
         "Absolute Amy"
       ],
-      "otherGenres": [
-        "R&B"
-      ],
-      "genreEtAl": true,
+      "otherGenres": [],
+      "genreEtAl": false,
       "eventDescription": "",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
@@ -16406,7 +16412,9 @@
       "artists": [
         "Robert Arkins Commitments"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Soul"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -16834,12 +16842,8 @@
       "Soul"
     ]
   },
-  "refreshedAt": "2026-12-23T09:35:55.087345+00:00",
+  "refreshedAt": "2026-12-23T09:38:28.139252+00:00",
   "sourcesChecked": 16,
-  "sourcesFailed": 3,
-  "sourceErrors": [
-    "https://www.theklabristol.co.uk/live/: HTTP Error 403: Forbidden",
-    "https://www.ticketmaster.co.uk/venue/254650: HTTP Error 403: Forbidden",
-    "https://thefleece.co.uk/whats-on/gigs/: HTTP Error 403: Forbidden"
-  ]
+  "sourcesFailed": 0,
+  "sourceErrors": []
 }
