@@ -8,6 +8,7 @@ on:
     branches: ["main"]
     paths:
       - "scripts/refresh_events.py"
+      - "scripts/test_*.py"
       - ".github/workflows/refresh-events.yml"
 
 permissions:
