@@ -247,6 +247,21 @@ class GenreClassificationTests(unittest.TestCase):
         self.assertEqual(result["genres"], ["Electronic"])
         self.assertEqual(result["otherGenres"], [])
 
+    def test_dnb_and_jungle_night_keeps_dnb_primary(self):
+        result = classify_event_genres(
+            {
+                "name": "Slippin - Hugh Hardie, Submarine, Astralis",
+                "artists": ["Hugh Hardie", "Submarine", "Astralis"],
+                "sourceGenres": [],
+                "eventDescription": (
+                    "Slippin is a DnB and Jungle night. A nod to the classics."
+                ),
+            },
+            {},
+        )
+        self.assertEqual(result["genres"], ["Drum and bass"])
+        self.assertEqual(result["otherGenres"], ["Jungle"])
+
     def test_drum_and_bass_bill_keeps_its_primary_genre(self):
         result = classify_event_genres(
             {
