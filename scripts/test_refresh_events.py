@@ -3,6 +3,9 @@ import unittest
 from refresh_events import (
     classify_event_genres,
     genres_from_description,
+    mb_key,
+    split_event_artists,
+    ARTIST_GENRE_OVERRIDES,
     ticket_details_from_description,
     valid_event_record,
 )
@@ -226,6 +229,26 @@ class GenreClassificationTests(unittest.TestCase):
             genres_from_description("A band playing ska music"),
             ["Ska"],
         )
+
+    def test_asleep_at_the_helm_name_is_not_split_at_the_word_at(self):
+        self.assertEqual(
+            split_event_artists("Asleep At The Helm"),
+            ["Asleep At The Helm"],
+        )
+
+    def test_verified_artist_overrides_cover_known_acts(self):
+        expected = {
+            "Obie Trice": "Hip-hop",
+            "Original Koffee": "Reggae",
+            "Lila Ike": "Reggae",
+            "Fred Wesley": "Funk",
+            "She Wants Revenge": "Post-punk",
+            "Gorerotted": "Metal",
+            "McFly": "Pop",
+            "Dubkasm": "Dub",
+        }
+        for artist, genre in expected.items():
+            self.assertEqual(ARTIST_GENRE_OVERRIDES[mb_key(artist)][0], genre)
 
     def test_ska_band_with_late_dj_keeps_ska_primary(self):
         result = classify_event_genres(
