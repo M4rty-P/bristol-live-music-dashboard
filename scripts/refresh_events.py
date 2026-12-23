@@ -272,6 +272,8 @@ def ticket_details_from_description(description):
     lower = clean.casefold()
     if re.search(r"\b(?:free entry|free admission|admission is free|no cover charge)\b", lower):
         return "Free"
+    if re.search(r"\b0p\s*\+\s*0p\b", lower):
+        return "Free"
     if re.search(r"\b(?:pay what you can|pay what you want|pwyc|pay-what-you-can)\b", lower):
         suggested = re.search(r"(?:suggested donation|suggested price|from)\s*£\s*(\d+(?:\.\d{1,2})?)", clean, re.I)
         return "Pay what you can" + (f" (suggested £{suggested.group(1)})" if suggested else "")
