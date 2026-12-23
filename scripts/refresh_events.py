@@ -734,6 +734,27 @@ def ticket_details_from_description(description):
     return "Not announced"
 
 
+def normalise_event_name(name, venue):
+    """Remove a redundant venue suffix from an event title before deduplication."""
+    value = " ".join(str(name or "").split()).strip()
+    venue = " ".join(str(venue or "").split()).strip()
+    if venue:
+        value = re.sub(
+            r"\s+at\s+(?:the\s+)?" + re.escape(venue) + r"\s*$",
+            "", value, flags=re.I,
+        ).strip()
+    return value
+
+
+def normalise_ticket_label(value):
+    """Convert explicit mandatory fees in stored ticket labels to payable totals."""
+    label = " ".join(str(value or "").split()).strip()
+    if not label:
+        return label
+    recovered = ticket_details_from_description(label)
+    return recovered if "(incl." in recovered else label
+
+
 def event_from(item, source_url):
     name = as_text(item.get("name"))
     start = as_text(item.get("startDate"))[:10]
@@ -1302,6 +1323,8 @@ def main():
             continue
         event["venue"] = canonical_venue(event["venue"])
         event["name"] = re.sub(r"\s+in Bristol\s*$", "", str(event.get("name") or ""), flags=re.I).strip()
+        event["name"] = normalise_event_name(event["name"], event["venue"])
+        event["tickets"] = normalise_ticket_label(event.get("tickets"))
         event["sourceGenres"] = credible_genres(event.get("sourceGenres") or event.get("genres"))
         event["genreSourceType"] = event.get("genreSourceType") or "legacy"
         event["tickets"] = re.sub(r"\s*\(previously published\)", "", str(event.get("tickets") or ""), flags=re.I).strip()
@@ -1342,8 +1365,10 @@ def main():
             old["performerNames"] = list(dict.fromkeys(
                 (old.get("performerNames") or []) + (event.get("performerNames") or [])
             ))
-            if old.get("tickets") in ("", "Not announced") and event.get("tickets"):
-                old["tickets"] = event["tickets"]
+            old["tickets"] = normalise_ticket_label(old.get("tickets"))
+            incoming_ticket = normalise_ticket_label(event.get("tickets"))
+            if old.get("tickets") in ("", "Not announced") and incoming_ticket:
+                old["tickets"] = incoming_ticket
             combined = list(old.get("eventPages") or [])
             if not combined:
                 combined.append({"url": old["url"], "type": page_type(old["url"])})
