@@ -965,7 +965,7 @@ def main():
         urls = description_candidate_urls(event)
         used_fallback = False
         for url in urls:
-            used_fallback = url != event.get("url")
+            used_fallback = used_fallback or url != event.get("url")
             for retry in range(3):
                 try:
                     page = fetch(url)
