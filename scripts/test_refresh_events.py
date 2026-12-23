@@ -7,7 +7,8 @@ from refresh_events import (
     split_event_artists,
     description_candidate_urls,
     ARTIST_GENRE_OVERRIDES,
-    ticket_details_from_description,\n    scheduled_performance_dates,
+    ticket_details_from_description,
+    scheduled_performance_dates,
     valid_event_record,
 )
 
