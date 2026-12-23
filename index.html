@@ -1652,7 +1652,9 @@
       const eventPrices = e => {
         const ticketText = String(e.tickets || '').trim();
         if (/^(?:free(?:\s+(?:entry|admission))?|no cover)$/i.test(ticketText)) return [0];
-        return [...ticketText.matchAll(/£\s*([\d,]+(?:\.\d{1,2})?)/g)]
+        // Booking fees are not ticket prices and must not affect the slider.
+        const basePriceText = ticketText.split(/\bbooking fee\b/i)[0];
+        return [...basePriceText.matchAll(/£\s*([\d,]+(?:\.\d{1,2})?)/g)]
           .map(match => Number(match[1].replace(/,/g, '')))
           .filter(Number.isFinite);
       };
