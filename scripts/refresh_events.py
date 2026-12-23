@@ -703,7 +703,7 @@ def classify_event_genres(event, artist_genres):
         source_genres = description_genres
     variety_signal = bool(re.search(
         r"\b(?:open mic|all forms of|multi[- ]genre|genre[- ]spanning|"
-        r"from .{0,45} to .{0,45}|takeover|variety night)\b",
+        r"takeover|variety night)\b",
         description, re.I
     ))
     dj_or_open_format = bool(re.search(
