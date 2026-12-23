@@ -148,6 +148,20 @@ class GenreClassificationTests(unittest.TestCase):
         )
         self.assertEqual(result["genres"], ["Various"])
 
+    def test_global_grooves_dj_night_is_various(self):
+        result = classify_event_genres(
+            {
+                "name": "15 Years of Ru Robinson",
+                "artists": ["15 Years of Ru Robinson"],
+                "sourceGenres": [],
+                "eventDescription": (
+                    "A DJ set with tropical vibes, global grooves and world beats."
+                ),
+            },
+            {},
+        )
+        self.assertEqual(result["genres"], ["Various"])
+
     def test_drum_and_bass_bill_keeps_its_primary_genre(self):
         result = classify_event_genres(
             {
