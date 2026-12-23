@@ -15,7 +15,15 @@ class ProgressiveWebAppAssetsTests(unittest.TestCase):
         for size in ("192x192", "512x512"):
             icon = icons[size]
             self.assertEqual(icon.get("type"), "image/png")
-            self.assertTrue((ROOT / icon["src"].removeprefix("./")).is_file())
+            icon_path = ROOT / icon["src"].removeprefix("./")
+            self.assertTrue(icon_path.is_file())
+            with icon_path.open("rb") as image:
+                header = image.read(24)
+            self.assertEqual(header[:8], b"\\x89PNG\\r\\n\\x1a\\n")
+            width = int.from_bytes(header[16:20], "big")
+            height = int.from_bytes(header[20:24], "big")
+            expected = int(size.split("x")[0])
+            self.assertEqual((width, height), (expected, expected))
 
     def test_service_worker_precaches_both_png_icons(self):
         service_worker = (ROOT / "sw.js").read_text(encoding="utf-8")
