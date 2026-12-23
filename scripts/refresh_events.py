@@ -45,6 +45,12 @@ UA = "Mozilla/5.0 (compatible; BristolLiveMusicDashboard/1.0; +https://github.co
 
 # Verified artist-level classifications where general-purpose databases do not
 # reliably identify the act. Keys use mb_key(); order is primary genre first.
+# Verified unavoidable fees where ticketing checkout makes the minimum payable
+# amount higher than the headline ticket price.
+TICKET_PRICE_OVERRIDES = {
+    ("jungle", "2027-06-19", "queen square"): "£71.18 (incl. £2.25 order processing fee)",
+}
+
 ARTIST_GENRE_OVERRIDES = {
     "marcusjames": ["Electronic", "Alternative electronic", "Jazz"],
     # Verified artist classifications used when MusicBrainz is unavailable.
@@ -332,14 +338,23 @@ def ticket_details_from_description(description):
         amount = price_match.group(1)
         if float(amount) == 0:
             return "Free"
-        fee = re.search(
-            r"£\s*" + re.escape(amount) + r"\s*\+\s*(?:£\s*(\d+(?:\.\d{1,2})?)|(\d+)p)",
-            clean, re.I
-        )
-        if fee:
-            if fee.group(2):
-                return f"£{amount} + {fee.group(2)}p booking fee"
-            return f"£{amount} + £{fee.group(1)} booking fee"
+        # Include unavoidable booking/order/processing fees in the displayed
+        # minimum payable amount. Optional extras are deliberately excluded.
+        fee_patterns = [
+            (r"(?P<label>order processing|booking|service|transaction|handling|facility|administration|admin)\\s+fees?\\s*(?:of|:)?\\s*£\\s*(?P<amount>\\d+(?:\\.\\d{1,2})?)", None),
+            (r"£\\s*(?P<amount>\\d+(?:\\.\\d{1,2})?)\\s+(?P<label>order processing|booking|service|transaction|handling|facility|administration|admin)\\s+fees?", None),
+            (r"\\+\\s*(?P<amount>\\d+)p\\s*(?P<label>booking|service|transaction|handling|facility|order processing)\\s+fee", None),
+            (r"\\+\\s*£\\s*(?P<amount>\\d+(?:\\.\\d{1,2})?)\\s*(?P<label>booking|service|transaction|handling|facility|order processing)\\s+fee", None),
+            (r"\\+\\s*£\\s*(?P<amount>\\d+(?:\\.\\d{1,2})?)", "booking"),
+        ]
+        for pattern, default_label in fee_patterns:
+            fee = re.search(pattern, clean, re.I)
+            if fee:
+                raw_fee = fee.group("amount")
+                fee_amount = float(raw_fee[:-1]) / 100 if raw_fee.endswith("p") else float(raw_fee)
+                fee_label = (fee.groupdict().get("label") or default_label or "booking").lower()
+                total = float(amount) + fee_amount
+                return f"£{total:.2f} (incl. £{fee_amount:.2f} {fee_label} fee)"
         # Preserve multi-tier prices such as £2/£5/£10 or £15/18.
         tier = re.search(
             r"£\s*(\d+(?:\.\d{1,2})?)\s*/\s*(?:£\s*)?(\d+(?:\.\d{1,2})?)(?:\s*/\s*(?:£\s*)?(\d+(?:\.\d{1,2})?))?",
@@ -1055,6 +1070,17 @@ def main():
                 event["tickets"] = recovered
             elif "booking fee" in recovered and current.startswith(recovered.split(" + ", 1)[0]):
                 event["tickets"] = recovered
+
+    # Apply verified checkout totals after description recovery so routine refreshes
+    # cannot silently revert a known mandatory fee to the face value.
+    for event in merged.values():
+        key = (
+            re.sub(r"[^a-z0-9]", "", str(event.get("name", "")).casefold()),
+            str(event.get("date", "")),
+            re.sub(r"[^a-z0-9]", "", str(event.get("venue", "")).casefold()),
+        )
+        if key in TICKET_PRICE_OVERRIDES:
+            event["tickets"] = TICKET_PRICE_OVERRIDES[key]
 
     # Rebuild artist names from trustworthy performer metadata or the cleaned event title.
     # Do not reuse legacy split results: those caused solo acts to become multi-act events.
