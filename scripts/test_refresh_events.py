@@ -275,7 +275,7 @@ class GenreClassificationTests(unittest.TestCase):
     def test_description_genres_include_jungle_and_garage(self):
         self.assertEqual(
             genres_from_description("World garage and jungle DJs"),
-            ["Jungle", "Garage"],
+            ["Garage", "Jungle"],
         )
 
     def test_pop_and_singer_songwriter_description_genres(self):
