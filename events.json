@@ -1077,43 +1077,6 @@
       "eventDescriptionVersion": 4
     },
     {
-      "name": "Dusk Art Rhythm Quartet + DJ Rubba til late",
-      "genres": [
-        "Various"
-      ],
-      "date": "2027-01-09",
-      "venue": "The Canteen",
-      "tickets": "Free",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sat-9-jan-dusk-art-rhythm-quartet-dj-rubba-til-late--168398",
-      "status": "",
-      "eventPages": [
-        {
-          "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/sat-9-jan-dusk-art-rhythm-quartet-dj-rubba-til-late--168398",
-          "type": "listing"
-        }
-      ],
-      "artists": [
-        "Dusk Art Rhythm Quartet",
-        "DJ Rubba til late"
-      ],
-      "sourceGenres": [
-        "Hip-hop"
-      ],
-      "performerNames": [],
-      "otherGenres": [
-        "Hip-hop",
-        "Jazz",
-        "Dub",
-        "Soul",
-        "Funk"
-      ],
-      "genreEtAl": true,
-      "eventDescriptionAttempts": 4,
-      "eventDescription": "Event information for the Dusk Art Rhythm Quartet + DJ Rubba til late gig at The Canteen on Saturday 9th January. Includes set times, videos of the bands & musicians, flyers and ticket prices. *Free Entry! Evan Newman on organ (Edenheight, The Delta du Bruit, Mohawkestra) teams up with Errol Flynn on drums (Moonflowers, Break beat Era) and Dave Johns (Dub Mafia, Babyhead) to produce a raw and disruptive post-hip hop, psychfunk and soul jazz -influenced melee. https://www.facebook.com/duskartrhythmquartet Followed by DJ Rubba 2am! *before 9:30pm, £6 after A raw, genre-smashing blend of post-hip hop, psych-funk, and soul jazz A gig held at The Canteen on Saturday 9th January . The event starts at 22:00 . *Free Entry! Evan Newman on organ (Edenheight, The Delta du Bruit, Mohawkestra) teams up with Errol Flynn on drums (Moonflowers, Break beat Era) and Dave Johns (Dub Mafia, Babyhead) to produce a raw and disruptive post-hip hop, psychfunk and soul jazz -influenced melee. https://www.facebook.com/duskartrhythmquartet Followed by DJ Rubba 2am! *before 9:30pm, £6 after",
-      "eventDescriptionFetched": true,
-      "eventDescriptionVersion": 4
-    },
-    {
       "name": "Cool Hair Cuts for Boys",
       "genres": [
         "Alternative rock"
@@ -1173,38 +1136,6 @@
       "otherGenres": [],
       "genreEtAl": false,
       "eventDescriptionAttempts": 6
-    },
-    {
-      "name": "Bristol Sunday Art",
-      "genres": [
-        "Uncategorised"
-      ],
-      "date": "2027-01-10",
-      "venue": "Exchange",
-      "tickets": "£5.50",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-10-jan-bristol-sunday-art-167237",
-      "status": "",
-      "eventPages": [
-        {
-          "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-10-jan-bristol-sunday-art-167237",
-          "type": "listing"
-        },
-        {
-          "url": "https://www.headfirstbristol.co.uk/whats-on/exchange",
-          "type": "listing"
-        }
-      ],
-      "artists": [
-        "Bristol Sunday Art"
-      ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false,
-      "eventDescriptionAttempts": 4,
-      "eventDescription": "Buy Bristol Sunday Art tickets directly from their Bristol event promoter for £5+50p. Passes valid Sunday 10th January at Exchange in Bristol. Come and draw, paint and share with other likeminded people. There will be soup! and you are welcome to bring your own grub (aka food of your choice). There will be materials provided and guidance from the point of view of Lucia who is a self-taught artist, (and an environmental scientist). There will be a kettle for coffee and tea. Lucia believes that poetry overarches art, without the poetic mi… Space to draw and paint with guidance and materials provided. An event held at Exchange on Sunday 10th January . The event starts at 11:00 . Come and draw, paint and share with other likeminded people. There will be soup! and you are welcome to bring your own grub (aka food of your choice). There will be materials provided and guidance from the point of view of Lucia who is a self-taught artist, (and an environmental scientist). There will be a kettle for coffee and tea. Lucia believes that poetry overarches art, without the poetic mind there wouldn't be any art. In order to create any sculpture, music, text, painting, etc you need to apply the poetic mind. Through the poetic mind you can see much more than what your eye windows show you. Come with an open mind to experiment in a safe space. Trial and error is an effective way to learn. Materials that will be available will be pencils, colour pencils, watercolour pencils, watercolour, guache, and oils. What to bring: Brushes if you have some, and a table easel if you have one, not to worry if you don't have any of these. Come along anyway :0). We will be at the front bar of Exchange. Host: Lucia Sellars, is a British/Bolivian self-taught artist/environmental scientist, who likes to play with paint, words and moving image. You can find her work here: www.luciasellars.org and @luciasellars1. PS. Each event is a stand alone event. thank you :0) Exchange has a small ramp entrance from the street. Our bar is on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact [email protected]",
-      "eventDescriptionFetched": true,
-      "eventDescriptionVersion": 4
     },
     {
       "name": "James Walsh",
@@ -3132,7 +3063,9 @@
         "COLD LIGHT",
         "STOOP"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Punk"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Post-punk",
@@ -3574,7 +3507,9 @@
         "MOULD",
         "Resurrection Men"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Hardcore"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Punk",
@@ -3676,7 +3611,9 @@
         "Stone Cold Hustle",
         "VooKoo DJs til late"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Jazz"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Soul",
@@ -4209,7 +4146,9 @@
       "artists": [
         "OK Ewan"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Hip-hop"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Soul"
@@ -4361,7 +4300,9 @@
         "Jean Carn – Free Love: 50 Years of Soul",
         "special guests"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Jazz"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Soul",
@@ -7595,7 +7536,9 @@
         "Gyeongsu & June",
         "Reymour"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Alternative rock"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Rock",
@@ -8978,7 +8921,9 @@
         "Andy Stott",
         "Jerome"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Hardcore"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Punk",
@@ -10198,7 +10143,9 @@
         "Jim E Brown",
         "special guests"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Punk"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Post-punk",
@@ -10567,7 +10514,9 @@
         "Southline",
         "Tommy and the mariners"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Indie"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Rock"
@@ -11292,7 +11241,9 @@
       "artists": [
         "Eggfest 2027"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Hardcore"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Metal",
@@ -12489,7 +12440,9 @@
       "artists": [
         "Three For Silver"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Rock"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -12612,7 +12565,9 @@
         "Apes of the State",
         "Pigeon Pit at Loco Klub"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Punk"
+      ],
       "performerNames": [],
       "otherGenres": [
         "Folk",
@@ -13081,7 +13036,9 @@
         "Jehst"
       ],
       "performerNames": [],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Hip-hop"
+      ],
       "genres": [
         "Hip-hop"
       ],
@@ -16602,7 +16559,7 @@
       "comedy rock"
     ]
   },
-  "refreshedAt": "2026-12-23T09:01:52.843795+00:00",
+  "refreshedAt": "2026-12-23T09:03:22.686521+00:00",
   "sourcesChecked": 21,
   "sourcesFailed": 3,
   "sourceErrors": [
