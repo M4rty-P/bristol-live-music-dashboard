@@ -290,8 +290,9 @@ def ticket_details_from_description(description):
             clean, re.I
         )
         if fee:
-            fee_amount = fee.group(1) or f"0.{int(fee.group(2)):02d}"
-            return f"£{amount} + £{fee_amount} booking fee"
+            if fee.group(2):
+                return f"£{amount} + {fee.group(2)}p booking fee"
+            return f"£{amount} + £{fee.group(1)} booking fee"
         return f"£{amount}"
     if re.search(r"\bfree (?:gig|event|show)\b", lower):
         return "Free"
