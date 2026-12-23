@@ -91,6 +91,8 @@ DESCRIPTION_GENRE_HINTS = [
     (re.compile(r"\b(alternative rock)\b", re.I), "Alternative rock"),
     (re.compile(r"\b(prog(?:ressive)? rock)\b", re.I), "Rock"),
     (re.compile(r"\b(indie rock|indie pop|indie)\b", re.I), "Indie"),
+    (re.compile(r"\b(art pop|pop music|pop band|pop artist|pop act|pop)\b", re.I), "Pop"),
+    (re.compile(r"\b(r&b|rhythm and blues|contemporary r&b)\b", re.I), "R&B"),
     (re.compile(r"(?<!lovers )\brock\b", re.I), "Rock"),
     (re.compile(r"\b(electronic|electronica|synth-pop|synthpop)\b", re.I), "Electronic"),
     (re.compile(r"\btechno\b", re.I), "Techno"),
@@ -101,7 +103,7 @@ DESCRIPTION_GENRE_HINTS = [
     (re.compile(r"\b(hip-hop|hip hop|rap)\b", re.I), "Hip-hop"),
     (re.compile(r"\bjazz\b", re.I), "Jazz"),
     (re.compile(r"\bblues\b", re.I), "Blues"),
-    (re.compile(r"\b(folk|singer-songwriter)\b", re.I), "Folk"),
+    (re.compile(r"\b(folk|singer[- ]songwriter)\b", re.I), "Folk"),
     (re.compile(r"\b(reggae|ska|rocksteady|lovers rock)\b", re.I), "Reggae"),
     (re.compile(r"\bdancehall\b", re.I), "Dancehall"),
     (re.compile(r"\bdub\b", re.I), "Dub"),
@@ -281,9 +283,15 @@ def ticket_details_from_description(description):
     price_match = re.search(r"£\s*(\d+(?:\.\d{1,2})?)", clean, re.I)
     if price_match:
         amount = price_match.group(1)
-        fee = re.search(r"£\s*" + re.escape(amount) + r"\s*\+\s*(\d+)p", clean, re.I)
+        if float(amount) == 0:
+            return "Free"
+        fee = re.search(
+            r"£\s*" + re.escape(amount) + r"\s*\+\s*(?:£\s*(\d+(?:\.\d{1,2})?)|(\d+)p)",
+            clean, re.I
+        )
         if fee:
-            return f"£{amount} + {fee.group(1)}p booking fee"
+            fee_amount = fee.group(1) or f"0.{int(fee.group(2)):02d}"
+            return f"£{amount} + £{fee_amount} booking fee"
         return f"£{amount}"
     if re.search(r"\bfree (?:gig|event|show)\b", lower):
         return "Free"
