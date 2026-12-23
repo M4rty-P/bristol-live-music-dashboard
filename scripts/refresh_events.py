@@ -256,7 +256,7 @@ DESCRIPTION_HOSTS = {
 def description_candidate_urls(event):
     primary = str(event.get("url") or "")
     candidates = [primary] + [
-        str(item.get("url") or "") for item in event.get("eventPages", [])
+        str(item.get("url") or "") for item in (event.get("eventPages") or [])
         if isinstance(item, dict)
     ]
     urls = list(dict.fromkeys(
