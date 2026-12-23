@@ -228,6 +228,19 @@ def explicit_event_genres(description):
         if genres:
             candidates.append((match.start(), [genres[0]]))
 
+    # A genre immediately followed by an event format is direct event-level
+    # evidence (for example, "a drum and bass night" or "a punk gig").
+    for match in re.finditer(
+        r"\b(?P<genre>drum\s*(?:&|and)\s*bass|dnb|jungle|garage|house|"
+        r"techno|reggae|dancehall|dub|punk|metal|hardcore|ska|jazz|"
+        r"blues|folk|soul|funk|disco|hip-hop|country|electronic)"
+        r"\s+(?:night|event|show|gig|party|session|takeover)\b",
+        text, re.I,
+    ):
+        genres = genres_from_description(match.group("genre"))
+        if genres:
+            candidates.append((match.start(), [genres[0]]))
+
     # Genre-led descriptions such as "contemporary folk and singer-songwriter
     # music" or "a night of reggae, dancehall and dub".
     for match in re.finditer(
