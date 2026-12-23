@@ -228,6 +228,24 @@ def explicit_event_genres(description):
         if genres:
             candidates.append((match.start(), [genres[0]]))
 
+    # Coordinated genre bills immediately followed by an event format are
+    # explicit event-level evidence too (for example, "DnB and Jungle night").
+    # Keep the first named style primary and the remaining styles secondary.
+    coordinated = re.compile(
+        r"\\b(?P<clause>(?:drum\\s*(?:&|and)\\s*bass|dnb|jungle|garage|house|"
+        r"techno|reggae|dancehall|dub|punk|metal|hardcore|ska|jazz|blues|"
+        r"folk|soul|funk|disco|hip-hop|country|electronic)"
+        r"(?:\\s*(?:,|and|&|/)\\s*(?:drum\\s*(?:&|and)\\s*bass|dnb|"
+        r"jungle|garage|house|techno|reggae|dancehall|dub|punk|metal|"
+        r"hardcore|ska|jazz|blues|folk|soul|funk|disco|hip-hop|country|electronic)){1,3})"
+        r"\\s+(?:night|event|show|gig|party|session|takeover)\\b",
+        re.I,
+    )
+    for match in coordinated.finditer(text):
+        genres = genres_from_description(match.group("clause"))
+        if genres:
+            candidates.append((match.start(), genres))
+
     # A genre immediately followed by an event format is direct event-level
     # evidence (for example, "a drum and bass night" or "a punk gig").
     for match in re.finditer(
@@ -586,17 +604,23 @@ def discover_event_pages(event):
         urllib.parse.urlunparse(urllib.parse.urlparse(str(item.get("url") or ""))._replace(fragment=""))
         for item in event.get("eventPages", []) if isinstance(item, dict)
     }
+    search_results = search_result_urls(search_page)
     candidates = [
-        url for url in search_result_urls(search_page)
+        url for url in search_results
         if url not in existing and url != event.get("url")
     ][:6]
+    fetched = 0
+    rejected = 0
     def inspect(url):
+        nonlocal fetched, rejected
         try:
             page = fetch(url, timeout=10)
         except Exception:
             return None
+        fetched += 1
         if event_page_matches(event, page, url):
             return {"url": url, "type": event_page_type(url, page, event)}
+        rejected += 1
         return None
 
     verified = []
@@ -608,6 +632,11 @@ def discover_event_pages(event):
                 verified.append(candidate)
                 if len(verified) >= 2:
                     break
+    print(
+        f"Event-page discovery for {event.get('name')!r}: "
+        f"{len(search_results)} search results, {len(candidates)} new candidates, "
+        f"{fetched} pages fetched, {rejected} rejected, {len(verified)} verified."
+    )
     return verified
 
 
