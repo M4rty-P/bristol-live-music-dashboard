@@ -7,9 +7,29 @@ from refresh_events import (
     split_event_artists,
     description_candidate_urls,
     ARTIST_GENRE_OVERRIDES,
-    ticket_details_from_description,
+    ticket_details_from_description,\n    scheduled_performance_dates,
     valid_event_record,
 )
+
+
+class MultiDateEventTests(unittest.TestCase):
+    def test_consecutive_performance_dates_are_extracted(self):
+        self.assertEqual(
+            [d.isoformat() for d in scheduled_performance_dates(
+                "Two special performances at Queen Square on Saturday 19 and Sunday 20 June 2027.",
+                "2027-06-19",
+            )],
+            ["2027-06-19", "2027-06-20"],
+        )
+
+    def test_unrelated_dates_are_not_added_without_schedule_wording(self):
+        self.assertEqual(
+            [d.isoformat() for d in scheduled_performance_dates(
+                "Tickets announced on 19 June; festival history dates back to 20 June 2003.",
+                "2027-06-19",
+            )],
+            ["2027-06-19"],
+        )
 
 
 class TicketClassificationTests(unittest.TestCase):
