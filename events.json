@@ -1242,7 +1242,7 @@
     {
       "name": "Punks for Malawi",
       "genres": [
-        "Various"
+        "Punk"
       ],
       "date": "2027-01-11",
       "venue": "Exchange",
@@ -1263,7 +1263,6 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Punk",
         "Emo"
       ],
       "genreEtAl": true,
@@ -8166,7 +8165,7 @@
     {
       "name": "Happy Garden + Mr Fitz til late",
       "genres": [
-        "Various"
+        "Jazz"
       ],
       "date": "2027-02-20",
       "venue": "The Canteen",
@@ -8188,7 +8187,6 @@
       ],
       "performerNames": [],
       "otherGenres": [
-        "Jazz",
         "Afrobeat",
         "Classical"
       ],
@@ -16991,8 +16989,10 @@
       "Soul"
     ]
   },
-  "refreshedAt": "2026-12-23T09:48:34.766347+00:00",
-  "sourcesChecked": 16,
-  "sourcesFailed": 0,
-  "sourceErrors": []
+  "refreshedAt": "2026-12-23T10:04:53.075841+00:00",
+  "sourcesChecked": 15,
+  "sourcesFailed": 1,
+  "sourceErrors": [
+    "https://www.visitbristol.info/whats-on/: HTTP Error 403: Forbidden"
+  ]
 }
