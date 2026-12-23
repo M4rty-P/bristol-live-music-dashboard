@@ -264,7 +264,9 @@ def explicit_event_genres(description):
         text, re.I,
     ):
         clause = match.group("clause")
-        if re.search(r",|\band\b", clause, re.I):
+        if re.search(r",|\band\b", clause, re.I) and not re.search(
+            r"\binfluences?\b|\binspired by\b", clause, re.I
+        ):
             genres = genres_from_description(clause)
             if genres:
                 candidates.append((match.start(), genres))
@@ -1195,7 +1197,7 @@ def main():
                 note = best[1]
                 existing = event.get("eventDescription", "")
                 if note not in existing:
-                    event["eventDescription"] = " ".join(filter(None, [existing, note]))[:5000]
+                    event["eventDescription"] = " ".join(filter(None, [note, existing]))[:5000]
 
 
 
