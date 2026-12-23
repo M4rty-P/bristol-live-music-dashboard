@@ -15989,13 +15989,17 @@
       ],
       "date": "2027-06-19",
       "venue": "Queen Square",
-      "tickets": "Ticketmaster general sale listed from 4 Dec 2026, 10:00; availability/pricing subject to change; 14+",
+      "tickets": "From £68.93",
       "url": "https://www.ticketmaster.co.uk/jungle-bristol-19-06-2027/event/37006577E31F8389",
       "status": "MISSED",
       "eventPages": [
         {
           "url": "https://www.ticketmaster.co.uk/jungle-bristol-19-06-2027/event/37006577E31F8389",
           "type": "ticket"
+        },
+        {
+          "url": "https://visitbristol.co.uk/event/jungle-in-queen-square/357698301/",
+          "type": "promoter"
         }
       ],
       "artists": [
