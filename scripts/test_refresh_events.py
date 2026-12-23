@@ -433,6 +433,19 @@ class GenreClassificationTests(unittest.TestCase):
         self.assertEqual(result["genres"], ["Ska"])
         self.assertNotEqual(result["genres"], ["Various"])
 
+    def test_genre_list_in_event_format_overrides_conflicting_feed_tag(self):
+        result = classify_event_genres(
+            {
+                "name": "Reggae, dancehall and dub night",
+                "artists": ["Example DJ"],
+                "sourceGenres": ["Punk"],
+                "eventDescription": "A night of reggae, dancehall and dub.",
+            },
+            {},
+        )
+        self.assertEqual(result["genres"], ["Reggae"])
+        self.assertEqual(result["otherGenres"], ["Dancehall", "Dub"])
+
     def test_artist_influences_do_not_override_event_or_feed_genre(self):
         result = classify_event_genres(
             {
