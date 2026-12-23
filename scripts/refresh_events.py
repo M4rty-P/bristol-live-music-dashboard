@@ -156,9 +156,9 @@ DESCRIPTION_GENRE_HINTS = [
 ]
 
 
-def fetch(url):
+def fetch(url, timeout=22):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/ld+json"})
-    with urllib.request.urlopen(req, timeout=22) as response:
+    with urllib.request.urlopen(req, timeout=timeout) as response:
         if response.status >= 400:
             raise RuntimeError(f"HTTP {response.status}")
         return response.read().decode("utf-8", "replace")
@@ -383,7 +383,9 @@ def page_type(url, performer_host="", organiser_host=""):
     )):
         return "venue"
     if any(host == h or host.endswith("." + h) for h in (
-        "gigantic.com", "ticketmaster.co.uk", "livenation.co.uk", "skiddle.com"
+        "gigantic.com", "ticketmaster.co.uk", "livenation.co.uk", "skiddle.com",
+        "residentadvisor.net", "ra.co", "dice.fm", "eventbrite.com",
+        "eventbrite.co.uk", "ents24.com", "ticketweb.uk", "seetickets.com"
     )):
         return "ticket"
     return "listing"
@@ -409,6 +411,135 @@ def event_page_candidates(item, event_url, source_url):
         if kind and not any(x["url"] == candidate for x in candidates):
             candidates.append({"url": candidate, "type": kind})
     return candidates
+
+
+
+def event_page_matches(event, page, candidate_url=""):
+    """Accept a discovered URL only when page content independently confirms the event."""
+    raw = html.unescape(str(page or ""))
+    title_match = re.search(r"<title\b[^>]*>(.*?)</title>", raw, re.I | re.S)
+    page_title = " ".join(re.sub(r"<[^>]+>", " ", title_match.group(1)).split()) if title_match else ""
+    text = " ".join(re.sub(r"<[^>]+>", " ", raw).split())
+    text = html.unescape(text).casefold()
+    name = str(event.get("name") or "").strip()
+    date = str(event.get("date") or "").strip()
+    venue = canonical_venue(event.get("venue") or "")
+    if not name or not date or not venue:
+        return False
+    try:
+        day = dt.date.fromisoformat(date)
+    except ValueError:
+        return False
+
+    date_forms = {
+        day.isoformat(),
+        day.strftime("%-d %B %Y").casefold(),
+        day.strftime("%d %B %Y").casefold(),
+        day.strftime("%B %-d, %Y").casefold(),
+        day.strftime("%B %d, %Y").casefold(),
+    }
+    date_ok = any(value in text for value in date_forms)
+    date_ok = date_ok or bool(re.search(
+        r'"(?:startDate|doorTime|endDate)"\s*:\s*"' + re.escape(date) + r'(?:T|")',
+        raw, re.I
+    ))
+    if not date_ok:
+        return False
+
+    venue_key = title_key(venue)
+    venue_aliases = {
+        "thelouisiana": ("thelouisiana", "louisianabristol"),
+        "exchange": ("exchange", "exchangebristol"),
+        "strangebrew": ("strangebrew",),
+        "thecanteen": ("thecanteen", "canteenbristol"),
+        "thejamjar": ("thejamjar",),
+        "thefleece": ("thefleece",),
+        "thekla": ("thekla",),
+        "trinitycentre": ("trinitycentre", "thetrinitycentre"),
+        "bristolbeacon": ("bristolbeacon",),
+    }
+    page_key = title_key(text)
+    venue_keys = venue_aliases.get(venue_key, (venue_key,))
+    if not any(key and key in page_key for key in venue_keys):
+        return False
+
+    event_key = title_key(name)
+    page_title_key = title_key(page_title)
+    title_ratio = SequenceMatcher(None, event_key, page_title_key).ratio() if page_title_key else 0
+    name_in_page = bool(event_key and event_key in page_key)
+    words = [w for w in re.findall(r"[a-z0-9]+", name.casefold()) if len(w) > 2]
+    words_in_page = sum(1 for word in words if word in text)
+    word_coverage = words_in_page / len(words) if words else 0
+    return name_in_page or title_ratio >= 0.72 or word_coverage >= 0.82
+
+
+def search_result_urls(page, base_url="https://html.duckduckgo.com"):
+    """Extract ordinary HTTPS result URLs from DuckDuckGo's HTML response."""
+    parser = ListingParser(base_url)
+    parser.feed(page)
+    results = []
+    for link in parser.links:
+        href = html.unescape(str(link.get("href") or ""))
+        parsed = urllib.parse.urlparse(href)
+        if parsed.netloc.lower().endswith("duckduckgo.com"):
+            target = urllib.parse.parse_qs(parsed.query).get("uddg", [""])[0]
+            href = urllib.parse.unquote(target)
+            parsed = urllib.parse.urlparse(href)
+        if parsed.scheme != "https" or not parsed.netloc:
+            continue
+        host = parsed.netloc.lower().removeprefix("www.")
+        if host.endswith("duckduckgo.com") or host in {
+            "facebook.com", "instagram.com", "x.com", "twitter.com",
+            "youtube.com", "youtu.be", "tiktok.com",
+        }:
+            continue
+        href = urllib.parse.urlunparse(parsed._replace(fragment=""))
+        if href not in results:
+            results.append(href)
+    return results
+
+
+def discover_event_pages(event):
+    """Search for and verify a small set of independent event-specific pages."""
+    query = " ".join([
+        str(event.get("name") or ""),
+        str(event.get("date") or ""),
+        str(event.get("venue") or ""),
+        "Bristol event tickets",
+    ])
+    search_url = "https://html.duckduckgo.com/html/?" + urllib.parse.urlencode({"q": query})
+    try:
+        search_page = fetch(search_url, timeout=10)
+    except Exception as exc:
+        print(f"Event-page search skipped for {event.get('name')!r}: {exc}")
+        return []
+    existing = {
+        urllib.parse.urlunparse(urllib.parse.urlparse(str(item.get("url") or ""))._replace(fragment=""))
+        for item in event.get("eventPages", []) if isinstance(item, dict)
+    }
+    candidates = [
+        url for url in search_result_urls(search_page)
+        if url not in existing and url != event.get("url")
+    ][:6]
+    def inspect(url):
+        try:
+            page = fetch(url, timeout=10)
+        except Exception:
+            return None
+        if event_page_matches(event, page, url):
+            return {"url": url, "type": page_type(url)}
+        return None
+
+    verified = []
+    with ThreadPoolExecutor(max_workers=4) as executor:
+        futures = [executor.submit(inspect, url) for url in candidates]
+        for future in as_completed(futures):
+            candidate = future.result()
+            if candidate:
+                verified.append(candidate)
+                if len(verified) >= 2:
+                    break
+    return verified
 
 
 def scheduled_performance_dates(description, primary_date):
@@ -1123,6 +1254,45 @@ def main():
                     combined.append(candidate)
             old["eventPages"] = combined
             old["url"] = sorted(combined, key=lambda x: PAGE_PRIORITY.get(x.get("type"), 9))[0]["url"]
+    # Discover independent event pages in a bounded, rotating batch. A candidate
+    # is stored only after its own page confirms the exact date, venue and event
+    # title; search snippets and artist homepages are never treated as evidence.
+    discovery_now = dt.datetime.now(dt.timezone.utc)
+    discovery_queue = []
+    for event in merged.values():
+        pages = event.get("eventPages") or [{"url": event.get("url", ""), "type": page_type(event.get("url", ""))}]
+        has_independent = any(
+            url_host(item.get("url")) != "headfirstbristol.co.uk"
+            for item in pages if isinstance(item, dict)
+        )
+        checked_at = str(event.get("pageDiscoveryCheckedAt") or "")
+        try:
+            age = (discovery_now - dt.datetime.fromisoformat(checked_at)).total_seconds()
+        except ValueError:
+            age = float("inf")
+        if not has_independent and age >= 14 * 86400:
+            discovery_queue.append(event)
+    discovery_queue.sort(key=lambda item: str(item.get("pageDiscoveryCheckedAt") or ""))
+    discovery_checked = 0
+    discovery_added = 0
+    for event in discovery_queue[:12]:
+        event["pageDiscoveryCheckedAt"] = discovery_now.isoformat()
+        candidates = discover_event_pages(event)
+        discovery_checked += 1
+        for candidate in candidates:
+            if not any(x.get("url") == candidate["url"] for x in event.get("eventPages", [])):
+                event.setdefault("eventPages", []).append(candidate)
+                discovery_added += 1
+        if candidates:
+            event["url"] = sorted(
+                event["eventPages"],
+                key=lambda item: PAGE_PRIORITY.get(item.get("type"), 9)
+            )[0]["url"]
+    print(
+        f"Independent event-page discovery: checked {discovery_checked}; "
+        f"verified and added {discovery_added}."
+    )
+
     # Fetch missing event-page descriptions in batches; cached descriptions are
     # retained in events.json so future refreshes continue through the backlog.
     description_queue = []

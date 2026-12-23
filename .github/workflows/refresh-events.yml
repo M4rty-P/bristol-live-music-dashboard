@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "5 10 * * *"
   workflow_dispatch:
+  pull_request:
+    paths:
+      - "scripts/refresh_events.py"
+      - "scripts/validate_events_data.py"
+      - "scripts/test_*.py"
+      - ".github/workflows/refresh-events.yml"
   push:
     branches: ["main"]
     paths:
@@ -22,7 +28,21 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out dashboard
+        uses: actions/checkout@v4
+      - name: Compile collector and tests
+        run: python -m py_compile scripts/refresh_events.py scripts/test_refresh_events.py scripts/validate_events_data.py
+      - name: Run regression tests
+        run: python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Validate committed event database
+        run: python scripts/validate_events_data.py
+
   refresh:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
