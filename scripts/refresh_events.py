@@ -943,10 +943,9 @@ def classify_event_genres(event, artist_genres):
     # language rules handle any act/event; there are no event-name exceptions.
     explicit_genres = explicit_event_genres(genre_evidence_text)
     if explicit_genres:
-        source_genres = explicit_genres + [
-            genre for genre in source_genres
-            if genre.casefold() not in {item.casefold() for item in explicit_genres}
-        ]
+        # Once event copy explicitly identifies the bill's styles, do not carry
+        # conflicting feed tags forward as secondary genres either.
+        source_genres = explicit_genres
     elif description_genres and not source_genres:
         source_genres = description_genres
     variety_signal = bool(re.search(
