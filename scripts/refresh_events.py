@@ -719,12 +719,10 @@ def classify_event_genres(event, artist_genres):
     if mixed_dj_event:
         selected = ["Various"] + [g for g in description_genres if g != "Various"]
     elif len(acts) > 1:
-        if source_genres and len(source_genres) == 1:
+        if source_genres:
             selected = source_genres
         elif len(primary_act_genres) == len(acts) and len({x.casefold() for x in primary_act_genres}) == 1:
             selected = primary_act_genres
-        elif source_genres:
-            selected = ["Various"] + source_genres
         else:
             selected = ["Various"]
     else:
