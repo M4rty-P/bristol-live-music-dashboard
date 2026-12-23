@@ -12,6 +12,8 @@ from refresh_events import (
     valid_event_record,
     event_page_matches,
     search_result_urls,
+    event_page_candidates,
+    event_page_type,
 )
 
 
@@ -582,6 +584,33 @@ class EventPageDiscoveryValidationTests(unittest.TestCase):
         self.assertEqual(
             search_result_urls(page),
             ["https://example.com/event?id=7"],
+        )
+
+
+
+    def test_source_listing_is_not_misclassified_as_artist_page(self):
+        pages = event_page_candidates(
+            {"performer": {"name": "Example DJ", "url": "https://www.skiddle.com/artist/example/"}},
+            "https://www.skiddle.com/gigs/Bristol-/",
+            "https://www.skiddle.com/gigs/Bristol-/",
+        )
+        self.assertEqual(pages, [{
+            "url": "https://www.skiddle.com/gigs/Bristol-/",
+            "type": "ticket",
+        }])
+
+    def test_verified_event_page_uses_matching_jsonld_artist_host(self):
+        page = (
+            '<script type="application/ld+json">'
+            '{"@type":"Event","performer":{"@type":"MusicGroup",'
+            '"name":"Example Band","url":"https://artist.example.com/"}}'
+            '</script>'
+        )
+        self.assertEqual(
+            event_page_type(
+                "https://artist.example.com/events/example-show", page, self.EVENT
+            ),
+            "artist",
         )
 
 
