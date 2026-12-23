@@ -42,6 +42,24 @@ class TicketClassificationTests(unittest.TestCase):
             "£16 + £1.25 booking fee",
         )
 
+    def test_zero_pence_does_not_override_a_paid_public_ticket(self):
+        self.assertEqual(
+            ticket_details_from_description("0p+0p for students; £4 for the public"),
+            "£4",
+        )
+
+    def test_multiple_slash_prices_become_a_range(self):
+        self.assertEqual(
+            ticket_details_from_description("Tickets £2/£5/£10 Adv"),
+            "£2–£10",
+        )
+
+    def test_early_bird_and_advance_prices_become_a_range(self):
+        self.assertEqual(
+            ticket_details_from_description("£6 Early bird £8 Adv"),
+            "£6–£8",
+        )
+
 
 class EventValidationTests(unittest.TestCase):
     def test_non_music_art_session_is_rejected(self):
