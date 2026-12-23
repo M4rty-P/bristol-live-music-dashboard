@@ -97,9 +97,9 @@ DESCRIPTION_GENRE_HINTS = [
     (re.compile(r"\bjungle\b", re.I), "Jungle"),
     (re.compile(r"\bgarage\b", re.I), "Garage"),
     (re.compile(r"\b(hip-hop|hip hop|rap)\b", re.I), "Hip-hop"),
-    (re.compile(r"\bjazz\b", re.I), "Jazz"),
     (re.compile(r"\bblues\b", re.I), "Blues"),
     (re.compile(r"\b(folk|singer[- ]songwriter)\b", re.I), "Folk"),
+    (re.compile(r"\bjazz\b", re.I), "Jazz"),
     (re.compile(r"\bska\b", re.I), "Ska"),
     (re.compile(r"\b(reggae|rocksteady|lovers rock)\b", re.I), "Reggae"),
     (re.compile(r"\bdancehall\b", re.I), "Dancehall"),
@@ -162,16 +162,9 @@ def event_page_description(page):
 
 
 def genres_from_description(description):
-    # Preserve the order in which genre clues appear in event-specific copy.
-    # This lets a clear lead genre (e.g. Ska) outrank later influence words.
-    matches = []
-    for order, (pattern, genre) in enumerate(DESCRIPTION_GENRE_HINTS):
-        match = pattern.search(description or "")
-        if match:
-            matches.append((match.start(), order, genre))
     found = []
-    for _, _, genre in sorted(matches):
-        if genre not in found:
+    for pattern, genre in DESCRIPTION_GENRE_HINTS:
+        if pattern.search(description or "") and genre not in found:
             found.append(genre)
     return found
 
