@@ -856,7 +856,9 @@ def classify_event_genres(event, artist_genres):
     ]
     title = event.get("name", "") or ""
 
-    if description_genres:
+    # Structured event genres outrank page-wide text: scraped venue pages often
+    # append recommendations and footer listings from unrelated events.
+    if description_genres and not source_genres:
         source_genres = description_genres
     variety_signal = bool(re.search(
         r"\b(?:all forms of|multi[- ]genre|genre[- ]spanning|"
@@ -972,6 +974,7 @@ def main():
         event["venue"] = canonical_venue(event["venue"])
         event["name"] = re.sub(r"\s+in Bristol\s*$", "", str(event.get("name") or ""), flags=re.I).strip()
         event["sourceGenres"] = credible_genres(event.get("sourceGenres") or event.get("genres"))
+        event["tickets"] = re.sub(r"\\s*\\(previously published\\)", "", str(event.get("tickets") or ""), flags=re.I).strip()
         event["performerNames"] = list(dict.fromkeys(event.get("performerNames") or []))
         parsed_url = urllib.parse.urlparse(str(event.get("url") or ""))
         if parsed_url.netloc.lower().removeprefix("www.") == "headfirstbristol.co.uk":
