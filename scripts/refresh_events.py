@@ -251,6 +251,7 @@ def url_host(value):
 DESCRIPTION_HOSTS = {
     "headfirstbristol.co.uk", "theklabristol.co.uk", "thefleece.co.uk",
     "thelouisiana.net", "bristolbeacon.org", "gigantic.com", "skiddle.com",
+    "ticketmaster.co.uk", "visitbristol.co.uk", "visitbristol.info",
 }
 
 
@@ -952,7 +953,7 @@ def main():
     description_queue = []
     for event in merged.values():
         version = event.get("eventDescriptionVersion")
-        if version == 5 or (version == 4 and event.get("eventDescription")):
+        if version == 6 or (version == 5 and event.get("eventDescription")):
             continue
         urls = description_candidate_urls(event)
         has_ticket_fallback = any(url_host(url) == "gigantic.com" for url in urls)
@@ -1007,7 +1008,7 @@ def main():
             if fetched:
                 event["eventDescription"] = description
                 event["eventDescriptionFetched"] = True
-                event["eventDescriptionVersion"] = 5 if used_fallback else 4
+                event["eventDescriptionVersion"] = 6
                 event["eventDescriptionSourceUrl"] = source_url
             elif used_fallback:
                 # Mark inaccessible fallback candidates as checked to avoid
