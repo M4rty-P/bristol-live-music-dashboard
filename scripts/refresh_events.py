@@ -113,7 +113,7 @@ DESCRIPTION_GENRE_HINTS = [
     (re.compile(r"\b(hardcore punk|hardcore|post-hardcore)\b", re.I), "Hardcore"),
     (re.compile(r"\b(punk|punk rock|pop punk|skate punk)\b", re.I), "Punk"),
     (re.compile(r"\b(post-punk)\b", re.I), "Post-punk"),
-    (re.compile(r"\b(heavy metal|metalcore|deathcore|alt-metallers?|alt-metal|nu-metal|metal)\b", re.I), "Metal"),
+    (re.compile(r"\b(heavy metal|metalcore|deathcore|alt-metallers?|alt-metal|nu-metal|metalheads?|metal (?:band|act|group|gig|night|music|show))\b", re.I), "Metal"),
     (re.compile(r"\b(alternative rock)\b", re.I), "Alternative rock"),
     (re.compile(r"\b(prog(?:ressive)? rock)\b", re.I), "Rock"),
     (re.compile(r"\b(indie rock|indie pop|indie)\b", re.I), "Indie"),
@@ -848,6 +848,12 @@ def classify_event_genres(event, artist_genres):
     source_genres = credible_genres(event.get("sourceGenres"))
     description = event.get("eventDescription", "") or ""
     description_genres = genres_from_description(description)
+    # Do not mistake an artist's name for a genre (e.g. the band Jungle).
+    artist_names = {str(name).strip().casefold() for name in acts if str(name).strip()}
+    description_genres = [
+        genre for genre in description_genres
+        if genre.casefold() not in artist_names
+    ]
     title = event.get("name", "") or ""
 
     if description_genres:
