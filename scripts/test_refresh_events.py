@@ -157,6 +157,46 @@ class GenreClassificationTests(unittest.TestCase):
             ["Pop", "Folk"],
         )
 
+    def test_singer_songwriter_sessions_are_not_various_due_to_open_mic_add_on(self):
+        result = classify_event_genres(
+            {
+                "name": "The Singer/Songwriter Sessions",
+                "artists": ["The Singer/Songwriter Sessions"],
+                "sourceGenres": ["Indie"],
+                "eventDescription": (
+                    "A cosy night of contemporary folk and singer-songwriter music. "
+                    "Stripped-back acoustic sets. Open Mic 10pm-10.30pm."
+                ),
+            },
+            {},
+        )
+        self.assertEqual(result["genres"], ["Folk"])
+        self.assertIn("Acoustic", result["otherGenres"])
+
+    def test_open_mic_without_genre_evidence_is_various(self):
+        result = classify_event_genres(
+            {
+                "name": "New Year Open Mic",
+                "artists": ["New Year Open Mic"],
+                "sourceGenres": [],
+                "eventDescription": "Over ten musicians showcasing their talent at an open mic.",
+            },
+            {},
+        )
+        self.assertEqual(result["genres"], ["Various"])
+
+    def test_house_in_all_its_forms_is_house(self):
+        self.assertEqual(
+            genres_from_description("A night of house in all its forms"),
+            ["House"],
+        )
+
+    def test_ska_is_not_collapsed_into_reggae(self):
+        self.assertEqual(
+            genres_from_description("A band playing ska music"),
+            ["Ska"],
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
