@@ -19,7 +19,7 @@ class ProgressiveWebAppAssetsTests(unittest.TestCase):
             self.assertTrue(icon_path.is_file())
             with icon_path.open("rb") as image:
                 header = image.read(24)
-            self.assertEqual(header[:8], b"\\x89PNG\\r\\n\\x1a\\n")
+            self.assertEqual(header[:8], b"\x89PNG\r\n\x1a\n")
             width = int.from_bytes(header[16:20], "big")
             height = int.from_bytes(header[20:24], "big")
             expected = int(size.split("x")[0])
