@@ -560,6 +560,12 @@ class EventPageDiscoveryValidationTests(unittest.TestCase):
     def test_accepts_page_confirming_title_date_and_venue(self):
         self.assertTrue(event_page_matches(self.EVENT, self.page()))
 
+    def test_accepts_ordinal_and_abbreviated_date(self):
+        self.assertTrue(event_page_matches(
+            self.EVENT,
+            self.page(date="Sunday 27th Dec 2026"),
+        ))
+
     def test_rejects_same_event_title_with_wrong_date(self):
         self.assertFalse(event_page_matches(
             self.EVENT, self.page(date="28 December 2026")
