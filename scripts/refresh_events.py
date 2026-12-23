@@ -811,7 +811,7 @@ def classify_event_genres(event, artist_genres):
         source_genres = description_genres
     variety_signal = bool(re.search(
         r"\b(?:all forms of|multi[- ]genre|genre[- ]spanning|"
-        r"variety night|eclectic mix|genre[- ]bending|mash[- ]?up style|"
+        r"variety night|genre[- ]bending|mash[- ]?up style|"
         r"something for everyone|wide range of styles|musical melting pot|"
         r"global grooves|world beats|tropical vibes|from (?:the )?(?:4|four) corners of the world)\b",
         description, re.I
