@@ -25,6 +25,13 @@ class ProgressiveWebAppAssetsTests(unittest.TestCase):
             expected = int(size.split("x")[0])
             self.assertEqual((width, height), (expected, expected))
 
+    def test_unpriced_events_are_included_by_default(self):
+        page = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertRegex(
+            page,
+            r'<input type="checkbox" id="includeUnpriced" checked\s*/?>',
+        )
+
     def test_service_worker_precaches_both_png_icons(self):
         service_worker = (ROOT / "sw.js").read_text(encoding="utf-8")
         self.assertIn("'./icon-192.png'", service_worker)
