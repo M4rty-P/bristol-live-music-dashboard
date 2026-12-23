@@ -276,8 +276,6 @@ def ticket_details_from_description(description):
     text = html.unescape(str(description or ""))
     clean = " ".join(text.split())
     lower = clean.casefold()
-    if re.search(r"\b(?:free entry|free admission|admission is free|no cover charge)\b", lower):
-        return "Free"
     if re.search(r"\b(?:pay what you can|pay what you want|pwyc|pay-what-you-can)\b", lower):
         suggested = re.search(r"(?:suggested donation|suggested price|from)\s*£\s*(\d+(?:\.\d{1,2})?)", clean, re.I)
         return "Pay what you can" + (f" (suggested £{suggested.group(1)})" if suggested else "")
@@ -313,6 +311,8 @@ def ticket_details_from_description(description):
             amounts = [float(x) for x in values]
             return f"£{min(amounts):g}–£{max(amounts):g}"
         return f"£{amount}"
+    if re.search(r"\b(?:free entry|free admission|admission is free|no cover charge)\b", lower):
+        return "Free"
     if re.search(r"\b0p\s*\+\s*0p\b", lower):
         return "Free"
     if re.search(r"\bfree (?:gig|event|show)\b", lower):
@@ -757,7 +757,8 @@ def classify_event_genres(event, artist_genres):
         source_genres = description_genres
     variety_signal = bool(re.search(
         r"\b(?:all forms of|multi[- ]genre|genre[- ]spanning|"
-        r"takeover|variety night|eclectic mix|genre[- ]bending|mash[- ]?up style)\b",
+        r"variety night|eclectic mix|genre[- ]bending|mash[- ]?up style|"
+        r"something for everyone|wide range of styles|musical melting pot)\b",
         description, re.I
     ))
     dj_or_open_format = bool(re.search(
@@ -769,7 +770,7 @@ def classify_event_genres(event, artist_genres):
         and not description_genres and not source_genres
     )
     mixed_dj_event = dj_or_open_format and (
-        variety_signal or len(description_genres) >= 4 or open_mic_without_genre
+        variety_signal or open_mic_without_genre
     )
 
     per_act = [credible_genres(artist_genres.get(mb_key(act), [])) for act in acts]
