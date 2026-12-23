@@ -253,6 +253,23 @@ class GenreClassificationTests(unittest.TestCase):
         )
         self.assertEqual(result["genres"], ["Various"])
 
+    def test_supporting_late_dj_does_not_override_band_primary_genre(self):
+        result = classify_event_genres(
+            {
+                "name": "Happy Garden + Mr Fitz til late",
+                "artists": ["Happy Garden", "Mr Fitz til late"],
+                "sourceGenres": ["Jazz", "Afrobeat", "Classical"],
+                "eventDescription": (
+                    "Happy Garden is an energy packed Nu-Jazz band with an eclectic mix "
+                    "of styles ranging from pumping afrobeats to orchestral melodies. "
+                    "Followed by DJ Mr Fitz til 2am."
+                ),
+            },
+            {},
+        )
+        self.assertEqual(result["genres"], ["Jazz"])
+        self.assertEqual(result["otherGenres"], ["Afrobeat", "Classical"])
+
     def test_house_in_all_its_forms_is_house(self):
         self.assertEqual(
             genres_from_description("A night of house in all its forms"),
