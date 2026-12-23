@@ -691,6 +691,58 @@ def credible_genres(values):
     return result
 
 
+def classify_event_genres(event, artist_genres):
+    """Choose an event's primary and secondary genres from strongest evidence."""
+    acts = event.get("artists") or []
+    source_genres = credible_genres(event.get("sourceGenres"))
+    description = event.get("eventDescription", "") or ""
+    description_genres = genres_from_description(description)
+    title = event.get("name", "") or ""
+
+    if description_genres:
+        source_genres = description_genres
+    variety_signal = bool(re.search(
+        r"\b(?:open mic|all forms of|multi[- ]genre|genre[- ]spanning|"
+        r"from .{0,45} to .{0,45}|takeover|variety night)\b",
+        description, re.I
+    ))
+    dj_or_open_format = bool(re.search(
+        r"\b(?:dj|djs|takeover|open mic|live jam|clubnight|club night)\b",
+        title + " " + description, re.I
+    ))
+    mixed_dj_event = dj_or_open_format and (
+        variety_signal or len(description_genres) >= 4
+    )
+
+    per_act = [credible_genres(artist_genres.get(mb_key(act), [])) for act in acts]
+    primary_act_genres = [tags[0] for tags in per_act if tags]
+    if mixed_dj_event:
+        selected = ["Various"] + [g for g in description_genres if g != "Various"]
+    elif len(acts) > 1:
+        if source_genres and len(source_genres) == 1:
+            selected = source_genres
+        elif len(primary_act_genres) == len(acts) and len({x.casefold() for x in primary_act_genres}) == 1:
+            selected = primary_act_genres
+        elif source_genres:
+            selected = ["Various"] + source_genres
+        else:
+            selected = ["Various"]
+    else:
+        artist_tags = per_act[0] if per_act else []
+        title_genres = [
+            genre for pattern, genre in EVENT_TITLE_GENRE_HINTS
+            if pattern.search(title)
+        ]
+        # A bare artist name such as "Jungle" is not a genre clue.
+        selected = source_genres or artist_tags or title_genres or ["Uncategorised"]
+
+    return {
+        "genres": [selected[0]],
+        "otherGenres": list(dict.fromkeys(selected[1:])),
+        "genreEtAl": bool(selected[1:]),
+    }
+
+
 def main():
     previous = []
     artist_genres = {}
@@ -879,55 +931,7 @@ def main():
         time.sleep(1.1)
 
     for event in merged.values():
-        acts = event.get("artists") or []
-        source_genres = credible_genres(event.get("sourceGenres"))
-        description = event.get("eventDescription", "") or ""
-        description_genres = genres_from_description(description)
-        title = event.get("name", "") or ""
-
-        # Event-specific copy outranks generic source categories. Broad, mixed
-        # DJ/open-mic events are labelled Various rather than inheriting the
-        # first genre mentioned by a listing site.
-        if description_genres:
-            source_genres = description_genres
-        variety_signal = bool(re.search(
-            r"\b(?:open mic|all forms of|multi[- ]genre|genre[- ]spanning|"
-            r"from .{0,45} to .{0,45}|takeover|variety night)\b",
-            description, re.I
-        ))
-        dj_or_open_format = bool(re.search(
-            r"\b(?:dj|djs|takeover|open mic|live jam|clubnight|club night)\b",
-            title + " " + description, re.I
-        ))
-        mixed_dj_event = dj_or_open_format and (
-            variety_signal or len(description_genres) >= 4
-        )
-
-        per_act = [credible_genres(artist_genres.get(mb_key(act), [])) for act in acts]
-        primary_act_genres = [tags[0] for tags in per_act if tags]
-        if mixed_dj_event:
-            selected = ["Various"] + [g for g in description_genres if g != "Various"]
-        elif len(acts) > 1:
-            if source_genres and len(source_genres) == 1:
-                selected = source_genres
-            elif len(primary_act_genres) == len(acts) and len({x.casefold() for x in primary_act_genres}) == 1:
-                selected = primary_act_genres
-            elif source_genres:
-                selected = ["Various"] + source_genres
-            else:
-                selected = ["Various"]
-        else:
-            artist_tags = per_act[0] if per_act else []
-            title_genres = [
-                genre for pattern, genre in EVENT_TITLE_GENRE_HINTS
-                if pattern.search(title)
-            ]
-            # A bare artist name such as "Jungle" is not a genre clue. Only
-            # use title hints when stronger artist/source evidence is absent.
-            selected = source_genres or artist_tags or title_genres or ["Uncategorised"]
-        event["genres"] = [selected[0]]
-        event["otherGenres"] = list(dict.fromkeys(selected[1:]))
-        event["genreEtAl"] = bool(event["otherGenres"])
+        event.update(classify_event_genres(event, artist_genres))
 
     events = sorted(merged.values(), key=lambda x: (x["date"], x["venue"], x["name"]))
     payload = {"events": events, "artistGenres": artist_genres,
