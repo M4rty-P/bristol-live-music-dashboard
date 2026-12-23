@@ -401,6 +401,23 @@ class GenreClassificationTests(unittest.TestCase):
         self.assertEqual(result["genres"], ["Ska"])
         self.assertNotEqual(result["genres"], ["Various"])
 
+    def test_structured_artist_genre_is_not_overridden_by_venue_page_footer(self):
+        result = classify_event_genres(
+            {
+                "name": "Emeli Sandé",
+                "artists": ["Emeli Sandé"],
+                "sourceGenres": ["Soul"],
+                "eventDescription": (
+                    "Emeli Sandé performs her debut album in full. "
+                    "Other events: Post-Punk, Indie, Pop, R&B, Rock and Jazz."
+                ),
+            },
+            {},
+        )
+        self.assertEqual(result["genres"], ["Soul"])
+        self.assertEqual(result["otherGenres"], [])
+        self.assertFalse(result["genreEtAl"])
+
 
 if __name__ == "__main__":
     unittest.main()
