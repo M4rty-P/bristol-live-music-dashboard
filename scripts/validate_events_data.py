@@ -14,6 +14,23 @@ def validate_events(events):
     if not isinstance(events, list) or len(events) < 300:
         return ["Event database is missing or unexpectedly small."]
 
+    genre_counts = {}
+    for event in events:
+        primary = (event.get("genres") or ["Uncategorised"])[0]
+        genre_counts[primary] = genre_counts.get(primary, 0) + 1
+    uncategorised = genre_counts.get("Uncategorised", 0)
+    various = genre_counts.get("Various", 0)
+    if uncategorised / len(events) > 0.10:
+        errors.append(
+            f"Uncategorised genre rate is too high: {uncategorised}/{len(events)} "
+            f"({uncategorised / len(events):.1%}; maximum 10%)."
+        )
+    if various / len(events) > 0.15:
+        errors.append(
+            f"Various genre rate is too high: {various}/{len(events)} "
+            f"({various / len(events):.1%}; maximum 15%)."
+        )
+
     seen = set()
     for event in events:
         name = str(event.get("name") or "").strip()
