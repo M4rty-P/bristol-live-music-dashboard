@@ -456,6 +456,20 @@ def event_page_matches(event, page, candidate_url=""):
         day.strftime("%B %d, %Y").casefold(),
     }
     date_ok = any(value in text for value in date_forms)
+    for month_name in (day.strftime("%B"), day.strftime("%b")):
+        day_number = str(day.day)
+        ordinal = day_number + ("th" if day.day % 10 == 0 or 11 <= day.day % 100 <= 13 else
+                               "st" if day.day % 10 == 1 else
+                               "nd" if day.day % 10 == 2 else
+                               "rd" if day.day % 10 == 3 else "th")
+        date_ok = date_ok or bool(re.search(
+            r"\b" + day_number + r"(?:st|nd|rd|th)?\s+" + re.escape(month_name) +
+            r"\.?\s+" + str(day.year) + r"\b", text, re.I
+        ))
+        date_ok = date_ok or bool(re.search(
+            r"\b" + re.escape(month_name) + r"\s+" + ordinal +
+            r",?\s+" + str(day.year) + r"\b", text, re.I
+        ))
     date_ok = date_ok or bool(re.search(
         r'"(?:startDate|doorTime|endDate)"\s*:\s*"' + re.escape(date) + r'(?:T|")',
         raw, re.I
