@@ -860,9 +860,9 @@ def classify_event_genres(event, artist_genres):
     ]
     title = event.get("name", "") or ""
 
-    # Structured event genres outrank page-wide text: scraped venue pages often
-    # append recommendations and footer listings from unrelated events.
-    if description_genres and not source_genres:
+    # Genre clues in the event's own content outrank broad source tags.
+    # The text is capped above to exclude venue recommendations and footer listings.
+    if description_genres:
         source_genres = description_genres
     variety_signal = bool(re.search(
         r"\b(?:all forms of|multi[- ]genre|genre[- ]spanning|"
