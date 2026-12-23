@@ -387,10 +387,8 @@ def page_type(url, performer_host="", organiser_host=""):
     path = urllib.parse.urlparse(str(url or "")).path.strip("/")
     if not host:
         return ""
-    if performer_host and host == performer_host and path:
-        return "artist"
-    if organiser_host and host == organiser_host and path:
-        return "promoter"
+    # Provider and venue domains keep their actual role even when the same
+    # platform also hosts an artist profile or organiser account.
     if any(host == h or host.endswith("." + h) for h in (
         "theklabristol.co.uk", "thefleece.co.uk", "thelouisiana.net", "bristolbeacon.org"
     )):
@@ -401,8 +399,11 @@ def page_type(url, performer_host="", organiser_host=""):
         "eventbrite.co.uk", "ents24.com", "ticketweb.uk", "seetickets.com"
     )):
         return "ticket"
+    if performer_host and host == performer_host and path:
+        return "artist"
+    if organiser_host and host == organiser_host and path:
+        return "promoter"
     return "listing"
-
 
 PAGE_PRIORITY = {"artist": 0, "promoter": 1, "venue": 2, "ticket": 3, "listing": 4}
 
