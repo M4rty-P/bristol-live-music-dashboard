@@ -401,6 +401,33 @@ class GenreClassificationTests(unittest.TestCase):
         self.assertEqual(result["genres"], ["Ska"])
         self.assertNotEqual(result["genres"], ["Various"])
 
+    def test_venue_footer_genres_do_not_override_emeli_sande(self):
+        description = (
+            "Emeli Sandé performs her landmark debut album in full. "
+            + ("Venue information and other listings. " * 80)
+            + "Other events: Post-punk, Indie, Pop, R&B, Rock, Jazz, Soul, Funk and Disco."
+        )
+        result = classify_event_genres(
+            {
+                "name": "Emeli Sandé",
+                "artists": ["Emeli Sandé"],
+                "sourceGenres": ["Soul"],
+                "eventDescription": description,
+            },
+            {},
+        )
+        self.assertEqual(result["genres"], ["Soul"])
+        self.assertEqual(result["otherGenres"], [])
+
+    def test_previous_published_annotation_is_removed_from_ticket_label(self):
+        import re
+        label = re.sub(
+            r"\s*\(previously published\)", "",
+            "£42.75–£153.90 incl booking fee (previously published)",
+            flags=re.I,
+        ).strip()
+        self.assertEqual(label, "£42.75–£153.90 incl booking fee")
+
     def test_structured_artist_genre_is_not_overridden_by_venue_page_footer(self):
         result = classify_event_genres(
             {
