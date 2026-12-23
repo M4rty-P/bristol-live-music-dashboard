@@ -446,8 +446,8 @@ class GenreClassificationTests(unittest.TestCase):
             },
             {},
         )
-        self.assertEqual(result["genres"], ["Garage"])
-        self.assertIn("Jungle", result["otherGenres"])
+        self.assertEqual(result["genres"], ["Jungle"])
+        self.assertIn("Garage", result["otherGenres"])
 
     def test_venue_footer_genres_do_not_override_emeli_sande(self):
         description = (
