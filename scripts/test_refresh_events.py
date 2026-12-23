@@ -162,6 +162,26 @@ class GenreClassificationTests(unittest.TestCase):
         )
         self.assertEqual(result["genres"], ["Various"])
 
+    def test_multi_artist_showcase_without_genre_is_various(self):
+        result = classify_event_genres(
+            {
+                "name": "dBs Live",
+                "artists": ["dBs Live"],
+                "sourceGenres": [],
+                "eventDescription": (
+                    "A night of emerging talent. Seven artists scheduled to perform."
+                ),
+            },
+            {},
+        )
+        self.assertEqual(result["genres"], ["Various"])
+
+    def test_alt_metallers_are_classified_as_metal(self):
+        self.assertEqual(
+            genres_from_description("UK alt-metallers LOVE IS NOISE"),
+            ["Metal"],
+        )
+
     def test_drum_and_bass_bill_keeps_its_primary_genre(self):
         result = classify_event_genres(
             {
