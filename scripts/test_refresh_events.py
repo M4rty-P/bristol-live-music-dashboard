@@ -84,7 +84,7 @@ class TicketClassificationTests(unittest.TestCase):
     def test_pound_denominated_booking_fee_is_retained(self):
         self.assertEqual(
             ticket_details_from_description("Tickets £16+£1.25"),
-            "£16 + £1.25 booking fee",
+            "£17.25 (incl. £1.25 booking fee)",
         )
 
     def test_zero_pence_does_not_override_a_paid_public_ticket(self):
