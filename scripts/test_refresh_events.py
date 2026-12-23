@@ -59,7 +59,7 @@ class TicketClassificationTests(unittest.TestCase):
     def test_free_before_time_is_not_left_unannounced(self):
         self.assertEqual(
             ticket_details_from_description("FREE B4 930; tickets sold on door"),
-            "Free before 930",
+            "Free before 9:30",
         )
 
     def test_multiple_slash_prices_become_a_range(self):
