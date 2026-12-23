@@ -250,6 +250,10 @@ def explicit_event_genres(description):
         clause = re.split(r"\\b(?:will feature|featuring|with live)\\b", match.group("clause"), maxsplit=1, flags=re.I)[0]
         genres = genres_from_description(clause)
         if genres:
+            # "from X to Y" conventionally identifies Y as the destination and
+            # defining style, while retaining X as a secondary influence.
+            if len(genres) > 1:
+                genres = [genres[-1]] + genres[:-1]
             candidates.append((match.start(), genres))
 
     # A DJ/record selection described as a list ("with reggae, rocksteady,
