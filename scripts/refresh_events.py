@@ -162,9 +162,16 @@ def event_page_description(page):
 
 
 def genres_from_description(description):
+    # Preserve the order in which genre clues appear in event-specific copy.
+    # This lets a clear lead genre (e.g. Ska) outrank later influence words.
+    matches = []
+    for order, (pattern, genre) in enumerate(DESCRIPTION_GENRE_HINTS):
+        match = pattern.search(description or "")
+        if match:
+            matches.append((match.start(), order, genre))
     found = []
-    for pattern, genre in DESCRIPTION_GENRE_HINTS:
-        if pattern.search(description or "") and genre not in found:
+    for _, _, genre in sorted(matches):
+        if genre not in found:
             found.append(genre)
     return found
 
@@ -311,7 +318,7 @@ def ticket_details_from_description(description):
     if re.search(r"\b0p\s*\+\s*0p\b", lower):
         return "Free"
     free_before = re.search(
-        r"\bfree\s+(?:b4|before)\s+(\d{1,2}(?::\d{2})?\s*(?:am|pm)?)",
+        r"\bfree\s+(?:b4|before)\s+(\d{1,2}:\d{2}|\d{3,4}|\d{1,2}\s*(?:am|pm))",
         clean, re.I
     )
     if free_before:
