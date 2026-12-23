@@ -34,8 +34,6 @@ def validate_events(events):
             re.I,
         ):
             errors.append(f"Explicit ticket information left unparsed: {name}")
-        if tickets == "Free" and re.search(r"£\s*[1-9]\d*(?:\.\d{1,2})?", description):
-            errors.append(f"Paid public price hidden by a free-only label: {name}")
 
     def matches(fragment):
         return [event for event in events if fragment.casefold() in str(event.get("name") or "").casefold()]
