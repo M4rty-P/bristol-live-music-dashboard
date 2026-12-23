@@ -224,6 +224,24 @@ class GenreClassificationTests(unittest.TestCase):
             ["Metal"],
         )
 
+    def test_metal_bottles_in_event_logistics_are_not_a_metal_genre(self):
+        description = (
+            "Jungle will bring their acclaimed live show to Bristol. "
+            "Renowned for electronic production. No refillable metal bottles "
+            "are permitted."
+        )
+        result = classify_event_genres(
+            {
+                "name": "Jungle",
+                "artists": ["Jungle"],
+                "sourceGenres": ["Electronic"],
+                "eventDescription": description,
+            },
+            {},
+        )
+        self.assertEqual(result["genres"], ["Electronic"])
+        self.assertEqual(result["otherGenres"], [])
+
     def test_drum_and_bass_bill_keeps_its_primary_genre(self):
         result = classify_event_genres(
             {
