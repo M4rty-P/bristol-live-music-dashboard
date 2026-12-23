@@ -8,6 +8,8 @@ from refresh_events import (
     description_candidate_urls,
     ARTIST_GENRE_OVERRIDES,
     ticket_details_from_description,
+    normalise_event_name,
+    normalise_ticket_label,
     scheduled_performance_dates,
     valid_event_record,
     event_page_matches,
@@ -36,6 +38,34 @@ class MultiDateEventTests(unittest.TestCase):
             )],
             ["2027-06-19"],
         )
+
+
+class TicketLabelNormalisationTests(unittest.TestCase):
+    def test_stored_pence_booking_fee_is_added_to_payable_total(self):
+        self.assertEqual(
+            normalise_ticket_label("£10 + 80p booking fee"),
+            "£10.80 (incl. £0.80 booking fee)",
+        )
+
+    def test_stored_pound_booking_fee_is_added_to_payable_total(self):
+        self.assertEqual(
+            normalise_ticket_label("£15 + £1.20 booking fee"),
+            "£16.20 (incl. £1.20 booking fee)",
+        )
+
+    def test_price_without_fee_is_unchanged(self):
+        self.assertEqual(normalise_ticket_label("£10"), "£10")
+
+
+class EventNameNormalisationTests(unittest.TestCase):
+    def test_redundant_exchange_suffix_is_removed(self):
+        self.assertEqual(normalise_event_name("GENITAL SHAME at Exchange", "Exchange"), "GENITAL SHAME")
+
+    def test_venue_name_is_removed_without_case_sensitivity(self):
+        self.assertEqual(normalise_event_name("Rhododendron at the Louisiana", "The Louisiana"), "Rhododendron")
+
+    def test_artist_name_containing_at_is_preserved(self):
+        self.assertEqual(normalise_event_name("Asleep At The Helm", "Exchange"), "Asleep At The Helm")
 
 
 class TicketClassificationTests(unittest.TestCase):
