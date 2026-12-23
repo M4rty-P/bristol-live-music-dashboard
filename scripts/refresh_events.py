@@ -219,8 +219,8 @@ def explicit_event_genres(description):
     # birth of ska music" identify the event's defining genre. Stop at the
     # word "music" so later-mentioned influences cannot displace it.
     direct = re.compile(
-        r"\\b(?:playing|performing|tribute to(?: the birth of)?|"
-        r"dedicated to)\\s+(?:the\\s+)?(?P<genre>[a-z][a-z -]{1,35}?)\\s+music\\b",
+        r"\b(?:playing|performing|tribute to(?: the birth of)?|"
+        r"dedicated to)\s+(?:the\s+)?(?P<genre>[a-z][a-z -]{1,35}?)\s+music\b",
         re.I,
     )
     for match in direct.finditer(text):
@@ -231,10 +231,10 @@ def explicit_event_genres(description):
     # Genre-led descriptions such as "contemporary folk and singer-songwriter
     # music" or "a night of reggae, dancehall and dub".
     for match in re.finditer(
-        r"\\b(?:contemporary\\s+)?(?P<genre>folk|punk|ska|reggae|jazz|"
+        r"\b(?:contemporary\s+)?(?P<genre>folk|punk|ska|reggae|jazz|"
         r"blues|soul|funk|country|classical|gospel|metal|hip-hop|house|"
-        r"techno|disco|electronic|ambient)\\s+and\\s+"
-        r"(?:singer[- ]songwriter|[a-z -]{2,25})\\s+music\\b",
+        r"techno|disco|electronic|ambient)\s+and\s+"
+        r"(?:singer[- ]songwriter|[a-z -]{2,25})\s+music\b",
         text, re.I,
     ):
         genres = genres_from_description(match.group(0))
@@ -244,10 +244,10 @@ def explicit_event_genres(description):
     # Event copy often describes a coherent DJ set or bill as a sequence:
     # "sets going from garage to jungle". Preserve that order.
     for match in re.finditer(
-        r"\\b(?:sets? going from|moving from)\\s+(?P<clause>[^.!?]{1,120})",
+        r"\b(?:sets? going from|moving from)\s+(?P<clause>[^.!?]{1,120})",
         text, re.I,
     ):
-        clause = re.split(r"\\b(?:will feature|featuring|with live)\\b", match.group("clause"), maxsplit=1, flags=re.I)[0]
+        clause = re.split(r"\b(?:will feature|featuring|with live)\b", match.group("clause"), maxsplit=1, flags=re.I)[0]
         genres = genres_from_description(clause)
         if genres:
             # "from X to Y" conventionally identifies Y as the destination and
@@ -260,11 +260,11 @@ def explicit_event_genres(description):
     # lovers rock, dancehall and dub — all on vinyl") is also explicit event
     # evidence. Restrict this rule to clear list/selection wording.
     for match in re.finditer(
-        r"\\bwith\\s+(?P<clause>[^.!?]{1,150}?)(?=\\s*[-—:]\\s*(?:all|on vinyl|the music)|[.!?]|$)",
+        r"\bwith\s+(?P<clause>[^.!?]{1,150}?)(?=\s*[-—:]\s*(?:all|on vinyl|the music)|[.!?]|$)",
         text, re.I,
     ):
         clause = match.group("clause")
-        if re.search(r",|\\band\\b", clause, re.I):
+        if re.search(r",|\band\b", clause, re.I):
             genres = genres_from_description(clause)
             if genres:
                 candidates.append((match.start(), genres))
