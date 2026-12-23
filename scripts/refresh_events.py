@@ -232,13 +232,13 @@ def explicit_event_genres(description):
     # explicit event-level evidence too (for example, "DnB and Jungle night").
     # Keep the first named style primary and the remaining styles secondary.
     coordinated = re.compile(
-        r"\\b(?P<clause>(?:drum\\s*(?:&|and)\\s*bass|dnb|jungle|garage|house|"
+        r"\b(?P<clause>(?:drum\s*(?:&|and)\s*bass|dnb|jungle|garage|house|"
         r"techno|reggae|dancehall|dub|punk|metal|hardcore|ska|jazz|blues|"
         r"folk|soul|funk|disco|hip-hop|country|electronic)"
-        r"(?:\\s*(?:,|and|&|/)\\s*(?:drum\\s*(?:&|and)\\s*bass|dnb|"
+        r"(?:\s*(?:,|and|&|/)\s*(?:drum\s*(?:&|and)\s*bass|dnb|"
         r"jungle|garage|house|techno|reggae|dancehall|dub|punk|metal|"
         r"hardcore|ska|jazz|blues|folk|soul|funk|disco|hip-hop|country|electronic)){1,3})"
-        r"\\s+(?:night|event|show|gig|party|session|takeover)\\b",
+        r"\s+(?:night|event|show|gig|party|session|takeover)\b",
         re.I,
     )
     for match in coordinated.finditer(text):
