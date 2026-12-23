@@ -1643,6 +1643,15 @@
       let data = allEvents.filter(event => event.date >= localISODate());
       let key = 'date',
         dir = 1;
+      // Android standalone PWAs can keep target=_blank links inside the app.
+      // Use an Android intent to hand HTTPS event links to Chrome, leaving the PWA open.
+      function externalEventHref(rawUrl) {
+        const url = new URL(rawUrl, window.location.href);
+        if (!/Android/i.test(navigator.userAgent) || url.protocol !== 'https:') return url.href;
+        const fallback = encodeURIComponent(url.href);
+        return `intent://${url.host}${url.pathname}${url.search}#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=${fallback};end`;
+      }
+
       const $ = id => document.getElementById(id),
         genreList = $('genreList'),
         venueList = $('venueList'),
@@ -1882,14 +1891,14 @@
             });
             select.addEventListener('change', () => {
               if (select.value) {
-                window.open(select.value, '_blank', 'noopener,noreferrer');
+                window.open(externalEventHref(select.value), '_blank', 'noopener,noreferrer');
                 select.selectedIndex = 0;
               }
             });
             td.append(select);
           } else {
             const a = document.createElement('a');
-            a.href = pages[0].url;
+            a.href = externalEventHref(pages[0].url);
             a.target = '_blank';
             a.rel = 'noopener noreferrer';
             a.textContent = new URL(pages[0].url).hostname + ' ↗';
