@@ -1652,11 +1652,12 @@
       const eventPrices = e => {
         const ticketText = String(e.tickets || '').trim();
         if (/^(?:free(?:\s+(?:entry|admission))?(?: before .*)?|no cover)$/i.test(ticketText)) return [0];
-        // Booking fees are not ticket prices and must not affect the slider.
-        const basePriceText = ticketText.split(/\bbooking fee\b/i)[0];
-        return [...basePriceText.matchAll(/£\s*([\d,]+(?:\.\d{1,2})?)/g)]
-          .map(match => Number(match[1].replace(/,/g, '')))
-          .filter(Number.isFinite);
+        // The first amount is the minimum payable total, including any
+        // mandatory fee. Only a genuine price range contributes a second value.
+        const range = ticketText.match(/^£\\s*([\\d,]+(?:\\.\\d{1,2})?)\\s*[–-]\\s*£?\\s*([\\d,]+(?:\\.\\d{1,2})?)/i);
+        const first = ticketText.match(/^£\\s*([\\d,]+(?:\\.\\d{1,2})?)/i);
+        if (range) return range.slice(1, 3).map(value => Number(value.replace(/,/g, ''))).filter(Number.isFinite);
+        return first ? [Number(first[1].replace(/,/g, ''))] : [];
       };
       const formatPrice = value => {
         const amount = Number(value);
