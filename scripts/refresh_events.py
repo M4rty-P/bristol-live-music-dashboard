@@ -320,7 +320,10 @@ def ticket_details_from_description(description):
         clean, re.I
     )
     if free_before:
-        return f"Free before {free_before.group(1).strip()}"
+        time_label = free_before.group(1).strip()
+        if re.fullmatch(r"\d{3,4}", time_label):
+            time_label = f"{int(time_label[:-2])}:{time_label[-2:]}"
+        return f"Free before {time_label}"
     if re.search(r"\bfree (?:gig|event|show)\b", lower):
         return "Free"
     return "Not announced"
