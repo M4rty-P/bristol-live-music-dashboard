@@ -401,6 +401,39 @@ class GenreClassificationTests(unittest.TestCase):
         self.assertEqual(result["genres"], ["Ska"])
         self.assertNotEqual(result["genres"], ["Various"])
 
+    def test_xmas_gooch_event_copy_overrides_bad_punk_feed_tag(self):
+        result = classify_event_genres(
+            {
+                "name": "Xmas Gooch DJ Night - Rubba",
+                "artists": ["DJ Rubba"],
+                "sourceGenres": ["Punk"],
+                "eventDescription": (
+                    "DJ Rubba on the decks with reggae, rocksteady, lovers rock, "
+                    "dancehall and dub - all on vinyl!"
+                ),
+            },
+            {},
+        )
+        self.assertEqual(result["genres"], ["Reggae"])
+        self.assertEqual(result["otherGenres"], ["Dancehall", "Dub"])
+
+    def test_port_o_ska_event_copy_overrides_bad_jazz_feed_tag(self):
+        result = classify_event_genres(
+            {
+                "name": "Port-O-Ska + DJ Alchemyth til late",
+                "artists": ["Port-O-Ska", "DJ Alchemyth"],
+                "sourceGenres": ["Jazz"],
+                "eventDescription": (
+                    "Port-O-Ska is a seven-piece band playing tribute to the "
+                    "birth of Ska music, with shuffle blues, jazz and boogie influences. "
+                    "A DJ plays later."
+                ),
+            },
+            {},
+        )
+        self.assertEqual(result["genres"], ["Ska"])
+        self.assertNotEqual(result["genres"], ["Various"])
+
     def test_venue_footer_genres_do_not_override_emeli_sande(self):
         description = (
             "Emeli Sandé performs her landmark debut album in full. "
