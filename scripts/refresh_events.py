@@ -67,7 +67,9 @@ EVENT_TITLE_GENRE_HINTS = [
     (re.compile(r"\b(reggae|ska|rocksteady|lovers rock)\b", re.I), "Reggae"),
     (re.compile(r"\bdancehall\b", re.I), "Dancehall"),
     (re.compile(r"\bdub\b", re.I), "Dub"),
-    (re.compile(r"\b(drum ?& ?bass|dnb|jungle)\b", re.I), "Drum and bass"),
+    (re.compile(r"\b(drum ?& ?bass|drum and bass|dnb)\b", re.I), "Drum and bass"),
+    (re.compile(r"\bjungle\s+(?:night|rave|party|session|djs?)\b", re.I), "Jungle"),
+    (re.compile(r"\bgarage\s+(?:night|party|djs?|music)\b", re.I), "Garage"),
     (re.compile(r"\b(hip-hop|hip hop|rap)\b", re.I), "Hip-hop"),
     (re.compile(r"\b(salsa|samba|cumbia|afrobeat)\b", re.I), "World"),
     (re.compile(r"\b(folk|bluegrass|singer.songwriter|americana)\b", re.I), "Folk"),
@@ -94,6 +96,8 @@ DESCRIPTION_GENRE_HINTS = [
     (re.compile(r"\btechno\b", re.I), "Techno"),
     (re.compile(r"\b(deep house|house music|house DJ|house night|house set|house party)\b", re.I), "House"),
     (re.compile(r"\b(drum & bass|drum and bass|dnb)\b", re.I), "Drum and bass"),
+    (re.compile(r"\bjungle\b", re.I), "Jungle"),
+    (re.compile(r"\bgarage\b", re.I), "Garage"),
     (re.compile(r"\b(hip-hop|hip hop|rap)\b", re.I), "Hip-hop"),
     (re.compile(r"\bjazz\b", re.I), "Jazz"),
     (re.compile(r"\bblues\b", re.I), "Blues"),
@@ -877,28 +881,50 @@ def main():
     for event in merged.values():
         acts = event.get("artists") or []
         source_genres = credible_genres(event.get("sourceGenres"))
-        description_genres = genres_from_description(event.get("eventDescription", ""))
+        description = event.get("eventDescription", "") or ""
+        description_genres = genres_from_description(description)
+        title = event.get("name", "") or ""
+
+        # Event-specific copy outranks generic source categories. Broad, mixed
+        # DJ/open-mic events are labelled Various rather than inheriting the
+        # first genre mentioned by a listing site.
         if description_genres:
-            # Event-specific editorial copy is stronger evidence than inherited
-            # category tags, which can be stale or overly broad. Use it as the
-            # authoritative event-level genre set rather than carrying conflicts.
             source_genres = description_genres
+        variety_signal = bool(re.search(
+            r"\b(?:open mic|all forms of|multi[- ]genre|genre[- ]spanning|"
+            r"from .{0,45} to .{0,45}|takeover|variety night)\b",
+            description, re.I
+        ))
+        dj_or_open_format = bool(re.search(
+            r"\b(?:dj|djs|takeover|open mic|live jam|clubnight|club night)\b",
+            title + " " + description, re.I
+        ))
+        mixed_dj_event = dj_or_open_format and (
+            variety_signal or len(description_genres) >= 4
+        )
+
         per_act = [credible_genres(artist_genres.get(mb_key(act), [])) for act in acts]
         primary_act_genres = [tags[0] for tags in per_act if tags]
-        if len(acts) > 1:
-            # A real multi-act bill is only "Various" when its styles differ or
-            # the available evidence cannot establish one coherent event genre.
-            if source_genres:
+        if mixed_dj_event:
+            selected = ["Various"] + [g for g in description_genres if g != "Various"]
+        elif len(acts) > 1:
+            if source_genres and len(source_genres) == 1:
                 selected = source_genres
             elif len(primary_act_genres) == len(acts) and len({x.casefold() for x in primary_act_genres}) == 1:
                 selected = primary_act_genres
+            elif source_genres:
+                selected = ["Various"] + source_genres
             else:
                 selected = ["Various"]
         else:
             artist_tags = per_act[0] if per_act else []
-            title_genres = [genre for pattern, genre in EVENT_TITLE_GENRE_HINTS if pattern.search(event.get("name", ""))]
-            title_genres += [genre for genre in genres_from_description(event.get("name", "")) if genre not in title_genres]
-            selected = title_genres or source_genres or artist_tags or ["Uncategorised"]
+            title_genres = [
+                genre for pattern, genre in EVENT_TITLE_GENRE_HINTS
+                if pattern.search(title)
+            ]
+            # A bare artist name such as "Jungle" is not a genre clue. Only
+            # use title hints when stronger artist/source evidence is absent.
+            selected = source_genres or artist_tags or title_genres or ["Uncategorised"]
         event["genres"] = [selected[0]]
         event["otherGenres"] = list(dict.fromkeys(selected[1:]))
         event["genreEtAl"] = bool(event["otherGenres"])
