@@ -3356,7 +3356,9 @@
       "artists": [
         "Beautiful People presents: DÉEP BRISTOL"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "House"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -6631,7 +6633,9 @@
       "artists": [
         "Kino Courts"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Psychedelic"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -6989,7 +6993,9 @@
       "artists": [
         "Boy Kill Boy"
       ],
-      "sourceGenres": [],
+      "sourceGenres": [
+        "Electronic"
+      ],
       "performerNames": [],
       "otherGenres": [],
       "genreEtAl": false,
@@ -16717,7 +16723,7 @@
       "comedy rock"
     ]
   },
-  "refreshedAt": "2026-12-23T09:24:29.302119+00:00",
+  "refreshedAt": "2026-12-23T09:27:58.594494+00:00",
   "sourcesChecked": 16,
   "sourcesFailed": 8,
   "sourceErrors": [
