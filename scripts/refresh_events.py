@@ -3,6 +3,7 @@
 # Generated event data is committed even when it is a new untracked file.
 import datetime as dt
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from threading import Lock
 from difflib import SequenceMatcher
 import html
 from html.parser import HTMLParser
@@ -959,6 +960,10 @@ def main():
         if urls and (attempts < 6 or has_ticket_fallback):
             description_queue.append(event)
 
+    # Avoid repeatedly hitting a host that has started rate-limiting this run.
+    blocked_description_hosts = set()
+    blocked_description_hosts_lock = Lock()
+
     # Try alternate event-page candidates when the primary page is blocked or
     # lacks a useful description. This recovers details from accessible ticket pages.
     def fetch_description(event):
@@ -966,6 +971,10 @@ def main():
         used_fallback = False
         for url in urls:
             used_fallback = used_fallback or url != event.get("url")
+            host = url_host(url)
+            with blocked_description_hosts_lock:
+                if host in blocked_description_hosts:
+                    continue
             for retry in range(3):
                 try:
                     page = fetch(url)
@@ -974,14 +983,15 @@ def main():
                         return event, description, True, url, used_fallback
                     break
                 except urllib.error.HTTPError as exc:
-                    if exc.code not in (429, 500, 502, 503, 504) or retry == 2:
+                    if exc.code == 429:
+                        with blocked_description_hosts_lock:
+                            blocked_description_hosts.add(host)
+                        print(f"Pausing event-page requests to {host} after HTTP 429")
+                        break
+                    if exc.code not in (500, 502, 503, 504) or retry == 2:
                         print(f"Event description skipped for {event.get('name')!r} at {url}: {exc}")
                         break
-                    retry_after = exc.headers.get("Retry-After", "")
-                    try:
-                        delay = min(60, max(2, int(retry_after)))
-                    except (TypeError, ValueError):
-                        delay = min(60, 3 * (2 ** retry))
+                    delay = min(15, 3 * (2 ** retry))
                     print(f"Retrying event page for {event.get('name')!r} after HTTP {exc.code} in {delay}s")
                     time.sleep(delay)
                 except Exception as exc:
