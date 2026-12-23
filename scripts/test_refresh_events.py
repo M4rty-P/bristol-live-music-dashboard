@@ -48,6 +48,14 @@ class TicketClassificationTests(unittest.TestCase):
             "£4",
         )
 
+    def test_free_entry_for_students_does_not_hide_public_price(self):
+        self.assertEqual(
+            ticket_details_from_description(
+                "Free entry for students; £4 for the public."
+            ),
+            "£4",
+        )
+
     def test_multiple_slash_prices_become_a_range(self):
         self.assertEqual(
             ticket_details_from_description("Tickets £2/£5/£10 Adv"),
@@ -123,7 +131,8 @@ class GenreClassificationTests(unittest.TestCase):
                 "sourceGenres": ["Drum and bass"],
                 "eventDescription": (
                     "A DJ takeover with tropical, funk and jazz infused beats, "
-                    "moving from hip-hop to house, reggae and drum and bass."
+                    "moving from hip-hop to house, reggae and drum and bass; "
+                    "there is something for everyone."
                 ),
             },
             {},
@@ -139,6 +148,21 @@ class GenreClassificationTests(unittest.TestCase):
                 "eventDescription": (
                     "A drum and bass night with Hospital Records headliner "
                     "Hugh Hardie and guests."
+                ),
+            },
+            {},
+        )
+        self.assertEqual(result["genres"], ["Drum and bass"])
+
+    def test_dnb_night_is_not_various_for_artist_influences(self):
+        result = classify_event_genres(
+            {
+                "name": "Slippin - Hugh Hardie and Submarine",
+                "artists": ["Hugh Hardie", "Submarine"],
+                "sourceGenres": [],
+                "eventDescription": (
+                    "A liquid DnB night. The headliner brings soul, funk and hip-hop "
+                    "influences, but the event is firmly within the DnB realm."
                 ),
             },
             {},
@@ -196,6 +220,23 @@ class GenreClassificationTests(unittest.TestCase):
             genres_from_description("A band playing ska music"),
             ["Ska"],
         )
+
+    def test_ska_band_with_late_dj_keeps_ska_primary(self):
+        result = classify_event_genres(
+            {
+                "name": "Port-O-Ska + DJ Alchemyth til late",
+                "artists": ["Port-O-Ska", "DJ Alchemyth"],
+                "sourceGenres": [],
+                "eventDescription": (
+                    "Port-O-Ska is a seven-piece band playing tribute to the birth "
+                    "of Ska music, with shuffle blues, jazz and boogie influences. "
+                    "A DJ plays later."
+                ),
+            },
+            {},
+        )
+        self.assertEqual(result["genres"], ["Ska"])
+        self.assertNotEqual(result["genres"], ["Various"])
 
 
 if __name__ == "__main__":
