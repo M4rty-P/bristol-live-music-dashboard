@@ -315,6 +315,12 @@ def ticket_details_from_description(description):
         return "Free"
     if re.search(r"\b0p\s*\+\s*0p\b", lower):
         return "Free"
+    free_before = re.search(
+        r"\bfree\s+(?:b4|before)\s+(\d{1,2}(?::\d{2})?\s*(?:am|pm)?)",
+        clean, re.I
+    )
+    if free_before:
+        return f"Free before {free_before.group(1).strip()}"
     if re.search(r"\bfree (?:gig|event|show)\b", lower):
         return "Free"
     return "Not announced"
