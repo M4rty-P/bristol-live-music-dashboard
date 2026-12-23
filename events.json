@@ -202,7 +202,7 @@
       ],
       "date": "2026-12-31",
       "venue": "The Canteen",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-canteen/thu-31-dec-nye-the-canteen-dj-hiphoppapotamus-takeover-167819",
       "status": "",
       "eventPages": [
@@ -242,7 +242,7 @@
       ],
       "date": "2026-12-31",
       "venue": "The Jam Jar",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-31-dec-the-jam-jar-nye-tropical-heatwave--167165",
       "status": "",
       "eventPages": [
@@ -280,7 +280,7 @@
       ],
       "date": "2026-12-31",
       "venue": "The Louisiana",
-      "tickets": "£20",
+      "tickets": "£20 + £1.55 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/thu-31-dec-breakfast-presents-nye-at-the-louis-167968",
       "status": "",
       "eventPages": [
@@ -312,7 +312,7 @@
       ],
       "date": "2026-12-31",
       "venue": "The Louisiana",
-      "tickets": "£20",
+      "tickets": "£20 + £1.55 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/thu-31-dec-breakfast-presents-nye-at-the-louis-167968",
       "status": "",
       "eventPages": [
@@ -794,7 +794,7 @@
       ],
       "date": "2027-01-07",
       "venue": "Exchange",
-      "tickets": "£20",
+      "tickets": "£20 + £1.55 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-7-jan-vinnie-caruana-matt-embree-165733",
       "status": "",
       "eventPages": [
@@ -1333,7 +1333,7 @@
       ],
       "date": "2027-01-11",
       "venue": "The Jam Jar",
-      "tickets": "£10.80",
+      "tickets": "£10 + 80p booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/mon-11-jan-foli-bristol-djembe-players-165571",
       "status": "",
       "eventPages": [
@@ -1397,7 +1397,7 @@
       ],
       "date": "2027-01-12",
       "venue": "Exchange",
-      "tickets": "£16",
+      "tickets": "£16 + £1.25 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-12-jan-jgrrey-165596",
       "status": "",
       "eventPages": [
@@ -1558,7 +1558,7 @@
       ],
       "date": "2027-01-13",
       "venue": "The Jam Jar",
-      "tickets": "£12.50",
+      "tickets": "£12.50 + £1 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-13-jan-soft-butch-166257",
       "status": "",
       "eventPages": [
@@ -1700,7 +1700,7 @@
       ],
       "date": "2027-01-14",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-14-jan-hit-like-a-girl-159579",
       "status": "",
       "eventPages": [
@@ -1769,7 +1769,7 @@
       ],
       "date": "2027-01-14",
       "venue": "The Jam Jar",
-      "tickets": "£18",
+      "tickets": "£18 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-14-jan-lokkhi-terra-meets-dele-sosimi-day-1--159885",
       "status": "",
       "eventPages": [
@@ -1802,7 +1802,7 @@
       ],
       "date": "2027-01-14",
       "venue": "The Jam Jar",
-      "tickets": "£18",
+      "tickets": "£18 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-14-jan-lokkhi-terra-meets-dele-sosimi-day-1--159885",
       "status": "",
       "eventPages": [
@@ -1938,7 +1938,7 @@
       ],
       "date": "2027-01-15",
       "venue": "Exchange",
-      "tickets": "£13",
+      "tickets": "£13 + £1 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-15-jan-bristol-urban-wassail-feat-skimmity-hitchers-guests-162571",
       "status": "",
       "eventPages": [
@@ -2517,7 +2517,7 @@
       ],
       "date": "2027-01-18",
       "venue": "Exchange",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-18-jan-caleb-caudle-163656",
       "status": "",
       "eventPages": [
@@ -2619,7 +2619,7 @@
       ],
       "date": "2027-01-18",
       "venue": "The Jam Jar",
-      "tickets": "£10.80",
+      "tickets": "£10 + 80p booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/mon-18-jan-foli-bristol-djembe-players-169258",
       "status": "",
       "eventPages": [
@@ -2686,7 +2686,7 @@
       ],
       "date": "2027-01-19",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-19-jan-beatallica-165090",
       "status": "",
       "eventPages": [
@@ -3037,11 +3037,11 @@
     {
       "name": "dBs",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-01-21",
       "venue": "Exchange",
-      "tickets": "Free",
+      "tickets": "£4",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-21-jan-phase-1-dbs-live-169117",
       "status": "",
       "eventPages": [
@@ -3069,7 +3069,7 @@
       ],
       "date": "2027-01-21",
       "venue": "Strange Brew",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/thu-21-jan-dummy-cold-light-stoop-164445",
       "status": "",
       "eventPages": [
@@ -3240,7 +3240,7 @@
       ],
       "date": "2027-01-22",
       "venue": "Strange Brew",
-      "tickets": "£17",
+      "tickets": "£17 + £1.45 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-22-jan-the-bug-vs-ghost-dubs-i-sha-lifeisfeedback-vs-monika-badly-cgc-in-dub--167277",
       "status": "",
       "eventPages": [
@@ -3272,7 +3272,7 @@
       ],
       "date": "2027-01-22",
       "venue": "Strange Brew",
-      "tickets": "£17",
+      "tickets": "£17 + £1.45 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-22-jan-the-bug-vs-ghost-dubs-i-sha-lifeisfeedback-vs-monika-badly-cgc-in-dub--167277",
       "status": "",
       "eventPages": [
@@ -3367,7 +3367,7 @@
       ],
       "date": "2027-01-22",
       "venue": "The Jam Jar",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-22-jan-da-fuchaman-and-his-fire-blaze-band-166185",
       "status": "",
       "eventPages": [
@@ -3430,7 +3430,7 @@
       ],
       "date": "2027-01-23",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-23-jan-a-nashville-country-experience-162374",
       "status": "",
       "eventPages": [
@@ -3460,7 +3460,7 @@
       ],
       "date": "2027-01-23",
       "venue": "Exchange",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-23-jan-crows-an-wra-165911",
       "status": "",
       "eventPages": [
@@ -3589,7 +3589,7 @@
       ],
       "date": "2027-01-23",
       "venue": "Strange Brew",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-23-jan-stretch-collective-w-edward-e-lina-more-167185",
       "status": "",
       "eventPages": [
@@ -3792,7 +3792,7 @@
       ],
       "date": "2027-01-24",
       "venue": "Exchange",
-      "tickets": "£18",
+      "tickets": "£18 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-24-jan-chrom-163213",
       "status": "",
       "eventPages": [
@@ -4089,7 +4089,7 @@
       ],
       "date": "2027-01-25",
       "venue": "The Jam Jar",
-      "tickets": "£10.80",
+      "tickets": "£10 + 80p booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/mon-25-jan-foli-bristol-djembe-players-169259",
       "status": "",
       "eventPages": [
@@ -4258,7 +4258,7 @@
       ],
       "date": "2027-01-27",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-27-jan-ceebo-163373",
       "status": "",
       "eventPages": [
@@ -4288,7 +4288,7 @@
       ],
       "date": "2027-01-27",
       "venue": "Exchange",
-      "tickets": "£13",
+      "tickets": "£13 + £1 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-27-jan-tummyache-164890",
       "status": "",
       "eventPages": [
@@ -4318,7 +4318,7 @@
       ],
       "date": "2027-01-27",
       "venue": "Strange Brew",
-      "tickets": "£26.50",
+      "tickets": "£26.50 + £1.90 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/wed-27-jan-jean-carn-live-free-love-50-years-of-soul-special-guests-166471",
       "status": "",
       "eventPages": [
@@ -4386,7 +4386,7 @@
       ],
       "date": "2027-01-27",
       "venue": "The Jam Jar",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-27-jan-mama-s-broke-158361",
       "status": "",
       "eventPages": [
@@ -4419,7 +4419,7 @@
       ],
       "date": "2027-01-27",
       "venue": "The Jam Jar",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-27-jan-mama-s-broke-158361",
       "status": "",
       "eventPages": [
@@ -4452,7 +4452,7 @@
       ],
       "date": "2027-01-28",
       "venue": "Exchange",
-      "tickets": "£17",
+      "tickets": "£17 + £1.45 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-28-jan-big-ass-truck-i-e--161502",
       "status": "",
       "eventPages": [
@@ -4650,7 +4650,7 @@
       ],
       "date": "2027-01-29",
       "venue": "Exchange",
-      "tickets": "£29.50",
+      "tickets": "£29.50 + £2.40 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-29-jan-keywest-138766",
       "status": "",
       "eventPages": [
@@ -4680,7 +4680,7 @@
       ],
       "date": "2027-01-29",
       "venue": "Strange Brew",
-      "tickets": "£25",
+      "tickets": "£25 + £1.85 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-29-jan-deer-tick-special-guests-164058",
       "status": "",
       "eventPages": [
@@ -4716,7 +4716,7 @@
       ],
       "date": "2027-01-29",
       "venue": "Strange Brew",
-      "tickets": "£16",
+      "tickets": "£16 + £1.25 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-29-jan-dissonance-the-dj-producer-equinox-distant-planet-164684",
       "status": "",
       "eventPages": [
@@ -4746,7 +4746,7 @@
       ],
       "date": "2027-01-29",
       "venue": "Strange Brew",
-      "tickets": "£16",
+      "tickets": "£16 + £1.25 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-29-jan-dissonance-the-dj-producer-equinox-distant-planet-164684",
       "status": "",
       "eventPages": [
@@ -4907,7 +4907,7 @@
       ],
       "date": "2027-01-30",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-30-jan-the-adults-are-talking-a-tribute-to-the-strokes-168248",
       "status": "",
       "eventPages": [
@@ -4998,7 +4998,7 @@
       ],
       "date": "2027-01-30",
       "venue": "Strange Brew",
-      "tickets": "£26.50",
+      "tickets": "£26.50 + £1.90 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-30-jan-shing02-special-guests-166771",
       "status": "",
       "eventPages": [
@@ -5260,7 +5260,7 @@
       ],
       "date": "2027-01-31",
       "venue": "Exchange",
-      "tickets": "£19",
+      "tickets": "£19 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-31-jan-riskee-the-ridicule-165972",
       "status": "",
       "eventPages": [
@@ -5446,7 +5446,7 @@
       ],
       "date": "2027-02-01",
       "venue": "The Jam Jar",
-      "tickets": "£10.80",
+      "tickets": "£10 + 80p booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/mon-1-feb-foli-bristol-djembe-players-169260",
       "status": "",
       "eventPages": [
@@ -5538,7 +5538,7 @@
       ],
       "date": "2027-02-03",
       "venue": "Exchange",
-      "tickets": "£18",
+      "tickets": "£18 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-3-feb-katie-gregson-macleod-164907",
       "status": "",
       "eventPages": [
@@ -5568,7 +5568,7 @@
       ],
       "date": "2027-02-03",
       "venue": "Strange Brew",
-      "tickets": "£16",
+      "tickets": "£16 + £1.25 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/wed-3-feb-tommy-lefroy-trout-164398",
       "status": "",
       "eventPages": [
@@ -5634,7 +5634,7 @@
       ],
       "date": "2027-02-04",
       "venue": "Exchange",
-      "tickets": "£17",
+      "tickets": "£17 + £1.45 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-4-feb-prince-daddy-the-hyena-165025",
       "status": "",
       "eventPages": [
@@ -5794,7 +5794,7 @@
       ],
       "date": "2027-02-05",
       "venue": "Exchange",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-5-feb-ex-presidents-play-nirvana-unplugged-nevermind-153979",
       "status": "",
       "eventPages": [
@@ -5823,7 +5823,7 @@
       ],
       "date": "2027-02-05",
       "venue": "Exchange",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-5-feb-trivax-164632",
       "status": "",
       "eventPages": [
@@ -5891,7 +5891,7 @@
       ],
       "date": "2027-02-05",
       "venue": "Strange Brew",
-      "tickets": "£20",
+      "tickets": "£20 + £1.55 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-5-feb-sambroso-allstars-present-the-buena-vista-day-1-friday--168257",
       "status": "",
       "eventPages": [
@@ -5964,7 +5964,7 @@
       ],
       "date": "2027-02-05",
       "venue": "The Louisiana",
-      "tickets": "£13.50",
+      "tickets": "£13.50 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/fri-5-feb-curbside-lambsear-164340",
       "status": "",
       "eventPages": [
@@ -6031,7 +6031,7 @@
       ],
       "date": "2027-02-06",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-6-feb-hey-pixies-151237",
       "status": "",
       "eventPages": [
@@ -6137,7 +6137,7 @@
       ],
       "date": "2027-02-07",
       "venue": "Exchange",
-      "tickets": "£17",
+      "tickets": "£17 + £1.45 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-7-feb-moscow-death-brigade-163199",
       "status": "",
       "eventPages": [
@@ -6202,7 +6202,7 @@
       ],
       "date": "2027-02-07",
       "venue": "Strange Brew",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sun-7-feb-odda-church-andrews-matt-davies-tara-cunningham-and-norman-church-169337",
       "status": "",
       "eventPages": [
@@ -6329,7 +6329,7 @@
       ],
       "date": "2027-02-09",
       "venue": "Exchange",
-      "tickets": "£16",
+      "tickets": "£16 + £1.25 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-9-feb-calling-all-captains-166816",
       "status": "",
       "eventPages": [
@@ -6365,7 +6365,7 @@
       ],
       "date": "2027-02-09",
       "venue": "Strange Brew",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/tue-9-feb-soak-support-tbc-162948",
       "status": "",
       "eventPages": [
@@ -6396,7 +6396,7 @@
       ],
       "date": "2027-02-09",
       "venue": "The Jam Jar",
-      "tickets": "£16",
+      "tickets": "£16 + £1.25 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/tue-9-feb-erratic-batting-karate-boogaloo-colemine-recs--161795",
       "status": "",
       "eventPages": [
@@ -6434,7 +6434,7 @@
       ],
       "date": "2027-02-10",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-10-feb-mothermary-165868",
       "status": "",
       "eventPages": [
@@ -6561,7 +6561,7 @@
       ],
       "date": "2027-02-10",
       "venue": "The Louisiana",
-      "tickets": "£16",
+      "tickets": "£16 + £1.25 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/wed-10-feb-true-mountain-laurel-support-tbc-162175",
       "status": "",
       "eventPages": [
@@ -6650,7 +6650,7 @@
       ],
       "date": "2027-02-11",
       "venue": "Exchange",
-      "tickets": "£17.50",
+      "tickets": "£17.50 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-11-feb-wiki-support-167709",
       "status": "",
       "eventPages": [
@@ -6784,7 +6784,7 @@
       ],
       "date": "2027-02-12",
       "venue": "Strange Brew",
-      "tickets": "£22.50",
+      "tickets": "£22.50 + £1.70 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-12-feb-rialto-support-tbc-163986",
       "status": "",
       "eventPages": [
@@ -6982,7 +6982,7 @@
       ],
       "date": "2027-02-13",
       "venue": "Strange Brew",
-      "tickets": "£22.50",
+      "tickets": "£22.50 + £1.70 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-13-feb-boy-kill-boy-164597",
       "status": "",
       "eventPages": [
@@ -7118,7 +7118,7 @@
       ],
       "date": "2027-02-14",
       "venue": "Exchange",
-      "tickets": "£27.50",
+      "tickets": "£27.50 + £2.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-14-feb-suicide-commando-163104",
       "status": "",
       "eventPages": [
@@ -7148,7 +7148,7 @@
       ],
       "date": "2027-02-14",
       "venue": "Strange Brew",
-      "tickets": "£18",
+      "tickets": "£18 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sun-14-feb-the-velveteers-special-guests-163458",
       "status": "",
       "eventPages": [
@@ -7308,7 +7308,7 @@
       ],
       "date": "2027-02-16",
       "venue": "Exchange",
-      "tickets": "£17.50",
+      "tickets": "£17.50 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-16-feb-lili-refrain-169231",
       "status": "",
       "eventPages": [
@@ -7341,7 +7341,7 @@
       ],
       "date": "2027-02-16",
       "venue": "The Jam Jar",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/tue-16-feb-joy-presents-marta-166649",
       "status": "",
       "eventPages": [
@@ -7373,7 +7373,7 @@
       ],
       "date": "2027-02-17",
       "venue": "Exchange",
-      "tickets": "£22.50",
+      "tickets": "£22.50 + £1.70 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-17-feb-beaux-gris-gris-the-apocalypse-155331",
       "status": "",
       "eventPages": [
@@ -7408,7 +7408,7 @@
       ],
       "date": "2027-02-17",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-17-feb-usa-nails-162934",
       "status": "",
       "eventPages": [
@@ -7475,7 +7475,7 @@
       ],
       "date": "2027-02-17",
       "venue": "The Jam Jar",
-      "tickets": "£20",
+      "tickets": "£20 + £1.55 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-17-feb-wes-banderson-152758",
       "status": "",
       "eventPages": [
@@ -7665,7 +7665,7 @@
       ],
       "date": "2027-02-19",
       "venue": "Exchange",
-      "tickets": "£16",
+      "tickets": "£16 + £1.25 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-19-feb-harpy-164737",
       "status": "",
       "eventPages": [
@@ -7766,7 +7766,7 @@
       ],
       "date": "2027-02-19",
       "venue": "Strange Brew",
-      "tickets": "£20",
+      "tickets": "£20 + £1.55 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-19-feb-bexblu-paul-stephan-166605",
       "status": "",
       "eventPages": [
@@ -7958,7 +7958,7 @@
       ],
       "date": "2027-02-20",
       "venue": "Exchange",
-      "tickets": "£22.50",
+      "tickets": "£22.50 + £1.70 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-20-feb-ocean-grove-165076",
       "status": "",
       "eventPages": [
@@ -8191,7 +8191,7 @@
       ],
       "date": "2027-02-21",
       "venue": "Exchange",
-      "tickets": "£22.50",
+      "tickets": "£22.50 + £1.70 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-21-feb-the-bones-of-j-r-jones-155456",
       "status": "",
       "eventPages": [
@@ -8228,7 +8228,7 @@
       ],
       "date": "2027-02-21",
       "venue": "Exchange",
-      "tickets": "£22.50",
+      "tickets": "£22.50 + £1.70 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-21-feb-the-bones-of-j-r-jones-155456",
       "status": "",
       "eventPages": [
@@ -8265,7 +8265,7 @@
       ],
       "date": "2027-02-22",
       "venue": "Exchange",
-      "tickets": "£12.50",
+      "tickets": "£12.50 + £1 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-22-feb-bones-ate-arfa-166748",
       "status": "",
       "eventPages": [
@@ -8297,7 +8297,7 @@
       ],
       "date": "2027-02-23",
       "venue": "Electric Bristol",
-      "tickets": "£18.80",
+      "tickets": "£18.80 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/electric-bristol/tue-23-feb-joy-presents-piss-168413",
       "status": "",
       "eventPages": [
@@ -8327,7 +8327,7 @@
       ],
       "date": "2027-02-23",
       "venue": "Exchange",
-      "tickets": "£16.50",
+      "tickets": "£16.50 + £1.45 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-23-feb-in-color-161975",
       "status": "",
       "eventPages": [
@@ -8451,7 +8451,7 @@
       ],
       "date": "2027-02-24",
       "venue": "Exchange",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-24-feb-mercy-girl-support-162936",
       "status": "",
       "eventPages": [
@@ -8484,7 +8484,7 @@
       ],
       "date": "2027-02-24",
       "venue": "Strange Brew",
-      "tickets": "£17.50",
+      "tickets": "£17.50 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/wed-24-feb-muireann-bradley-ellis-murphy-165505",
       "status": "",
       "eventPages": [
@@ -8549,7 +8549,7 @@
       ],
       "date": "2027-02-25",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-25-feb-lonely-mountain-163560",
       "status": "",
       "eventPages": [
@@ -8581,7 +8581,7 @@
       ],
       "date": "2027-02-25",
       "venue": "Strange Brew",
-      "tickets": "£18",
+      "tickets": "£18 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/thu-25-feb-hudson-freeman-support-tbc-162601",
       "status": "",
       "eventPages": [
@@ -8659,7 +8659,7 @@
       ],
       "date": "2027-02-25",
       "venue": "The Jam Jar",
-      "tickets": "£25",
+      "tickets": "£25 + £1.85 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-25-feb-adult-cinema-166312",
       "status": "",
       "eventPages": [
@@ -8723,7 +8723,7 @@
       ],
       "date": "2027-02-26",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-26-feb-the-spook-school-164328",
       "status": "",
       "eventPages": [
@@ -8755,7 +8755,7 @@
       ],
       "date": "2027-02-26",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-26-feb-the-spook-school-164328",
       "status": "",
       "eventPages": [
@@ -8823,7 +8823,7 @@
       ],
       "date": "2027-02-26",
       "venue": "Strange Brew",
-      "tickets": "£14.50",
+      "tickets": "£14.50 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-26-feb-victor-jones-166180",
       "status": "",
       "eventPages": [
@@ -9005,7 +9005,7 @@
       ],
       "date": "2027-02-27",
       "venue": "Strange Brew",
-      "tickets": "£16.50",
+      "tickets": "£16.50 + £1.45 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-27-feb-strange-brew-x-noods-radio-andy-stott-jerome-168152",
       "status": "",
       "eventPages": [
@@ -9158,7 +9158,7 @@
       ],
       "date": "2027-02-28",
       "venue": "Exchange",
-      "tickets": "£13.50",
+      "tickets": "£13.50 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-28-feb-tramhaus-159886",
       "status": "",
       "eventPages": [
@@ -9248,7 +9248,7 @@
       ],
       "date": "2027-03-01",
       "venue": "Exchange",
-      "tickets": "£20",
+      "tickets": "£20 + £1.55 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-1-mar-the-vaselines-157360",
       "status": "",
       "eventPages": [
@@ -9278,7 +9278,7 @@
       ],
       "date": "2027-03-02",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-2-mar-chanpan-165228",
       "status": "",
       "eventPages": [
@@ -9310,7 +9310,7 @@
       ],
       "date": "2027-03-02",
       "venue": "Strange Brew",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/tue-2-mar-eric-roberson-special-guests-165199",
       "status": "",
       "eventPages": [
@@ -9377,7 +9377,7 @@
       ],
       "date": "2027-03-03",
       "venue": "Exchange",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-3-mar-black-doldrums-160195",
       "status": "",
       "eventPages": [
@@ -9414,7 +9414,7 @@
       ],
       "date": "2027-03-03",
       "venue": "Exchange",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-3-mar-black-doldrums-160195",
       "status": "",
       "eventPages": [
@@ -9451,7 +9451,7 @@
       ],
       "date": "2027-03-03",
       "venue": "Exchange",
-      "tickets": "£12.50",
+      "tickets": "£12.50 + £1 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-3-mar-kerr-mercer-165808",
       "status": "",
       "eventPages": [
@@ -9479,7 +9479,7 @@
       ],
       "date": "2027-03-03",
       "venue": "Strange Brew",
-      "tickets": "£16.50",
+      "tickets": "£16.50 + £1.45 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/wed-3-mar-dj-dave-167099",
       "status": "",
       "eventPages": [
@@ -9567,7 +9567,7 @@
       ],
       "date": "2027-03-04",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-4-mar-pengshui-167295",
       "status": "",
       "eventPages": [
@@ -9629,7 +9629,7 @@
       ],
       "date": "2027-03-05",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-5-mar-neon-fields-live-158337",
       "status": "",
       "eventPages": [
@@ -9697,7 +9697,7 @@
       ],
       "date": "2027-03-05",
       "venue": "The Louisiana",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/fri-5-mar-rowena-wise-support-159899",
       "status": "",
       "eventPages": [
@@ -9792,7 +9792,7 @@
     {
       "name": "CLATTERS FEST '27",
       "genres": [
-        "Uncategorised"
+        "Various"
       ],
       "date": "2027-03-06",
       "venue": "Exchange",
@@ -9824,7 +9824,7 @@
       ],
       "date": "2027-03-06",
       "venue": "Strange Brew",
-      "tickets": "£16",
+      "tickets": "£16 + £1.25 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-6-mar-wishy-special-guests-166270",
       "status": "",
       "eventPages": [
@@ -9988,7 +9988,7 @@
       ],
       "date": "2027-03-07",
       "venue": "Exchange",
-      "tickets": "£20",
+      "tickets": "£20 + £1.55 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-7-mar-dutch-uncles-165198",
       "status": "",
       "eventPages": [
@@ -10050,7 +10050,7 @@
       ],
       "date": "2027-03-07",
       "venue": "The Jam Jar",
-      "tickets": "£12.50",
+      "tickets": "£12.50 + £1 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sun-7-mar-ak-patterson-166626",
       "status": "",
       "eventPages": [
@@ -10115,7 +10115,7 @@
       ],
       "date": "2027-03-09",
       "venue": "The Jam Jar",
-      "tickets": "£22.50",
+      "tickets": "£22.50 + £1.70 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/tue-9-mar-saults-167179",
       "status": "",
       "eventPages": [
@@ -10217,7 +10217,7 @@
       ],
       "date": "2027-03-10",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-10-mar-the-howlers-155476",
       "status": "",
       "eventPages": [
@@ -10247,7 +10247,7 @@
       ],
       "date": "2027-03-10",
       "venue": "Strange Brew",
-      "tickets": "£25.15",
+      "tickets": "£25.15 + £1.85 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/wed-10-mar-jim-e-brown-special-guests-164477",
       "status": "",
       "eventPages": [
@@ -10424,7 +10424,7 @@
       ],
       "date": "2027-03-12",
       "venue": "Exchange",
-      "tickets": "£17",
+      "tickets": "£17 + £1.45 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-12-mar-big-band-of-boom-164700",
       "status": "",
       "eventPages": [
@@ -10492,7 +10492,7 @@
       ],
       "date": "2027-03-12",
       "venue": "Strange Brew",
-      "tickets": "£20",
+      "tickets": "£20 + £1.55 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-12-mar-the-meffs-special-guests-163463",
       "status": "",
       "eventPages": [
@@ -10556,7 +10556,7 @@
       ],
       "date": "2027-03-12",
       "venue": "The Jam Jar",
-      "tickets": "£21.50",
+      "tickets": "£21.50 + £1.70 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-12-mar-system-7-live-167232",
       "status": "",
       "eventPages": [
@@ -10723,7 +10723,7 @@
       ],
       "date": "2027-03-13",
       "venue": "Strange Brew",
-      "tickets": "£20",
+      "tickets": "£20 + £1.55 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-13-mar-gnod-smote-the-shits-164676",
       "status": "",
       "eventPages": [
@@ -10760,7 +10760,7 @@
       ],
       "date": "2027-03-13",
       "venue": "Strange Brew",
-      "tickets": "£20",
+      "tickets": "£20 + £1.55 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-13-mar-gnod-smote-the-shits-164676",
       "status": "",
       "eventPages": [
@@ -10864,7 +10864,7 @@
       ],
       "date": "2027-03-13",
       "venue": "The Louisiana",
-      "tickets": "£19",
+      "tickets": "£19 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sat-13-mar-ken-yates-ernie-160406",
       "status": "",
       "eventPages": [
@@ -10930,7 +10930,7 @@
       ],
       "date": "2027-03-15",
       "venue": "Exchange",
-      "tickets": "£21",
+      "tickets": "£21 + £1.65 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-15-mar-iglu-hartly-164386",
       "status": "",
       "eventPages": [
@@ -10958,7 +10958,7 @@
       ],
       "date": "2027-03-16",
       "venue": "Strange Brew",
-      "tickets": "£27.50",
+      "tickets": "£27.50 + £2.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/tue-16-mar-aqualung-support-tbc-167088",
       "status": "",
       "eventPages": [
@@ -10987,7 +10987,7 @@
       ],
       "date": "2027-03-16",
       "venue": "The Jam Jar",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/tue-16-mar-sutej-singh-166258",
       "status": "",
       "eventPages": [
@@ -11047,7 +11047,7 @@
       ],
       "date": "2027-03-17",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-17-mar-blackout-problems-165045",
       "status": "",
       "eventPages": [
@@ -11077,7 +11077,7 @@
       ],
       "date": "2027-03-17",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-17-mar-roxanne-de-bastion-164705",
       "status": "",
       "eventPages": [
@@ -11140,7 +11140,7 @@
       ],
       "date": "2027-03-18",
       "venue": "Exchange",
-      "tickets": "£18",
+      "tickets": "£18 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-18-mar-collect-200-166509",
       "status": "",
       "eventPages": [
@@ -11168,7 +11168,7 @@
       ],
       "date": "2027-03-18",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-18-mar-the-fargo-railroad-company-169075",
       "status": "",
       "eventPages": [
@@ -11198,7 +11198,7 @@
       ],
       "date": "2027-03-19",
       "venue": "Bristol Folk House",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-folk-house/fri-19-mar-andy-irvine-163648",
       "status": "",
       "eventPages": [
@@ -11230,7 +11230,7 @@
       ],
       "date": "2027-03-19",
       "venue": "Exchange",
-      "tickets": "£16.50",
+      "tickets": "£16.50 + £1.45 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-19-mar-funke-and-the-two-tone-baby-163334",
       "status": "",
       "eventPages": [
@@ -11266,7 +11266,7 @@
       ],
       "date": "2027-03-19",
       "venue": "Strange Brew",
-      "tickets": "£17.50",
+      "tickets": "£17.50 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-19-mar-snayx-special-guests-164834",
       "status": "",
       "eventPages": [
@@ -11362,7 +11362,7 @@
       ],
       "date": "2027-03-20",
       "venue": "Exchange",
-      "tickets": "£27",
+      "tickets": "£27 + £1.90 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-20-mar-eggfest-2027-168983",
       "status": "",
       "eventPages": [
@@ -11426,7 +11426,7 @@
       ],
       "date": "2027-03-20",
       "venue": "Trinity Centre",
-      "tickets": "£22",
+      "tickets": "£22 + £1.70 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-trinity-centre/sat-20-mar-mr-fantasy-169026",
       "status": "",
       "eventPages": [
@@ -11546,7 +11546,7 @@
       ],
       "date": "2027-03-22",
       "venue": "The Louisiana",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/mon-22-mar-jeffrey-silverstein-support-tbc-162957",
       "status": "",
       "eventPages": [
@@ -11575,7 +11575,7 @@
       ],
       "date": "2027-03-23",
       "venue": "Exchange",
-      "tickets": "£25",
+      "tickets": "£25 + £1.85 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-23-mar-hope-of-the-states-161802",
       "status": "",
       "eventPages": [
@@ -11702,7 +11702,7 @@
       ],
       "date": "2027-03-25",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-25-mar-black-lakes-162962",
       "status": "",
       "eventPages": [
@@ -11801,7 +11801,7 @@
       ],
       "date": "2027-03-26",
       "venue": "Exchange",
-      "tickets": "£22",
+      "tickets": "£22 + £1.70 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-26-mar-gorerotted-167230",
       "status": "",
       "eventPages": [
@@ -11831,7 +11831,7 @@
       ],
       "date": "2027-03-26",
       "venue": "Strange Brew",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-26-mar-outta-pocket-169333",
       "status": "",
       "eventPages": [
@@ -11922,7 +11922,7 @@
       ],
       "date": "2027-03-27",
       "venue": "Lost Horizon",
-      "tickets": "£22",
+      "tickets": "£22 + £1.70 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/losthorizon/sat-27-mar-acid-mothers-temple-japanese-television-barbican-estate-168091",
       "status": "",
       "eventPages": [
@@ -11958,7 +11958,7 @@
       ],
       "date": "2027-03-27",
       "venue": "Strange Brew",
-      "tickets": "£22",
+      "tickets": "£22 + £1.70 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-27-mar-strung-out-gob-167593",
       "status": "",
       "eventPages": [
@@ -11992,7 +11992,7 @@
       ],
       "date": "2027-03-28",
       "venue": "Exchange",
-      "tickets": "£18.50",
+      "tickets": "£18.50 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-28-mar-beheaded-166730",
       "status": "",
       "eventPages": [
@@ -12022,7 +12022,7 @@
       ],
       "date": "2027-03-28",
       "venue": "The Louisiana",
-      "tickets": "£17.50",
+      "tickets": "£17.50 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sun-28-mar-she-keeps-bees-support-tbc-168010",
       "status": "",
       "eventPages": [
@@ -12076,7 +12076,7 @@
       ],
       "date": "2027-03-29",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-29-mar-the-ergs-160872",
       "status": "",
       "eventPages": [
@@ -12135,11 +12135,11 @@
     {
       "name": "LOVE IS NOISE",
       "genres": [
-        "Uncategorised"
+        "Metal"
       ],
       "date": "2027-03-30",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-30-mar-love-is-noise-168498",
       "status": "",
       "eventPages": [
@@ -12167,7 +12167,7 @@
       ],
       "date": "2027-03-30",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-30-mar-wake-165369",
       "status": "",
       "eventPages": [
@@ -12197,7 +12197,7 @@
       ],
       "date": "2027-03-30",
       "venue": "Strange Brew",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/tue-30-mar-dermot-henry-special-guests-167207",
       "status": "",
       "eventPages": [
@@ -12260,7 +12260,7 @@
       ],
       "date": "2027-03-31",
       "venue": "Strange Brew",
-      "tickets": "£20",
+      "tickets": "£20 + £1.55 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/wed-31-mar-black-marble-support-tbc-165250",
       "status": "",
       "eventPages": [
@@ -12289,7 +12289,7 @@
       ],
       "date": "2027-03-31",
       "venue": "The Jam Jar",
-      "tickets": "£13",
+      "tickets": "£13 + £1 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-31-mar-luluc-support-168918",
       "status": "",
       "eventPages": [
@@ -12322,7 +12322,7 @@
       ],
       "date": "2027-04-01",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-1-apr-meryl-streek-166066",
       "status": "",
       "eventPages": [
@@ -12382,7 +12382,7 @@
       ],
       "date": "2027-04-02",
       "venue": "Exchange",
-      "tickets": "£25",
+      "tickets": "£25 + £1.85 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-2-apr-high-parasite-nailed-to-obscurity-169103",
       "status": "",
       "eventPages": [
@@ -12446,7 +12446,7 @@
       ],
       "date": "2027-04-02",
       "venue": "Various venues",
-      "tickets": "£65",
+      "tickets": "£65 + £3.90 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/various-venues-bristol/fri-2-apr-accidental-meetings-saccade-april-2-4-168507",
       "status": "",
       "eventPages": [
@@ -12516,7 +12516,7 @@
       ],
       "date": "2027-04-03",
       "venue": "The Jam Jar",
-      "tickets": "£21",
+      "tickets": "£21 + £1.65 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-3-apr-the-undercover-hippy-special-guests-167733",
       "status": "",
       "eventPages": [
@@ -12609,7 +12609,7 @@
       ],
       "date": "2027-04-05",
       "venue": "Exchange",
-      "tickets": "£22",
+      "tickets": "£22 + £1.70 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-5-apr-antichrist-siege-machine-167886",
       "status": "",
       "eventPages": [
@@ -12669,7 +12669,7 @@
       ],
       "date": "2027-04-06",
       "venue": "Exchange",
-      "tickets": "£13",
+      "tickets": "£13 + £1 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-6-apr-hallan-165881",
       "status": "",
       "eventPages": [
@@ -12703,7 +12703,7 @@
       ],
       "date": "2027-04-06",
       "venue": "Loco Klub",
-      "tickets": "£17",
+      "tickets": "£17 + £1.45 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/loco-klub/tue-6-apr-apes-of-the-state-pigeon-pit-165577",
       "status": "",
       "eventPages": [
@@ -12767,7 +12767,7 @@
       ],
       "date": "2027-04-08",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-8-apr-dead-on-a-sunday-165273",
       "status": "",
       "eventPages": [
@@ -12870,7 +12870,7 @@
       ],
       "date": "2027-04-09",
       "venue": "The Jam Jar",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-9-apr-tara-lily-167305",
       "status": "",
       "eventPages": [
@@ -12905,7 +12905,7 @@
       ],
       "date": "2027-04-09",
       "venue": "The Prospect Building",
-      "tickets": "£33.50",
+      "tickets": "£33.50 + £2.35 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/crane-the-prospect-building/fri-9-apr-the-brian-jonestown-massacre-168357",
       "status": "",
       "eventPages": [
@@ -13099,7 +13099,7 @@
       ],
       "date": "2027-04-13",
       "venue": "Strange Brew",
-      "tickets": "£13",
+      "tickets": "£13 + £1 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/tue-13-apr-rip-magic-special-guests-166186",
       "status": "",
       "eventPages": [
@@ -13162,7 +13162,7 @@
       ],
       "date": "2027-04-14",
       "venue": "The Jam Jar",
-      "tickets": "£12.50",
+      "tickets": "£12.50 + £1 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-14-apr-charm-of-finches-166868",
       "status": "",
       "eventPages": [
@@ -13201,7 +13201,7 @@
       ],
       "date": "2027-04-14",
       "venue": "The Louisiana",
-      "tickets": "£18.50",
+      "tickets": "£18.50 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/wed-14-apr-jehst-live-166500",
       "status": "",
       "eventPages": [
@@ -13314,7 +13314,7 @@
       ],
       "date": "2027-04-16",
       "venue": "Exchange",
-      "tickets": "£12",
+      "tickets": "£12 + 90p booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-16-apr-bureau-de-change-167236",
       "status": "",
       "eventPages": [
@@ -13347,7 +13347,7 @@
       ],
       "date": "2027-04-16",
       "venue": "Exchange",
-      "tickets": "£16.50",
+      "tickets": "£16.50 + £1.45 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-16-apr-shanghai-treason-support-154450",
       "status": "",
       "eventPages": [
@@ -13380,7 +13380,7 @@
       ],
       "date": "2027-04-16",
       "venue": "Strange Brew",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-16-apr-ryley-walker-trio-julien-desprez-166732",
       "status": "",
       "eventPages": [
@@ -13447,7 +13447,7 @@
       ],
       "date": "2027-04-17",
       "venue": "Strange Brew",
-      "tickets": "£17.50",
+      "tickets": "£17.50 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-17-apr-gen-and-the-degenerates-special-guests-161687",
       "status": "",
       "eventPages": [
@@ -13607,7 +13607,7 @@
       ],
       "date": "2027-04-18",
       "venue": "Bristol Beacon",
-      "tickets": "£24",
+      "tickets": "£24 + £1.85 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/bristol-beacon/sun-18-apr-hurray-for-the-riff-raff-168900",
       "status": "",
       "eventPages": [
@@ -13701,7 +13701,7 @@
       ],
       "date": "2027-04-19",
       "venue": "The Louisiana",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/mon-19-apr-joy-presents-rhododendron-167066",
       "status": "",
       "eventPages": [
@@ -13735,7 +13735,7 @@
       ],
       "date": "2027-04-20",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-20-apr-genital-shame-166655",
       "status": "",
       "eventPages": [
@@ -13769,7 +13769,7 @@
       ],
       "date": "2027-04-20",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-20-apr-genital-shame-166655",
       "status": "",
       "eventPages": [
@@ -13866,7 +13866,7 @@
       ],
       "date": "2027-04-21",
       "venue": "Exchange",
-      "tickets": "£13",
+      "tickets": "£13 + £1 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-21-apr-lust-for-youth-168361",
       "status": "",
       "eventPages": [
@@ -13926,7 +13926,7 @@
       ],
       "date": "2027-04-22",
       "venue": "Exchange",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-22-apr-the-doris-brendel-band-haze-165910",
       "status": "",
       "eventPages": [
@@ -14017,7 +14017,7 @@
       ],
       "date": "2027-04-23",
       "venue": "Exchange",
-      "tickets": "£18",
+      "tickets": "£18 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-23-apr-electric-swing-circus-165282",
       "status": "",
       "eventPages": [
@@ -14112,7 +14112,7 @@
       ],
       "date": "2027-04-24",
       "venue": "Strange Brew",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-24-apr-stick-in-the-wheel-166995",
       "status": "",
       "eventPages": [
@@ -14142,7 +14142,7 @@
       ],
       "date": "2027-04-24",
       "venue": "Strange Brew",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-24-apr-stick-in-the-wheel-166995",
       "status": "",
       "eventPages": [
@@ -14202,7 +14202,7 @@
       ],
       "date": "2027-04-26",
       "venue": "Exchange",
-      "tickets": "£13",
+      "tickets": "£13 + £1 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-26-apr-gypsy-pistoleros-crystal-pistol-169023",
       "status": "",
       "eventPages": [
@@ -14235,7 +14235,7 @@
       ],
       "date": "2027-04-26",
       "venue": "Strange Brew",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/mon-26-apr-a-hawk-and-a-hacksaw-168863",
       "status": "",
       "eventPages": [
@@ -14328,7 +14328,7 @@
       ],
       "date": "2027-04-27",
       "venue": "The Jam Jar",
-      "tickets": "£20",
+      "tickets": "£20 + £1.55 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/tue-27-apr-nizlopi-164130",
       "status": "",
       "eventPages": [
@@ -14457,7 +14457,7 @@
       ],
       "date": "2027-04-29",
       "venue": "Exchange",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-29-apr-venus-grrrls-155417",
       "status": "",
       "eventPages": [
@@ -14487,7 +14487,7 @@
       ],
       "date": "2027-04-29",
       "venue": "The Jam Jar",
-      "tickets": "£12.50",
+      "tickets": "£12.50 + £1 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-29-apr-goblin-band-168569",
       "status": "",
       "eventPages": [
@@ -14547,7 +14547,7 @@
       ],
       "date": "2027-04-30",
       "venue": "Strange Brew",
-      "tickets": "£25",
+      "tickets": "£25 + £1.85 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-30-apr-bess-atwell-special-guests-168191",
       "status": "",
       "eventPages": [
@@ -14611,7 +14611,7 @@
       ],
       "date": "2027-05-01",
       "venue": "Strange Brew",
-      "tickets": "£16",
+      "tickets": "£16 + £1.25 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-1-may-scott-lavene-support-tbc-167836",
       "status": "",
       "eventPages": [
@@ -14640,7 +14640,7 @@
       ],
       "date": "2027-05-01",
       "venue": "The Jam Jar",
-      "tickets": "£25",
+      "tickets": "£25 + £1.85 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-1-may-jam-on-the-horizon-2027-154558",
       "status": "",
       "eventPages": [
@@ -14734,7 +14734,7 @@
       ],
       "date": "2027-05-03",
       "venue": "Strange Brew",
-      "tickets": "£20",
+      "tickets": "£20 + £1.55 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/mon-3-may-paul-smith-maximo-park-special-guests-167107",
       "status": "",
       "eventPages": [
@@ -15083,7 +15083,7 @@
       ],
       "date": "2027-05-13",
       "venue": "Strange Brew",
-      "tickets": "£16",
+      "tickets": "£16 + £1.25 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/thu-13-may-sync24-aes-dana-163999",
       "status": "",
       "eventPages": [
@@ -15142,7 +15142,7 @@
       ],
       "date": "2027-05-14",
       "venue": "Strange Brew",
-      "tickets": "£18",
+      "tickets": "£18 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-14-may-hyphen-special-guests-168041",
       "status": "",
       "eventPages": [
@@ -15201,7 +15201,7 @@
       ],
       "date": "2027-05-15",
       "venue": "Strange Brew",
-      "tickets": "£18",
+      "tickets": "£18 + £1.50 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-15-may-sam-amidon-special-guests-167952",
       "status": "",
       "eventPages": [
@@ -15297,7 +15297,7 @@
       ],
       "date": "2027-05-18",
       "venue": "Strange Brew",
-      "tickets": "£15",
+      "tickets": "£15 + £1.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/tue-18-may-the-grogans-special-guests-167035",
       "status": "",
       "eventPages": [
@@ -15332,7 +15332,7 @@
       ],
       "date": "2027-05-21",
       "venue": "St Anne's Church, Eastville",
-      "tickets": "£13",
+      "tickets": "£13 + £1 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/st-anne-s-church-eastville/fri-21-may-cerys-hafana-greenbank-folk-club-166423",
       "status": "",
       "eventPages": [
@@ -15366,7 +15366,7 @@
       ],
       "date": "2027-05-21",
       "venue": "The Louisiana",
-      "tickets": "£14",
+      "tickets": "£14 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/fri-21-may-karma-sheen-168373",
       "status": "",
       "eventPages": [
@@ -15491,7 +15491,7 @@
       ],
       "date": "2027-05-27",
       "venue": "The Louisiana",
-      "tickets": "£13.50",
+      "tickets": "£13.50 + £1.10 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/thu-27-may-dutch-mustard-surrender-to-love-tour-bristol-166774",
       "status": "",
       "eventPages": [
@@ -15710,7 +15710,7 @@
       ],
       "date": "2027-06-04",
       "venue": "Strange Brew",
-      "tickets": "£22",
+      "tickets": "£22 + £1.70 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-4-jun-shez-raja-ft-guthrie-govan-168979",
       "status": "",
       "eventPages": [
@@ -15808,7 +15808,7 @@
       ],
       "date": "2027-06-19",
       "venue": "Bristol Beacon",
-      "tickets": "£28.50",
+      "tickets": "£28.50 + £2.30 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/bristol-beacon/sat-19-jun-chuck-prophet-168862",
       "status": "",
       "eventPages": [
@@ -16490,7 +16490,7 @@
       ],
       "date": "2027-10-07",
       "venue": "Trinity Centre",
-      "tickets": "£28",
+      "tickets": "£28 + £2.20 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-trinity-centre/thu-7-oct-imarhan-167969",
       "status": "",
       "eventPages": [
@@ -16555,7 +16555,7 @@
       ],
       "date": "2027-10-26",
       "venue": "Trinity Centre",
-      "tickets": "£21",
+      "tickets": "£21 + £1.65 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-trinity-centre/tue-26-oct-mike-support-169111",
       "status": "",
       "eventPages": [
@@ -16676,7 +16676,7 @@
       ],
       "date": "2027-12-05",
       "venue": "Bristol Beacon",
-      "tickets": "£26",
+      "tickets": "£26 + £1.85 booking fee",
       "url": "https://www.headfirstbristol.co.uk/whats-on/bristol-beacon/sun-5-dec-ishmael-ensemble-168812",
       "status": "",
       "eventPages": [
@@ -16842,7 +16842,7 @@
       "Soul"
     ]
   },
-  "refreshedAt": "2026-12-23T09:38:28.139252+00:00",
+  "refreshedAt": "2026-12-23T09:41:09.287002+00:00",
   "sourcesChecked": 16,
   "sourcesFailed": 0,
   "sourceErrors": []
