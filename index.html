@@ -74,12 +74,12 @@
       }
       .stat b {
         display: block;
-        font-size: 1.2rem;
+        font-size: 1.25rem;
         line-height: 1.05;
       }
       .stat-label {
         color: #dce5f2;
-        font-size: .68rem;
+        font-size: .72rem;
         font-weight: 550;
         line-height: 1.1;
       }
@@ -696,19 +696,20 @@
           align-items: flex-start;
           flex-direction: row;
           gap: 8px;
-          padding: 9px 11px;
+          min-height: 53px;
+          padding: 11px;
         }
         .header-copy { flex: 1 1 auto; }
         h1 { font-size: clamp(1.4rem, 5.6vw, 1.85rem); }
         .stats {
-          align-self: flex-start;
+          align-self: center;
           margin-left: auto;
         }
         .stat {
           padding: 0;
           gap: 0;
         }
-        .stat b { font-size: 1rem; }
+        .stat b { font-size: 1.05rem; }
       }
       .event-page-select {
         max-width: 100%;
