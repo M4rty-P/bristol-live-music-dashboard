@@ -45,6 +45,17 @@
       .header-copy {
         min-width: 0;
       }
+      @media (min-width: 521px) {
+        header { align-items: stretch; }
+        .header-copy {
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+        }
+        .header-copy h1 { margin: 0; }
+        .stats { align-items: stretch; }
+        .stat { justify-content: space-between; }
+      }
       h1 {
         margin: 3px 0;
         font-size: clamp(1.65rem, 4vw, 2.3rem);
