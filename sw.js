@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bristol-live-music-v12';
+const CACHE_NAME = 'bristol-live-music-v13';
 const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {
