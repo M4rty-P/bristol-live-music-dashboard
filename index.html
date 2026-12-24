@@ -2318,7 +2318,7 @@ function mergeEventLists(...lists) {
         const date = new Date(value);
         $('refreshStatus').textContent = Number.isNaN(date.getTime())
           ? 'Live scan not yet recorded'
-          : 'Last live scan: ' + date.toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' });
+          : 'Last scan: ' + date.toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' });
       }
 
       async function loadSavedEvents(force = false) {
