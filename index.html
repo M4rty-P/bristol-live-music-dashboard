@@ -359,6 +359,72 @@
         gap: 8px;
         flex-wrap: wrap;
       }
+      .genre-header-actions {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 8px;
+        min-width: 0;
+      }
+      .availability-toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        min-height: 27px;
+        padding: 3px 8px 3px 4px;
+        border: 1px solid #b8c4d4;
+        border-radius: 999px;
+        background: #e8edf4;
+        color: #34445b;
+        font: inherit;
+        font-size: .72rem;
+        font-weight: 650;
+        white-space: nowrap;
+        cursor: pointer;
+      }
+      .availability-toggle[aria-pressed="true"] {
+        justify-content: center;
+        width: 38px;
+        padding: 3px;
+        border-color: #20a85a;
+        background: #20b968;
+      }
+      .toggle-knob {
+        display: block;
+        flex: 0 0 19px;
+        width: 19px;
+        height: 19px;
+        border-radius: 50%;
+        background: white;
+        box-shadow: 0 1px 3px #17203335;
+      }
+      .availability-toggle[aria-pressed="true"] .toggle-knob {
+        flex-basis: 19px;
+      }
+      .bulk-toggle {
+        padding: 2px 0;
+        border: 0;
+        background: transparent;
+        color: #1682d4;
+        font: inherit;
+        font-size: .72rem;
+        font-weight: 650;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+        white-space: nowrap;
+        cursor: pointer;
+      }
+      .bulk-toggle:hover { color: #0c579b; }
+      .availability-toggle:focus-visible,
+      .bulk-toggle:focus-visible {
+        outline: 2px solid #e49a00;
+        outline-offset: 2px;
+      }
+      @media (max-width: 720px) {
+        .genre-header-actions { gap: 5px; }
+        .bulk-toggle { font-size: .68rem; }
+        .availability-toggle { font-size: .68rem; padding-right: 6px; }
+      }
       .actions {
         display: flex;
         gap: 6px;
@@ -568,9 +634,12 @@
         <div class="control filter-resize" id="genrePanel">
           <div class="genre-actions">
             <label style="margin: 0">Genres</label>
-            <div style="display:flex;align-items:center;gap:6px">
+            <div class="genre-header-actions">
               <button class="resize-reset" id="resetGenreSize" type="button" aria-label="Reset genre panel size" title="Reset size">↺</button>
-              <button id="toggleGenres" type="button">Deselect all</button>
+              <button class="availability-toggle" id="showAllGenres" type="button" aria-pressed="false" aria-label="Show all genres">
+                <span class="toggle-knob" aria-hidden="true"></span><span class="toggle-label">Show all</span>
+              </button>
+              <button class="bulk-toggle" id="toggleGenres" type="button">Deselect all</button>
             </div>
           </div>
           <div
@@ -583,9 +652,12 @@
         <div class="control filter-resize" id="venuePanel">
           <div class="genre-actions">
             <label style="margin: 0">Venues</label>
-            <div style="display:flex;align-items:center;gap:6px">
+            <div class="genre-header-actions">
               <button class="resize-reset" id="resetVenueSize" type="button" aria-label="Reset venue panel size" title="Reset size">↺</button>
-              <button id="toggleVenues" type="button">Deselect all</button>
+              <button class="availability-toggle" id="showAllVenues" type="button" aria-pressed="false" aria-label="Show all venues">
+                <span class="toggle-knob" aria-hidden="true"></span><span class="toggle-label">Show all</span>
+              </button>
+              <button class="bulk-toggle" id="toggleVenues" type="button">Deselect all</button>
             </div>
           </div>
           <div class="genre-list" id="venueList" aria-label="Filter events by venue"></div>
@@ -1722,6 +1794,9 @@
       let genres = [];
       let venues = [];
       let filtersInitialized = false;
+      // Default to the compact view; each panel can independently reveal zero-match options.
+      let showAllGenres = false;
+      let showAllVenues = false;
 
       function selectedGenres() {
         return [...genreList.querySelectorAll('input:checked')].map(x => x.value);
@@ -1840,6 +1915,7 @@
           const count = genreCounts.get(box.value) || 0;
           const label = box.closest('.genre-option');
           label.classList.toggle('unavailable', count === 0);
+          label.hidden = !showAllGenres && count === 0;
           label.querySelector('.option-count').textContent = String(count);
           label.title = count === 0 ? 'No events match the current price and search filters' : count + ' matching event' + (count === 1 ? '' : 's');
         }
@@ -1847,11 +1923,17 @@
           const count = venueCounts.get(box.value) || 0;
           const label = box.closest('.genre-option');
           label.classList.toggle('unavailable', count === 0);
+          label.hidden = !showAllVenues && count === 0;
           label.querySelector('.option-count').textContent = String(count);
           label.title = count === 0 ? 'No events match the current price and search filters' : count + ' matching event' + (count === 1 ? '' : 's');
         }
-        $('genreText').textContent += ' · counts reflect price/search';
-        $('venueText').textContent += ' · counts reflect price/search';
+        for (const [id, showAll] of [['showAllGenres', showAllGenres], ['showAllVenues', showAllVenues]]) {
+          const control = $(id);
+          control.setAttribute('aria-pressed', String(showAll));
+          control.setAttribute('aria-label', showAll ? 'Show available options only' : 'Show all options');
+          control.querySelector('.toggle-label').textContent = showAll ? '' : 'Show all';
+          control.title = showAll ? 'Showing all options' : 'Show options with no matching events';
+        }
         let list = data.filter(
           e =>            (I.length === 0 ||
               I.length === genres.length ||
@@ -2020,6 +2102,14 @@
         const boxes = [...venueList.querySelectorAll('input')],
           all = boxes.every(b => b.checked);
         boxes.forEach(b => (b.checked = !all));
+        render();
+      };
+      $('showAllGenres').onclick = () => {
+        showAllGenres = !showAllGenres;
+        render();
+      };
+      $('showAllVenues').onclick = () => {
+        showAllVenues = !showAllVenues;
         render();
       };
       const genrePanel = $('genrePanel');
