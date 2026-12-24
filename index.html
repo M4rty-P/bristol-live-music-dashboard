@@ -336,6 +336,22 @@
         width: auto;
         margin: 0;
       }
+      .genre-option .option-count {
+        margin-left: auto;
+        padding: 1px 5px;
+        border-radius: 9px;
+        background: #edf2f7;
+        color: #53627a;
+        font-size: .7rem;
+        font-variant-numeric: tabular-nums;
+      }
+      .genre-option.unavailable {
+        color: #929baa;
+      }
+      .genre-option.unavailable .option-count {
+        background: #f3f4f6;
+        color: #929baa;
+      }
       .genre-actions {
         display: flex;
         align-items: center;
@@ -597,8 +613,7 @@
               id="priceMin"
               aria-label="Lower ticket price limit"
               type="range"
-              min="0"
-              max="200"
+              min="0"              max="200"
               step="1"
               value="0"
             /><input
@@ -1197,8 +1212,7 @@
             'Festival',
             'Outdoor concert',
           ],
-          date: '2027-05-29',
-          venue: 'Ashton Court Estate',
+          date: '2027-05-29',          venue: 'Ashton Court Estate',
           tickets: 'Tickets on sale; 29–30 May; 18+',
           url: 'https://www.lovesavestheday.org/',
           status: 'MISSED',
@@ -1741,7 +1755,11 @@
           box.value = genre;
           box.checked = allGenresWereSelected || previousGenres.has(genre);
           box.addEventListener('change', render);
-          label.append(box, document.createTextNode(genre));
+          const count = document.createElement('span');
+          count.className = 'option-count';
+          count.textContent = '0';
+          count.setAttribute('aria-hidden', 'true');
+          label.append(box, document.createTextNode(genre), count);
           genreList.append(label);
         }
         for (const venue of venues) {
@@ -1752,7 +1770,11 @@
           box.value = venue;
           box.checked = allVenuesWereSelected || previousVenues.has(venue);
           box.addEventListener('change', render);
-          label.append(box, document.createTextNode(venue));
+          const count = document.createElement('span');
+          count.className = 'option-count';
+          count.textContent = '0';
+          count.setAttribute('aria-hidden', 'true');
+          label.append(box, document.createTextNode(venue), count);
           venueList.append(label);
         }
         filtersInitialized = true;
@@ -1796,9 +1818,42 @@
               : 'No venues selected — showing all events';
         $('toggleVenues').textContent =
           V.length === venues.length ? 'Deselect all' : 'Select all';
+        // Facet availability follows the active price and search filters, but deliberately
+        // ignores genre/venue selections so neither list collapses itself or the other.
+        const facetEvents = data.filter(e => {
+          const prices = eventPrices(e);
+          const priceMatch = prices.length === 0
+            ? includeUnpriced.checked
+            : prices.some(price => price >= lo && price <= hi);
+          const searchMatch = !q || [e.name, e.genres.join(' '), e.date, e.venue, e.tickets, e.url]
+            .join(' ').toLowerCase().includes(q);
+          return priceMatch && searchMatch;
+        });
+        const genreCounts = new Map();
+        const venueCounts = new Map();
+        for (const event of facetEvents) {
+          for (const genre of event.genres) genreCounts.set(genre, (genreCounts.get(genre) || 0) + 1);
+          const venue = canonicalVenue(event.venue);
+          venueCounts.set(venue, (venueCounts.get(venue) || 0) + 1);
+        }
+        for (const box of genreList.querySelectorAll('input')) {
+          const count = genreCounts.get(box.value) || 0;
+          const label = box.closest('.genre-option');
+          label.classList.toggle('unavailable', count === 0);
+          label.querySelector('.option-count').textContent = String(count);
+          label.title = count === 0 ? 'No events match the current price and search filters' : count + ' matching event' + (count === 1 ? '' : 's');
+        }
+        for (const box of venueList.querySelectorAll('input')) {
+          const count = venueCounts.get(box.value) || 0;
+          const label = box.closest('.genre-option');
+          label.classList.toggle('unavailable', count === 0);
+          label.querySelector('.option-count').textContent = String(count);
+          label.title = count === 0 ? 'No events match the current price and search filters' : count + ' matching event' + (count === 1 ? '' : 's');
+        }
+        $('genreText').textContent += ' · counts reflect price/search';
+        $('venueText').textContent += ' · counts reflect price/search';
         let list = data.filter(
-          e =>
-            (I.length === 0 ||
+          e =>            (I.length === 0 ||
               I.length === genres.length ||
               e.genres.some(g => I.includes(g))) &&
             (V.length === 0 || V.length === venues.length || V.includes(e.venue)) &&
