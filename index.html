@@ -111,16 +111,7 @@
         padding: 9px 11px;
         margin: 0 0 9px;
       }
-      .price-head {
-        display: flex;
-        justify-content: space-between;
-        gap: 12px;
-        align-items: baseline;
-        flex-wrap: wrap;
-      }
-      .price-head label {
-        font-weight: 700;
-      }
+      .price-head { display: none; }
       .price-controls {
         margin-top: 6px;
       }
@@ -222,6 +213,53 @@
         border: 1px solid #dce2eb;
         border-radius: 9px;
         padding: 8px;
+      }
+      .search-control {
+        padding: 0;
+        overflow: hidden;
+      }
+      .filter-banner, .price-banner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        min-height: 42px;
+        padding: 7px 10px;
+        background: #1b355d;
+        color: #fff;
+      }
+      .filter-banner label, .price-banner label {
+        display: block;
+        margin: 0;
+        color: #fff;
+        font-size: .9rem;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .filter-banner .bulk-toggle {
+        color: #bfe4ff;
+        font-size: .72rem;
+      }
+      .search-control .search-wrap {
+        padding: 8px;
+      }
+      .price-filter {
+        padding: 0 0 9px;
+        overflow: hidden;
+      }
+      .price-banner {
+        min-height: 42px;
+      }
+      .price-banner .active {
+        min-width: 0;
+        color: #e3eaf4;
+        font-size: .78rem;
+        text-align: right;
+      }
+      .price-filter .price-controls,
+      .price-filter .price-options {
+        margin-left: 11px;
+        margin-right: 11px;
       }
       .control label {
         font-weight: 700;
@@ -444,7 +482,7 @@
         margin-left: auto;
       }
       .bulk-toggle {
-        min-width: 68px;
+        min-width: 0;
         padding: 2px 0;
         border: 0;
         background: transparent;
@@ -663,8 +701,11 @@
       </header>
       <div class="refresh-status" id="refreshStatus" aria-live="polite"></div>
       <div class="filters">
-        <div class="control">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px"><label for="search">Search</label><button id="clearFilters" type="button">Clear filters</button></div>
+        <div class="control search-control">
+          <div class="filter-banner">
+            <label for="search">Search</label>
+            <button class="bulk-toggle" id="clearFilters" type="button">Clear filters</button>
+          </div>
           <div class="search-wrap">
             <input
               id="search"
@@ -696,11 +737,10 @@
         </div>
       </div>
       <section class="price-filter" aria-label="Ticket price filter">
-        <div class="price-head">
-          <label>Ticket price</label
-          ><span class="active" id="priceSummary"
-            >£0–£200 · unpriced events included</span
-          >
+        <div class="price-banner">
+          <label>Ticket price</label>
+          <span class="active" id="priceSummary"
+            >£0–£200 · unpriced events included</span>
         </div>
         <div class="price-controls">
           <div class="range-labels">
