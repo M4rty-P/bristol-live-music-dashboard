@@ -302,12 +302,13 @@
         overflow: auto;
         padding: 6px 7px;
       }
-      .filter-resize > .active {
-        flex: 0 0 auto;
-        margin: 0;
-        padding: 2px 8px 5px;
-        background: #fff;
-      }
+      .filter-footer { position:relative; display:flex; flex:0 0 auto; align-items:center; gap:8px; min-height:34px; padding:3px 30px 3px 8px; background:#fff; border-top:1px solid #e1e6ee; }
+      .filter-footer .availability-toggle { width:78px; min-width:78px; min-height:25px; padding:2px 6px 2px 3px; font-size:.66rem; }
+      .filter-footer .availability-toggle[aria-pressed="true"] { width:78px; min-width:78px; padding:2px 3px; }
+      .filter-footer .availability-toggle .toggle-knob { flex-basis:17px; width:17px; height:17px; }
+      .filter-footer .availability-toggle[aria-pressed="true"] .toggle-knob { flex-basis:17px; margin-left:auto; }
+      .filter-footer .active { flex:1 1 auto; min-width:0; margin:0; padding:0; background:transparent; text-align:right; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+      .filter-footer .resize-reset { position:absolute; right:19px; bottom:4px; width:21px; height:21px; font-size:.82rem; }
       .resize-reset {
         width: 25px;
         height: 25px;
@@ -676,34 +677,22 @@
         <div class="control filter-resize" id="genrePanel">
           <div class="genre-actions">
             <label style="margin: 0">Genres</label>
-            <div class="genre-header-actions">
-              <button class="resize-reset" id="resetGenreSize" type="button" aria-label="Reset genre panel size" title="Reset size">↺</button>
-              <button class="availability-toggle" id="showAllGenres" type="button" aria-pressed="false" aria-label="Show all genres">
-                <span class="toggle-knob" aria-hidden="true"></span><span class="toggle-label">Show all</span>
-              </button>
-              <button class="bulk-toggle" id="toggleGenres" type="button">Deselect all</button>
-            </div>
+            <div class="genre-header-actions"><button class="bulk-toggle" id="toggleGenres" type="button">Deselect all</button></div>
           </div>
           <div
             class="genre-list"
             id="genreList"
             aria-label="Filter events by genre"
           ></div>
-          <div class="active" id="genreText">All genres selected</div>
+          <div class="filter-footer"><button class="availability-toggle" id="showAllGenres" type="button" aria-pressed="false" aria-label="Show all genres"><span class="toggle-knob" aria-hidden="true"></span><span class="toggle-label">Show all</span></button><div class="active" id="genreText">All genres selected</div><button class="resize-reset" id="resetGenreSize" type="button" aria-label="Reset genre and venue panel sizes" title="Reset panel sizes">↺</button></div>
         </div>
         <div class="control filter-resize" id="venuePanel">
           <div class="genre-actions">
             <label style="margin: 0">Venues</label>
-            <div class="genre-header-actions">
-              <button class="resize-reset" id="resetVenueSize" type="button" aria-label="Reset venue panel size" title="Reset size">↺</button>
-              <button class="availability-toggle" id="showAllVenues" type="button" aria-pressed="false" aria-label="Show all venues">
-                <span class="toggle-knob" aria-hidden="true"></span><span class="toggle-label">Show all</span>
-              </button>
-              <button class="bulk-toggle" id="toggleVenues" type="button">Deselect all</button>
-            </div>
+            <div class="genre-header-actions"><button class="bulk-toggle" id="toggleVenues" type="button">Deselect all</button></div>
           </div>
           <div class="genre-list" id="venueList" aria-label="Filter events by venue"></div>
-          <div class="active" id="venueText">All venues selected</div>
+          <div class="filter-footer"><button class="availability-toggle" id="showAllVenues" type="button" aria-pressed="false" aria-label="Show all venues"><span class="toggle-knob" aria-hidden="true"></span><span class="toggle-label">Show all</span></button><div class="active" id="venueText">All venues selected</div><button class="resize-reset" id="resetVenueSize" type="button" aria-label="Reset genre and venue panel sizes" title="Reset panel sizes">↺</button></div>
         </div>
       </div>
       <section class="price-filter" aria-label="Ticket price filter">
