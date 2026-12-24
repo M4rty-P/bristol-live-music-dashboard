@@ -362,10 +362,9 @@
         padding: 6px 7px;
       }
       .filter-footer { position:relative; display:flex; flex:0 0 auto; align-items:center; gap:8px; min-height:34px; padding:3px 30px 3px 8px; background:#fff; border-top:1px solid #e1e6ee; }
-      .filter-footer .availability-toggle { width:108px; min-width:108px; min-height:25px; padding:2px 6px 2px 3px; font-size:.66rem; }
-      .filter-footer .availability-toggle[aria-pressed="true"] { width:108px; min-width:108px; padding:2px 3px; }
-      .filter-footer .availability-toggle .toggle-knob { flex-basis:17px; width:17px; height:17px; }
-      .filter-footer .availability-toggle[aria-pressed="true"] .toggle-knob { flex-basis:17px; margin-left:auto; }
+      .filter-footer .availability-toggle { width:128px; min-width:128px; min-height:25px; padding:0; font-size:.66rem; }
+      .filter-footer .availability-toggle .toggle-knob { width:17px; height:17px; left:4px; }
+      .filter-footer .availability-toggle[aria-pressed="true"] .toggle-knob { left:auto; right:4px; }
       .filter-footer .active { flex:1 1 auto; min-width:0; margin:0; padding:0; background:transparent; text-align:right; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
       .filter-footer .resize-reset { position:absolute; right:19px; bottom:4px; width:21px; height:21px; font-size:.82rem; }
       .resize-reset {
@@ -459,14 +458,12 @@
         flex: 0 0 auto;
       }
       .availability-toggle {
-        display: inline-flex;
-        align-items: center;
-        justify-content: flex-start;
-        gap: 6px;
-        width: 108px;
-        min-width: 108px;
+        position: relative;
+        display: inline-block;
+        width: 128px;
+        min-width: 128px;
         min-height: 27px;
-        padding: 3px 8px 3px 4px;
+        padding: 0;
         border: 1px solid #7f91aa;
         border-radius: 999px;
         background: #e8edf4;
@@ -478,25 +475,35 @@
         cursor: pointer;
       }
       .availability-toggle[aria-pressed="true"] {
-        justify-content: flex-end;
-        width: 108px;
-        min-width: 108px;
-        padding: 3px 4px;
         border-color: #20a85a;
         background: #20b968;
       }
       .toggle-knob {
+        position: absolute;
+        top: 50%;
+        left: 4px;
         display: block;
-        flex: 0 0 19px;
         width: 19px;
         height: 19px;
         border-radius: 50%;
         background: white;
         box-shadow: 0 1px 3px #17203335;
+        transform: translateY(-50%);
+        transition: left .16s ease;
       }
       .availability-toggle[aria-pressed="true"] .toggle-knob {
-        flex-basis: 19px;
-        margin-left: auto;
+        left: auto;
+        right: 4px;
+      }
+      .toggle-label {
+        position: absolute;
+        top: 50%;
+        left: 25px;
+        right: 25px;
+        overflow: hidden;
+        text-align: center;
+        text-overflow: clip;
+        transform: translateY(-50%);
       }
       .bulk-toggle {
         min-width: 0;
