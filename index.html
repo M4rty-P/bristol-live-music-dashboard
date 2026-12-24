@@ -1981,8 +1981,6 @@
           (includeUnpriced.checked
             ? ' · unpriced events included'
             : ' · unpriced events hidden');
-        $('genreTotal').textContent = `(${[...genreCounts.values()].filter(count => count > 0).length} of ${genres.length})`;
-        $('venueTotal').textContent = `(${[...venueCounts.values()].filter(count => count > 0).length} of ${venues.length})`;
         $('toggleGenres').textContent =
           I.length === genres.length ? 'Deselect all' : 'Select all';
         $('toggleVenues').textContent =
@@ -2005,6 +2003,15 @@
           const venue = canonicalVenue(event.venue);
           venueCounts.set(venue, (venueCounts.get(venue) || 0) + 1);
         }
+        const facetFiltered = !!q || lo > rangeMin || hi < rangeMax || !includeUnpriced.checked;
+        const availableGenres = [...genreCounts.values()].filter(count => count > 0).length;
+        const availableVenues = [...venueCounts.values()].filter(count => count > 0).length;
+        $('genreTotal').textContent = facetFiltered
+          ? `(${availableGenres} of ${genres.length})`
+          : `(${genres.length})`;
+        $('venueTotal').textContent = facetFiltered
+          ? `(${availableVenues} of ${venues.length})`
+          : `(${venues.length})`;
         for (const box of genreList.querySelectorAll('input')) {
           const count = genreCounts.get(box.value) || 0;
           const label = box.closest('.genre-option');
