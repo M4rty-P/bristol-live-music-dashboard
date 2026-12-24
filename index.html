@@ -364,7 +364,7 @@
       .filter-footer { position:relative; display:flex; flex:0 0 auto; align-items:center; gap:8px; min-height:34px; padding:3px 30px 3px 8px; background:#fff; border-top:1px solid #e1e6ee; }
       .filter-footer .availability-toggle { width:128px; min-width:128px; min-height:25px; padding:0; font-size:.66rem; }
       .filter-footer .availability-toggle .toggle-knob { width:17px; height:17px; left:4px; }
-      .filter-footer .availability-toggle[aria-pressed="true"] .toggle-knob { left:4px; right:auto; transform:translateY(calc(-50% + 1px)) scale(.94); }
+      .filter-footer .availability-toggle[aria-pressed="true"] .toggle-knob { left:4px; right:auto; transform:translateY(-50%); }
       .filter-footer .active { flex:1 1 auto; min-width:0; margin:0; padding:0; background:transparent; text-align:right; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
       .filter-footer .resize-reset { position:absolute; right:19px; bottom:4px; width:21px; height:21px; font-size:.82rem; }
       .resize-reset {
@@ -468,7 +468,6 @@
         border-radius: 999px;
         background: #e8edf4;
         color: #34445b;
-        box-shadow: 0 2px 0 #c8d0dc;
         font: inherit;
         font-size: .68rem;
         font-weight: 650;
@@ -479,7 +478,6 @@
       .availability-toggle[aria-pressed="true"] {
         border-color: #15964d;
         background: #20b968;
-        box-shadow: inset 0 2px 4px #08763b55, inset 0 0 0 1px #08763b22;
       }
       .toggle-knob {
         position: absolute;
@@ -490,15 +488,12 @@
         height: 19px;
         border-radius: 50%;
         background: white;
-        box-shadow: 0 1px 3px #17203335;
         transform: translateY(-50%);
-        transition: transform .14s ease, box-shadow .14s ease;
       }
       .availability-toggle[aria-pressed="true"] .toggle-knob {
         left: 4px;
         right: auto;
-        transform: translateY(calc(-50% + 1px)) scale(.94);
-        box-shadow: inset 0 1px 2px #17203320, 0 0 0 1px #08763b25;
+        transform: translateY(-50%);
       }
       .toggle-label {
         position: absolute;
