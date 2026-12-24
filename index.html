@@ -331,6 +331,13 @@
         margin: 0;
         white-space: nowrap;
       }
+      .facet-total {
+        margin-left: 3px;
+        color: #d7e4f5;
+        font-size: .82em;
+        font-weight: 550;
+        white-space: nowrap;
+      }
       .filter-resize .genre-list {
         flex: 1 1 auto;
         width: 100%;
@@ -717,7 +724,7 @@
 </div>
         <div class="control filter-resize" id="genrePanel">
           <div class="genre-actions">
-            <label style="margin: 0">Genres</label>
+            <label style="margin: 0">Genres <span class="facet-total" id="genreTotal">(0 of 0)</span></label>
             <div class="genre-header-actions"><button class="bulk-toggle" id="toggleGenres" type="button">Deselect all</button></div>
           </div>
           <div
@@ -725,15 +732,15 @@
             id="genreList"
             aria-label="Filter events by genre"
           ></div>
-          <div class="filter-footer"><button class="availability-toggle" id="showAllGenres" type="button" aria-pressed="false" aria-label="Show all genres"><span class="toggle-knob" aria-hidden="true"></span><span class="toggle-label">Show all</span></button><div class="active" id="genreText">All genres selected</div><button class="resize-reset" id="resetGenreSize" type="button" aria-label="Reset genre and venue panel sizes" title="Reset panel sizes">↺</button></div>
+          <div class="filter-footer"><button class="availability-toggle" id="showAllGenres" type="button" aria-pressed="false" aria-label="Show all genres"><span class="toggle-knob" aria-hidden="true"></span><span class="toggle-label">Show all</span></button><button class="resize-reset" id="resetGenreSize" type="button" aria-label="Reset genre and venue panel sizes" title="Reset panel sizes">↺</button></div>
         </div>
         <div class="control filter-resize" id="venuePanel">
           <div class="genre-actions">
-            <label style="margin: 0">Venues</label>
+            <label style="margin: 0">Venues <span class="facet-total" id="venueTotal">(0 of 0)</span></label>
             <div class="genre-header-actions"><button class="bulk-toggle" id="toggleVenues" type="button">Deselect all</button></div>
           </div>
           <div class="genre-list" id="venueList" aria-label="Filter events by venue"></div>
-          <div class="filter-footer"><button class="availability-toggle" id="showAllVenues" type="button" aria-pressed="false" aria-label="Show all venues"><span class="toggle-knob" aria-hidden="true"></span><span class="toggle-label">Show all</span></button><div class="active" id="venueText">All venues selected</div><button class="resize-reset" id="resetVenueSize" type="button" aria-label="Reset genre and venue panel sizes" title="Reset panel sizes">↺</button></div>
+          <div class="filter-footer"><button class="availability-toggle" id="showAllVenues" type="button" aria-pressed="false" aria-label="Show all venues"><span class="toggle-knob" aria-hidden="true"></span><span class="toggle-label">Show all</span></button><button class="resize-reset" id="resetVenueSize" type="button" aria-label="Reset genre and venue panel sizes" title="Reset panel sizes">↺</button></div>
         </div>
       </div>
       <section class="price-filter" aria-label="Ticket price filter">
@@ -1948,20 +1955,10 @@
           (includeUnpriced.checked
             ? ' · unpriced events included'
             : ' · unpriced events hidden');
-        $('genreText').textContent =
-          I.length === genres.length
-            ? `All ${genres.length} genres selected`
-            : I.length
-              ? `${I.length} of ${genres.length} genres selected`
-              : 'No genres selected — showing all events';
+        $('genreTotal').textContent = `(${[...genreCounts.values()].filter(count => count > 0).length} of ${genres.length})`;
+        $('venueTotal').textContent = `(${[...venueCounts.values()].filter(count => count > 0).length} of ${venues.length})`;
         $('toggleGenres').textContent =
           I.length === genres.length ? 'Deselect all' : 'Select all';
-        $('venueText').textContent =
-          V.length === venues.length
-            ? `All ${venues.length} venues selected`
-            : V.length
-              ? `${V.length} of ${venues.length} venues selected`
-              : 'No venues selected — showing all events';
         $('toggleVenues').textContent =
           V.length === venues.length ? 'Deselect all' : 'Select all';
         // Facet availability follows the active price and search filters, but deliberately
