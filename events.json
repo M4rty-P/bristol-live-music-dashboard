@@ -1,45 +1,13 @@
 {
   "events": [
     {
-      "name": "Punk Rock Stars in Their Eyes",
-      "genres": [
-        "Punk"
-      ],
-      "date": "2026-12-23",
-      "venue": "Exchange",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-23-dec-punk-rock-stars-in-their-eyes-161733",
-      "status": "",
-      "eventPages": [
-        {
-          "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-23-dec-punk-rock-stars-in-their-eyes-161733",
-          "type": "listing"
-        }
-      ],
-      "artists": [
-        "Punk Rock Stars in Their Eyes"
-      ],
-      "sourceGenres": [
-        "Punk"
-      ],
-      "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false,
-      "eventDescription": "Buy Punk Rock Stars in Their Eyes tickets directly from their Bristol gig promoter for £10+80p. Passes valid Wednesday 23rd December at Exchange in Bristol. DEADPUNK PROMOTIONS PRESENTS: PUNK ROCK STARS IN THEIR EYES! If you Best night of the year \"No self-respecting punk can celebrate Brismas without this sacred tradition: a DIY tribute night where local bands sweep through the glittering Exchange doors, moonlighting as their fave musical megastars with a cover set of stone-cold bangers in tow. Past editions have seen everything from Foo Fighters, Ween and the Cure to ABBA and a full sequin-studded troupe of Elton Johns… 24 years strong, it’s just gotta be done!\" Join the Headfirst mailing list for our unbiased recommendations. A gig held at Exchange on Tomorrow . The event starts at 18:15 . DEADPUNK PROMOTIONS PRESENTS: PUNK ROCK STARS IN THEIR EYES! If you've not heard of it before, it is exactly as the name suggests. Questionable bands doing questionable sets of songs from bands/artists they aspire to be...or they find fun. PLUS PUNK ROCK KARAOKE IN THE BASEMENT UNTIL LATE 6pm doors £10 Adv Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email [email protected]",
-      "eventDescriptionFetched": true,
-      "eventDescriptionVersion": 4,
-      "eventDescriptionAttempts": 6,
-      "genreSourceType": "legacy",
-      "pageDiscoveryCheckedAt": "2026-12-23T17:08:45.539105+00:00"
-    },
-    {
       "name": "Winter Whine 9: Handstand Papi B2B Yusuf Suave",
       "genres": [
         "Techno"
       ],
       "date": "2026-12-27",
       "venue": "Strange Brew",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sun-27-dec-winter-whine-9-handstand-papi-b2b-yusuf-suave-165968",
       "status": "",
       "eventPages": [
@@ -174,7 +142,7 @@
       ],
       "date": "2026-12-31",
       "venue": "Strange Brew",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/thu-31-dec-new-years-eve-26-27-paradisco-djs-special-guests-167191",
       "status": "",
       "eventPages": [
@@ -313,7 +281,7 @@
       ],
       "date": "2027-01-01",
       "venue": "Strange Brew",
-      "tickets": "£10.60 (incl. £0.80 booking fee)",
+      "tickets": "£11.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-1-jan-strange-brew-x-new-years-day-168950",
       "status": "",
       "eventPages": [
@@ -375,7 +343,7 @@
       ],
       "date": "2027-01-02",
       "venue": "The Jam Jar",
-      "tickets": "£6.00 (incl. £0.50 booking fee)",
+      "tickets": "£6.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-2-jan-la-bomba-s-alternative-nye-167998",
       "status": "",
       "eventPages": [
@@ -601,7 +569,7 @@
       ],
       "date": "2027-01-06",
       "venue": "Exchange",
-      "tickets": "£9.30 (incl. £0.65 booking fee)",
+      "tickets": "£9.95 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-6-jan-black-math-168050",
       "status": "",
       "eventPages": [
@@ -699,7 +667,7 @@
       ],
       "date": "2027-01-06",
       "venue": "The Louisiana",
-      "tickets": "£6.00 (incl. £0.50 booking fee)",
+      "tickets": "£6.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/wed-6-jan-traitors-blue-touch-paper-alpine-166803",
       "status": "",
       "eventPages": [
@@ -733,7 +701,7 @@
       ],
       "date": "2027-01-07",
       "venue": "Exchange",
-      "tickets": "£7.10 (incl. £0.55 booking fee)",
+      "tickets": "£7.65 (incl. £0.55 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-7-jan-rebecca-spooner-166871",
       "status": "",
       "eventPages": [
@@ -838,7 +806,7 @@
       ],
       "date": "2027-01-07",
       "venue": "The Louisiana",
-      "tickets": "£6.55 (incl. £0.55 booking fee)",
+      "tickets": "£7.10 (incl. £0.55 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/thu-7-jan-gnatcatcher-defender-candar--165841",
       "status": "",
       "eventPages": [
@@ -872,7 +840,7 @@
       ],
       "date": "2027-01-08",
       "venue": "Exchange",
-      "tickets": "£8.80 (incl. £0.65 booking fee)",
+      "tickets": "£9.45 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-8-jan-ciars-165801",
       "status": "",
       "eventPages": [
@@ -904,7 +872,7 @@
       ],
       "date": "2027-01-08",
       "venue": "Exchange",
-      "tickets": "£9.30 (incl. £0.65 booking fee)",
+      "tickets": "£9.95 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-8-jan-the-problem-souls-164702",
       "status": "",
       "eventPages": [
@@ -967,7 +935,7 @@
       ],
       "date": "2027-01-08",
       "venue": "The Jam Jar",
-      "tickets": "£8.20 (incl. £0.60 booking fee)",
+      "tickets": "£8.80 (incl. £0.60 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-8-jan-dogwater-169619",
       "status": "",
       "eventPages": [
@@ -997,7 +965,7 @@
       ],
       "date": "2027-01-09",
       "venue": "Exchange",
-      "tickets": "£7.10 (incl. £0.55 booking fee)",
+      "tickets": "£7.65 (incl. £0.55 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-9-jan-flo-breeze-168411",
       "status": "",
       "eventPages": [
@@ -1061,7 +1029,7 @@
       ],
       "date": "2027-01-09",
       "venue": "The Louisiana",
-      "tickets": "£8.80 (incl. £0.65 booking fee)",
+      "tickets": "£9.45 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sat-9-jan-cellar-door-cool-hair-cuts-for-boys-168221",
       "status": "",
       "eventPages": [
@@ -1129,7 +1097,7 @@
       ],
       "date": "2027-01-10",
       "venue": "Exchange",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-10-jan-james-walsh-168044",
       "status": "",
       "eventPages": [
@@ -1161,7 +1129,7 @@
       ],
       "date": "2027-01-10",
       "venue": "Exchange",
-      "tickets": "£8.80 (incl. £0.65 booking fee)",
+      "tickets": "£9.45 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-10-jan-visions-of-disfigurement-162993",
       "status": "",
       "eventPages": [
@@ -1226,7 +1194,7 @@
       ],
       "date": "2027-01-11",
       "venue": "Exchange",
-      "tickets": "£3.80 (incl. £0.40 booking fee)",
+      "tickets": "£4.20 (incl. £0.40 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-11-jan-punks-for-malawi-168953",
       "status": "",
       "eventPages": [
@@ -1248,7 +1216,8 @@
       "eventDescription": "Buy Punks for Malawi tickets directly from their Bristol gig promoter for £3+40p. Passes valid Monday 11th January at Exchange in Bristol. We’re throwing the first charity gig of 2027 at the EXCHANGE BASEMENT!!!! Come see your fill of bands from south west emo to Somerset punk with an eclectic mix of DJs on both vinyl and digital in support of @temwauk!! Tickets on headfirst now!!! Bands and DJs supporting northern Malawi A gig held at Exchange on Monday 11th January . The event starts at 19:15 .",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
-      "genreSourceType": "legacy"
+      "genreSourceType": "legacy",
+      "pageDiscoveryCheckedAt": "2026-12-24T10:49:31.121119+00:00"
     },
     {
       "name": "The Cwtch",
@@ -1257,7 +1226,7 @@
       ],
       "date": "2027-01-11",
       "venue": "Exchange",
-      "tickets": "£2.80 (incl. £0.40 booking fee)",
+      "tickets": "£3.20 (incl. £0.40 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-11-jan-the-cwtch-167564",
       "status": "",
       "eventPages": [
@@ -1277,7 +1246,8 @@
       "eventDescription": "Buy The Cwtch tickets directly from their Bristol gig promoter for £2+40p. Passes valid Monday 11th January at Exchange in Bristol. The Cwtch Special guests The Vive &amp; Welterweight £2/£5/£10 Adv 7pm doors Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email access@exchangebristol.com A gig held at Exchange on Monday 11th January . The event starts at 19:15 . The Cwtch Special guests The Vive & Welterweight £2/£5/£10 Adv 7pm doors Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email [email protected]",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
-      "genreSourceType": "legacy"
+      "genreSourceType": "legacy",
+      "pageDiscoveryCheckedAt": "2026-12-24T10:49:31.121119+00:00"
     },
     {
       "name": "Shanty-Oke",
@@ -1308,7 +1278,8 @@
       "eventDescription": "Event information for the Shanty-Oke gig at The Canteen on Monday 11th January. Includes set times, videos of the bands & musicians, flyers and ticket prices. Free entry! Think you know shanties? OK - well meet Shanty-Oke! Bringing Bristol’s shanty tradition into a 21st Century night out with boat-based floor fillers and a wildly unnecessary karaoke format. Benjo Banjo and his glamorous assistant Sean ‘Stablehands’ Dominic have been making loud noises for years. Now they want to share their knowledge of singing shanties, and having fun, with ne… A gig held at The Canteen on Monday 11th January . The event starts at 21:00 . Free entry! Think you know shanties? OK - well meet Shanty-Oke! Bringing Bristol’s shanty tradition into a 21st Century night out with boat-based floor fillers and a wildly unnecessary karaoke format. Benjo Banjo and his glamorous assistant Sean ‘Stablehands’ Dominic have been making loud noises for years. Now they want to share their knowledge of singing shanties, and having fun, with new audiences. With both a passion for shanty traditions and a background in creating ridiculous interactive theatre, they want to help people experience both, all at once, at the same time. How traditional/ridiculous will it be? You’ll have to come along and find out…",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
-      "genreSourceType": "legacy"
+      "genreSourceType": "legacy",
+      "pageDiscoveryCheckedAt": "2026-12-24T10:49:31.121119+00:00"
     },
     {
       "name": "Foli - Bristol Djembe Players",
@@ -1317,7 +1288,7 @@
       ],
       "date": "2027-01-11",
       "venue": "The Jam Jar",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/mon-11-jan-foli-bristol-djembe-players-165571",
       "status": "",
       "eventPages": [
@@ -1343,7 +1314,8 @@
       "eventDescriptionAttempts": 5,
       "eventDescriptionFetched": false,
       "eventDescriptionVersion": 5,
-      "genreSourceType": "legacy"
+      "genreSourceType": "legacy",
+      "pageDiscoveryCheckedAt": "2026-12-24T10:49:31.121119+00:00"
     },
     {
       "name": "5AM FIRE ALARM",
@@ -1352,7 +1324,7 @@
       ],
       "date": "2027-01-11",
       "venue": "The Louisiana",
-      "tickets": "£6.00 (incl. £0.50 booking fee)",
+      "tickets": "£6.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/mon-11-jan-5am-fire-alarm-169559",
       "status": "",
       "eventPages": [
@@ -1374,7 +1346,8 @@
       "eventDescription": "Buy 5AM FIRE ALARM tickets directly from their Bristol gig promoter for £5+50p. Passes valid Monday 11th January at The Louisiana in Bristol. 5AM Fire Alarm live at The Louisiana, Bristol. Monday, 11th January 2027. With support from Calder Baxter + Layla Luv 5AM Fire Alarm*, from Bristol, blend their eclectic rock influences to create their own sound, combining complex rhythms with emotive melodies.* Playing high energy alt rock music since 2022. @5amfirealarm Calder Baxter is a bright and fresh blend of indiepop and alt-rock music… 5AM Fire Alarm + Calder Baxter + Layla Luv live at The Louisiana. A gig held at The Louisiana on Monday 11th January . The event starts at 20:15 . 5AM Fire Alarm live at The Louisiana, Bristol. Monday, 11th January 2027. With support from Calder Baxter + Layla Luv 5AM Fire Alarm *, from Bristol, blend their eclectic rock influences to create their own sound, combining complex rhythms with emotive melodies.* Playing high energy alt rock music since 2022. @5amfirealarm Calder Baxter is a bright and fresh blend of indiepop and alt-rock music, sonically rooted from Sam Fender, Elbow and Jeff Buckley. He seeks genuine connection and longs to truly be heard by telling authentic human stories, inspired by experiences both personally lived and told from real people to convey his perception of love, loss, helplessness, empathy and truth. With All The Love. @_calder_baxter_",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
-      "genreSourceType": "legacy"
+      "genreSourceType": "legacy",
+      "pageDiscoveryCheckedAt": "2026-12-24T10:49:31.121119+00:00"
     },
     {
       "name": "JGrrey",
@@ -1403,7 +1376,8 @@
       "eventDescription": "Buy JGrrey tickets directly from their Bristol gig promoter for £16+£1.25. Passes valid Tuesday 12th January at Exchange in Bristol. JGrrey Special guests TBA £16 Adv 7pm doors ‘you, me &amp; jen Special guests TBA A gig held at Exchange on Tuesday 12th January . The event starts at 19:15 . JGrrey Special guests TBA £16 Adv 7pm doors ‘you, me & jen' was born at a time in my life when it has felt like I’ve gone through a personal metamorphosis. Since If Not Now, my partner and I have bought a house together by the coast and the distance I’ve got from my old life in the city is a bit like the distance I’ve got from previous versions of Jen. Both served me as they needed to at the time, but the perspective I’ve got has allowed me to peel back layers that form my identity and honestly dissect some of the questions that I still carry. It’s important that my listeners know that silliness is part of survival, finding humor in the dark times is powerful and you don’t need to necessarily get lost under the weight of strong feelings. I want people to be able find themselves in the lyrics and understand that if they can find themselves in songs that I wrote then there will be so many people that they can find themselves in and we're actually all look closer than we think. That’s why the grey areas are so important. Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact [email protected]",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
-      "genreSourceType": "legacy"
+      "genreSourceType": "legacy",
+      "pageDiscoveryCheckedAt": "2026-12-24T10:49:31.121119+00:00"
     },
     {
       "name": "The Canteen Jazz Session",
@@ -1434,7 +1408,8 @@
       "eventDescription": "Event information for the Canteen Jazz Session gig at The Canteen on Tuesday 12th January. Includes set times, videos of the bands & musicians, flyers and ticket prices. Free entry! Dust off your horns and tune up—the Canteen Jazz Jam is back. Join us every 2nd Tuesday of the month for a night of lively jazz. Starting with a warm-up 40min set from the house band at 8:30 PM led by saxophone hero Craig Crofton and his trio, then open the stage to all guest players. Beginners, pros, and everyone in between are welcome to sit in. Bring your instrument, buy a drin… Legendary jazz jam session! A gig held at The Canteen on Tuesday 12th January . The event starts at 21:00 . Free entry! Dust off your horns and tune up—the Canteen Jazz Jam is back. Join us every 2nd Tuesday of the month for a night of lively jazz. Starting with a warm-up 40min set from the house band at 8:30 PM led by saxophone hero Craig Crofton and his trio, then open the stage to all guest players. Beginners, pros, and everyone in between are welcome to sit in. Bring your instrument, buy a drink, and let’s make some music. And, in collaboration with Bristol Beer Factory, our Tuesday jam nights come with £5 pints of Gravity Pilsners. Rock on stage, shake your hips and clink your glasses of cheap, cheap beer.",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
-      "genreSourceType": "legacy"
+      "genreSourceType": "legacy",
+      "pageDiscoveryCheckedAt": "2026-12-24T10:49:31.121119+00:00"
     },
     {
       "name": "BLUE TOUCH PAPER HEADLINE",
@@ -1443,7 +1418,7 @@
       ],
       "date": "2027-01-13",
       "venue": "Exchange",
-      "tickets": "£6.00 (incl. £0.50 booking fee)",
+      "tickets": "£6.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-13-jan-blue-touch-paper-headline-165354",
       "status": "",
       "eventPages": [
@@ -1465,7 +1440,8 @@
       "eventDescription": "Buy BLUE TOUCH PAPER HEADLINE tickets directly from their Bristol gig promoter for £5+50p. Passes valid Wednesday 13th January at Exchange in Bristol. -------------------------------------------------------------------------------- BLUE TOUCH PAPER Headline Presented by Sneaki Promotions Supports CHEAP SUITS VENUS ---------------------------------------------------------------------------------------------------------------------------------------------------------------- BLUE TOUCH PAPER A DISTINCTIVE ALTERNATIVE ROCK BAND FORME… Blue Touch Paper are a A DISTINCTIVE ALTERNATIVE ROCK BAND FORMED IN CORNWALL A gig held at Exchange on Wednesday 13th January . The event starts at 20:00 . -------------------------------------------------------------------------------- BLUE TOUCH PAPER Headline Presented by Sneaki Promotions Supports CHEAP SUITS VENUS ---------------------------------------------------------------------------------------------------------------------------------------------------------------- BLUE TOUCH PAPER A DISTINCTIVE ALTERNATIVE ROCK BAND FORMED IN CORNWALL, NOW BASED IN BRISTOL. WITH SOUNDS THAT EXPLORE DARK AND EERIE TONES WITH DEEP INSTRUMENTATION, MIXED WITH MEANINGFUL LYRICISM AND MELODIES. ENERGETIC AND MEMORABLE LIVE PERFORMERS WITH YEARS OF VARYING EXPERIENCE. Cheap Suits are that no- nonsense, beer-spilled, sweat drenched kind of indie band that still believe in big riffs and bigger choruses.\"poster\" is pure energy, hooky, heartfelt, and built for shouting back at the band in a packed venue. Please note the basement is not wheelchair accessible and is accessed by a narrow enclosed staircase. For more accessibility info, please email [email protected]",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
-      "genreSourceType": "legacy"
+      "genreSourceType": "legacy",
+      "pageDiscoveryCheckedAt": "2026-12-24T10:49:31.121119+00:00"
     },
     {
       "name": "Racehorse",
@@ -1474,7 +1450,7 @@
       ],
       "date": "2027-01-13",
       "venue": "Exchange",
-      "tickets": "£6.00 (incl. £0.50 booking fee)",
+      "tickets": "£6.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-13-jan-racehorse-168341",
       "status": "",
       "eventPages": [
@@ -1496,7 +1472,8 @@
       "eventDescription": "Buy Racehorse tickets directly from their Bristol gig promoter for £5+50p. Passes valid Wednesday 13th January at Exchange in Bristol. Racehorse With support from Kinellmun and Headplant 7pm doors £5 Adv / NOTAFLOF Racehorse Racehorse are a three piece UK punk rock band, heavily indebted to the cream of the early 90s to late 00s post-hardcore and melodic punk groups such as Leatherface, Dag Nasty, Jawbreaker and Alkaline Trio. Active since 2014, the band have played alongside acts as powerful and diverse as HAWXX, Wych Elm, LA… With support from Kinellmun and Headplant A gig held at Exchange on Wednesday 13th January . The event starts at 19:15 . Racehorse With support from Kinellmun and Headplant 7pm doors £5 Adv / NOTAFLOF Racehorse Racehorse are a three piece UK punk rock band, heavily indebted to the cream of the early 90s to late 00s post-hardcore and melodic punk groups such as Leatherface, Dag Nasty, Jawbreaker and Alkaline Trio. Active since 2014, the band have played alongside acts as powerful and diverse as HAWXX, Wych Elm, LAKES, Tape It Shut, Ritual Error, If It Kills You, and Back Teeth, Question the Mark, and Atotaso, to name but a few. Their most recent album, Good Intentions, released in 2025 and showed a continuing maturation of their rollicking but tender sound, incorporating pop sensibilities and hooks alongside a more rough hewn punk rock aggression. Kinellmun Kinellmun are a group of long-term friends from the Rhondda who play punk rock with heart. Their songs tell stories of growing up in a working class background and trying to navigate the modern world, with some unique Valleys humour thrown in for good measure! Expect lots of energy, strong melodies, and to go home with the choruses stuck in your heads! Headplant Head Plant are a pulverising mash up of punk rock, hardcore and metal. With thoughtful lyrics, melodic guitars and driving rhythms, the Head Plant story is one of the human condition, its a philisophical jouney to answering the vital question, 'what the fuck is it all about?'. Or maybe it's just about falling flat on your head! Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact [email protected]",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
-      "genreSourceType": "legacy"
+      "genreSourceType": "legacy",
+      "pageDiscoveryCheckedAt": "2026-12-24T10:49:31.121119+00:00"
     },
     {
       "name": "Barrel House Vipers",
@@ -1527,7 +1504,8 @@
       "eventDescription": "Event information for the Barrel House Vipers gig at The Canteen on Wednesday 13th January. Includes set times, videos of the bands & musicians, flyers and ticket prices. Free entry! The Barrel House Vipers, comprised of some of the best players on the UK Jazz and Swing scene. They have toured Europe, America and extensively across the UK specialising in early jazz and blues from the 1920’s to the 1940’s. The band have a unique offering of rich vocal harmony, original arrangements and repertoire drawing from: Ella Fitzgerald, Billie Holiday, Louis Armstrong a… A gig held at The Canteen on Wednesday 13th January . The event starts at 21:00 . Free entry! The Barrel House Vipers, comprised of some of the best players on the UK Jazz and Swing scene. They have toured Europe, America and extensively across the UK specialising in early jazz and blues from the 1920’s to the 1940’s. The band have a unique offering of rich vocal harmony, original arrangements and repertoire drawing from: Ella Fitzgerald, Billie Holiday, Louis Armstrong as well as lesser known hidden gems. Playing a range of music, but specialising in 1920’s/30’s Jazz, providing that unique and popular vintage sound, designed to add style and sophistication to any occasion; they adapt their set to provide clients with exactly the music and atmosphere they need.",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
-      "genreSourceType": "legacy"
+      "genreSourceType": "legacy",
+      "pageDiscoveryCheckedAt": "2026-12-24T10:49:31.121119+00:00"
     },
     {
       "name": "SOFT BUTCH",
@@ -1558,7 +1536,8 @@
       "eventDescription": "Buy SOFT BUTCH tickets directly from their Bristol clubnight promoter for £12.50+£1. Passes valid Wednesday 13th January at The Jam Jar in Bristol. Soft Butch is a somatics-infused night celebrating all butchness, for Women, Non Binary and Trans people to dance freely together. ✸ NO drinks + NO phones on stage. Invitation to extend this to the dance floor. Find out more about this in our FAQs: https://tinyurl.com/3vv6trxf ✸ TIMINGS 7:30PM: Doors open. 7:30-8:30PM: Catch up with your mates and/or make new ones before lights go dim. 8:… Repeat sell-out night celebrating all butchness, for women, Non Binary and Trans people to dance freely together. \"Sell out warning! First Soft Butch of the year ft. linguistic gymnastics from Habibi and Manganaro tumbling across interconnected terrains of politics, race, culture and queer community + another deep sesh of dancefloor somatics with LEXX’s sizzling global pop heaters.\" Join the Headfirst mailing list for our unbiased recommendations. A clubnight held at The Jam Jar on Wednesday 13th January . The event starts at 19:30 . Soft Butch is a somatics-infused night celebrating all butchness, for Women, Non Binary and Trans people to dance freely together. ✸ NO drinks + NO phones on stage. Invitation to extend this to the dance floor. Find out more about this in our FAQs: https://tinyurl.com/3vv6trxf ✸ TIMINGS 7:30PM: Doors open. 7:30-8:30PM: Catch up with your mates and/or make new ones before lights go dim. 8:30-8:45PM: Dance floor meditation + somatic warm up (optional). 8:45-9:00PM: Poetry by Habibi and Manganaro. 9:00-11:30PM: LEXX on the decks. ABOUT HABIBI (he/him) Habibi is exactly the kind of indigenous, trans, Muslim, dancing storyteller that you never thought you'd meet. Words and movement are his personal prayers of guidance, through this complex life. Expect sharings of gender exploration, cultural expectations, love, pleasure and the beautiful chaos of queer community. ABOUT MANGANARO (they/them) Manganaro is a poet, performer, and event organiser. They’ve headlined events across the UK and their writing explores themes of identity, bilingual experience, everyday nuances, drawing on the personal side of political. One of many achievements, Manganaro was a 2025 Queer Bath award recipient, the 2024 DIVA Magazine Lesbian Visibility Week poetry competition winner. Manganaro is passionate about uplifting the local grassroots creative community, evident in their involvement with events across Bath, Bristol, and beyond. ABOUT LEXX (they/them) LEXX whips the finest cross-genre music into sets that sweat and reset. Their dance floor is a sxy somatics-infused space where gender gets bent and all beings are held in love. A space where you can dance freely to meet your struggle and release it all. LEXX is also the creator and DJ daddy of Soft Butch, a somatics-infused night celebrating butchness, for all women, NB and Trans people to dance freely together. The event is a repeat sell-out, gathering crowds of over 500 people on the regs. They're also the co-creator of KINDOM, the UK's first FLINTA festival to resource our bodies and our political movements and get the f!ck down. You can find LEXX on the decks in the UK and beyond, in clubs, cafés and bars, at festivals, and in sober dance spaces. Expect the finest house of all flavours, afrobeat and amapiano, reggaeton and latinx tracks, drum n bass, and much more. https://www.instagram.com/a_lexx_a_ ・ https://soundcloud.com/alexaledecky CODE OF CONDUCT & ACCESS By attending an event, you agree to be aware of and respect the code of conduct outlined here: document /d/1jCg5VfTpj1QVp8PxlDcCRBYJzlF9c8wiFAb-BIiSsp4/edit?usp=sharing\">https://docs.google.com/document/d/1jCg5VfTpj1QVp8PxlDcCRBYJzlF9c8wiFAb-BIiSsp4/edit?usp=sharing . Unfortunately The Jam Jar is not wheelchair accessible. At least every other Soft Butch is held at Lost Horizon , which is wheelchair accessible. You can find further access info for this event here: https://www.thejamjarbristol.com/accessibility . If you'd like a chair, please contact us on [email protected] . We'll have it labelled with your name and ready by the stage for you to collect when you arrive. If you need help setting it up, speak to a member of the Soft Butch team. If money is a barrier to you joining and there are no Times Are Hard tickets left, please DM @soft_butch_ on Insta or email [email protected] . Unwanted touch, homophobic, biphobic, transphobic, racist, sexist, ableist or ageist behaviour is not allowed. The bathrooms in the venue are all gender neutral. Please be aware that strobe lighting may be in use. If something doesn't feel right, please talk to one of our Soft Butch team members. We will believe you and we will help. The team members are introduced at the start of the night and all wear a blue LED armband. QUESTIONS? Check out our FAQs here: https://tinyurl.com/3f36hxjs . If you still have enquiries, email [email protected] . _________________________________________",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
-      "genreSourceType": "legacy"
+      "genreSourceType": "legacy",
+      "pageDiscoveryCheckedAt": "2026-12-24T10:49:31.121119+00:00"
     },
     {
       "name": "EFFECTIVES + BELISHAS + LAYLA LUV",
@@ -1567,7 +1546,7 @@
       ],
       "date": "2027-01-13",
       "venue": "The Louisiana",
-      "tickets": "£8.20 (incl. £0.60 booking fee)",
+      "tickets": "£8.80 (incl. £0.60 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/wed-13-jan-effectives-belishas-layla-luv-166805",
       "status": "",
       "eventPages": [
@@ -1591,7 +1570,8 @@
       "eventDescription": "Buy EFFECTIVES + BELISHAS + LAYLA LUV tickets directly from their Bristol gig promoter for £7+60p. Passes valid Wednesday 13th January at The Louisiana in Bristol. Bristol based rock band The Effectives are returning to the Louisiana stage on 13th January where they will be joined by Belishas and Layla Luv for a night of rock and alternative!! THE HEADLINE: In a time when the rock scene is dominated by trendy and catchy songs that to many feel quite empty, The Effectives are focused on bringing energy into every note that they play, leaving audiences with … EFFECTIVES @ LOUIS A gig held at The Louisiana on Wednesday 13th January . The event starts at 20:00 . Bristol based rock band The Effectives are returning to the Louisiana stage on 13th January where they will be joined by Belishas and Layla Luv for a night of rock and alternative!! THE HEADLINE: In a time when the rock scene is dominated by trendy and catchy songs that to many feel quite empty, The Effectives are focused on bringing energy into every note that they play, leaving audiences with their eyes peeled and their hearts full. The Effectives will continue staying true to their rock’n’roll spirit, and there’s no stopping anytime soon. THE SUPPORTS: Bristol’s beloved scene favourites, Belishas, navigate a unique space between delicate melancholy and raw catharsis. Since their formation in 2019, the band has evolved through various phases, ultimately settling into a sound that blends gritty alt-rock with modern, experimental influences. Their music draws on diverse inspirations from the second half of the 20th century, with elements ranging from the abrasive guitars of The Velvet Underground to the haunting atmosphere of early The Cure, alongside more contemporary references like Iceage and Cate Le Bon. Layla Luv, a Bristol based singer/songwriter, puts a spin on dream pop through incorporation of ambient, folk and electronic tones. Balancing raw lyricism with immersive soundscape elements, she creates an environment that is fragile yet atmospheric. Drawing inspiration from songwriters such as Grouper, Adrianne Lenker and Ethel Cain, layla luv places emphasis on introspection lyrics, intimate vocals alongside dreamy electronic arrangements.",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
-      "genreSourceType": "legacy"
+      "genreSourceType": "legacy",
+      "pageDiscoveryCheckedAt": "2026-12-24T10:49:31.121119+00:00"
     },
     {
       "name": "Punch Brothers",
@@ -1637,7 +1617,7 @@
       ],
       "date": "2027-01-14",
       "venue": "Exchange",
-      "tickets": "£3.80 (incl. £0.40 booking fee)",
+      "tickets": "£4.20 (incl. £0.40 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-14-jan-public-burning-bellies-ap-bellies-free-life-district-166845",
       "status": "",
       "eventPages": [
@@ -1765,7 +1745,7 @@
       ],
       "date": "2027-01-14",
       "venue": "The Jam Jar",
-      "tickets": "£3.80 (incl. £0.40 booking fee)",
+      "tickets": "£4.20 (incl. £0.40 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-14-jan-ya-know-what-i-mean-friends-168490",
       "status": "",
       "eventPages": [
@@ -1803,7 +1783,7 @@
       ],
       "date": "2027-01-14",
       "venue": "The Louisiana",
-      "tickets": "£6.00 (incl. £0.50 booking fee)",
+      "tickets": "£6.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/thu-14-jan-mib-house-party-vii-seshoden-grey-flx-166936",
       "status": "",
       "eventPages": [
@@ -1901,7 +1881,7 @@
       ],
       "date": "2027-01-15",
       "venue": "Exchange",
-      "tickets": "£7.10 (incl. £0.55 booking fee)",
+      "tickets": "£7.65 (incl. £0.55 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-15-jan-carniepunks-167282",
       "status": "",
       "eventPages": [
@@ -1932,7 +1912,7 @@
       ],
       "date": "2027-01-15",
       "venue": "Strange Brew",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-15-jan-schwet-with-tia-rosa-suzanne-landier-foot-foot-169190",
       "status": "",
       "eventPages": [
@@ -1964,7 +1944,7 @@
       ],
       "date": "2027-01-15",
       "venue": "Strange Brew",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-15-jan-superficial-candid-w-excelsior-ruth-miss-tka-live-amber-and-dj-luke-168412",
       "status": "",
       "eventPages": [
@@ -2028,7 +2008,7 @@
       ],
       "date": "2027-01-15",
       "venue": "The Jam Jar",
-      "tickets": "£7.10 (incl. £0.55 booking fee)",
+      "tickets": "£7.65 (incl. £0.55 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-15-jan-volta-45-168347",
       "status": "",
       "eventPages": [
@@ -2130,7 +2110,7 @@
       ],
       "date": "2027-01-16",
       "venue": "Exchange",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-16-jan-catfishing-the-bottlemen-152716",
       "status": "",
       "eventPages": [
@@ -2161,7 +2141,7 @@
       ],
       "date": "2027-01-16",
       "venue": "Exchange",
-      "tickets": "£9.30 (incl. £0.65 booking fee)",
+      "tickets": "£9.95 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-16-jan-pilot-scheme-album-launch-aether-valentine-the-one-time-s-ance-band-165375",
       "status": "",
       "eventPages": [
@@ -2265,7 +2245,7 @@
       ],
       "date": "2027-01-16",
       "venue": "The Louisiana",
-      "tickets": "£7.10 (incl. £0.55 booking fee)",
+      "tickets": "£7.65 (incl. £0.55 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sat-16-jan-ben-boas-ep-launch-full-band--165130",
       "status": "",
       "eventPages": [
@@ -2299,7 +2279,7 @@
       ],
       "date": "2027-01-17",
       "venue": "Exchange",
-      "tickets": "£8.20 (incl. £0.60 booking fee)",
+      "tickets": "£8.80 (incl. £0.60 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-17-jan-amalfi-166798",
       "status": "",
       "eventPages": [
@@ -2330,7 +2310,7 @@
       ],
       "date": "2027-01-17",
       "venue": "Exchange",
-      "tickets": "£8.80 (incl. £0.65 booking fee)",
+      "tickets": "£9.45 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-17-jan-cmc-presents-junior-guests-167719",
       "status": "",
       "eventPages": [
@@ -2457,7 +2437,7 @@
       ],
       "date": "2027-01-18",
       "venue": "Exchange",
-      "tickets": "£5.00 (incl. £0.50 booking fee)",
+      "tickets": "£5.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-18-jan-doom-over-bristol-167056",
       "status": "",
       "eventPages": [
@@ -2520,7 +2500,7 @@
       ],
       "date": "2027-01-18",
       "venue": "The Jam Jar",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/mon-18-jan-foli-bristol-djembe-players-169258",
       "status": "",
       "eventPages": [
@@ -2618,7 +2598,7 @@
       ],
       "date": "2027-01-19",
       "venue": "Exchange",
-      "tickets": "£6.00 (incl. £0.50 booking fee)",
+      "tickets": "£6.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-19-jan-kin-club-167260",
       "status": "",
       "eventPages": [
@@ -2682,7 +2662,7 @@
       ],
       "date": "2027-01-19",
       "venue": "The Jam Jar",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/tue-19-jan-mario-bakuna-band-perform-getz-gilberto-163896",
       "status": "",
       "eventPages": [
@@ -2714,7 +2694,7 @@
       ],
       "date": "2027-01-19",
       "venue": "The Louisiana",
-      "tickets": "£7.10 (incl. £0.55 booking fee)",
+      "tickets": "£7.65 (incl. £0.55 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/tue-19-jan-silhouette-supports-166853",
       "status": "",
       "eventPages": [
@@ -2783,7 +2763,7 @@
       ],
       "date": "2027-01-20",
       "venue": "Exchange",
-      "tickets": "£6.00 (incl. £0.50 booking fee)",
+      "tickets": "£6.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-20-jan-postman-167209",
       "status": "",
       "eventPages": [
@@ -2812,7 +2792,7 @@
       ],
       "date": "2027-01-20",
       "venue": "Exchange",
-      "tickets": "£5.00 (incl. £0.50 booking fee)",
+      "tickets": "£5.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-20-jan-stan-elliott-the-mystery-hearts-four-legged-fruit--169159",
       "status": "",
       "eventPages": [
@@ -2843,7 +2823,7 @@
       ],
       "date": "2027-01-20",
       "venue": "The Jam Jar",
-      "tickets": "£5.50 (incl. £0.50 booking fee)",
+      "tickets": "£6.00 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/wed-20-jan-big-squeeze-bristol--168974",
       "status": "",
       "eventPages": [
@@ -2872,7 +2852,7 @@
       ],
       "date": "2027-01-20",
       "venue": "The Louisiana",
-      "tickets": "£6.00 (incl. £0.50 booking fee)",
+      "tickets": "£6.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/wed-20-jan-prompter-167297",
       "status": "",
       "eventPages": [
@@ -2906,7 +2886,7 @@
       ],
       "date": "2027-01-21",
       "venue": "Exchange",
-      "tickets": "£6.00 (incl. £0.50 booking fee)",
+      "tickets": "£6.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-21-jan-rush-night-01-leo-hall-the-red-aces-support-167683",
       "status": "",
       "eventPages": [
@@ -3033,7 +3013,7 @@
       ],
       "date": "2027-01-21",
       "venue": "The Jam Jar",
-      "tickets": "£3.80 (incl. £0.40 booking fee)",
+      "tickets": "£4.20 (incl. £0.40 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-21-jan-merchant-live-instruments-over-djs-of-garage-jungle--169163",
       "status": "",
       "eventPages": [
@@ -3202,7 +3182,7 @@
       ],
       "date": "2027-01-22",
       "venue": "The Jam Jar",
-      "tickets": "£8.20 (incl. £0.60 booking fee)",
+      "tickets": "£8.80 (incl. £0.60 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-22-jan-beautiful-people-presents-d-ep-bristol-169417",
       "status": "",
       "eventPages": [
@@ -3366,7 +3346,7 @@
       ],
       "date": "2027-01-23",
       "venue": "Exchange",
-      "tickets": "£7.10 (incl. £0.55 booking fee)",
+      "tickets": "£7.65 (incl. £0.55 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-23-jan-ramble-presents-tommy-dymock-brogan-169575",
       "status": "",
       "eventPages": [
@@ -3487,7 +3467,7 @@
       ],
       "date": "2027-01-23",
       "venue": "The Jam Jar",
-      "tickets": "£14.70 (incl. £0.90 booking fee)",
+      "tickets": "£15.60 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-23-jan-afla-sackey-afrik-bawantu-166585",
       "status": "",
       "eventPages": [
@@ -3520,7 +3500,7 @@
       ],
       "date": "2027-01-23",
       "venue": "The Louisiana",
-      "tickets": "£9.30 (incl. £0.65 booking fee)",
+      "tickets": "£9.95 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sat-23-jan-sunken-smile-support-167971",
       "status": "",
       "eventPages": [
@@ -3626,7 +3606,7 @@
       ],
       "date": "2027-01-24",
       "venue": "Exchange",
-      "tickets": "£6.00 (incl. £0.50 booking fee)",
+      "tickets": "£6.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-24-jan-city-lake-168123",
       "status": "",
       "eventPages": [
@@ -3846,7 +3826,7 @@
       ],
       "date": "2027-01-25",
       "venue": "Exchange",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-25-jan-slap-rash-165697",
       "status": "",
       "eventPages": [
@@ -3877,7 +3857,7 @@
       ],
       "date": "2027-01-25",
       "venue": "The Jam Jar",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/mon-25-jan-foli-bristol-djembe-players-169259",
       "status": "",
       "eventPages": [
@@ -4231,7 +4211,7 @@
       ],
       "date": "2027-01-28",
       "venue": "Exchange",
-      "tickets": "£6.00 (incl. £0.50 booking fee)",
+      "tickets": "£6.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-28-jan-bruno-and-the-outrageous-methods-of-presentation-165460",
       "status": "",
       "eventPages": [
@@ -4329,7 +4309,7 @@
       ],
       "date": "2027-01-28",
       "venue": "The Jam Jar",
-      "tickets": "£14.70 (incl. £0.90 booking fee)",
+      "tickets": "£15.60 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-28-jan-the-jam-jar-presents-ko-shin-moon-167958",
       "status": "",
       "eventPages": [
@@ -4486,7 +4466,7 @@
       ],
       "date": "2027-01-29",
       "venue": "The Jam Jar",
-      "tickets": "£10.60 (incl. £0.80 booking fee)",
+      "tickets": "£11.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-29-jan-brama-support-163926",
       "status": "",
       "eventPages": [
@@ -4783,7 +4763,7 @@
       ],
       "date": "2027-01-30",
       "venue": "The Louisiana",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sat-30-jan-the-middle-twenty-165223",
       "status": "",
       "eventPages": [
@@ -4886,7 +4866,7 @@
       ],
       "date": "2027-01-31",
       "venue": "Exchange",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-31-jan-1000-rabbits-for-missing-link-168213",
       "status": "",
       "eventPages": [
@@ -4917,7 +4897,7 @@
       ],
       "date": "2027-01-31",
       "venue": "Exchange",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-31-jan-adfeilion-166507",
       "status": "",
       "eventPages": [
@@ -4948,7 +4928,7 @@
       ],
       "date": "2027-01-31",
       "venue": "Exchange",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-31-jan-mean-ghouls-167184",
       "status": "",
       "eventPages": [
@@ -5008,7 +4988,7 @@
       ],
       "date": "2027-01-31",
       "venue": "Strange Brew",
-      "tickets": "£9.30 (incl. £0.65 booking fee)",
+      "tickets": "£9.95 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sun-31-jan-nurse-spike-ubiquitous-meh-the-new-dark-age-168092",
       "status": "",
       "eventPages": [
@@ -5101,7 +5081,7 @@
       ],
       "date": "2027-02-01",
       "venue": "Exchange",
-      "tickets": "£9.30 (incl. £0.65 booking fee)",
+      "tickets": "£9.95 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-1-feb-head-cloud-167684",
       "status": "",
       "eventPages": [
@@ -5132,7 +5112,7 @@
       ],
       "date": "2027-02-01",
       "venue": "Exchange",
-      "tickets": "£8.80 (incl. £0.65 booking fee)",
+      "tickets": "£9.45 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-1-feb-m2tm-heat-1-164523",
       "status": "",
       "eventPages": [
@@ -5163,7 +5143,7 @@
       ],
       "date": "2027-02-01",
       "venue": "The Jam Jar",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/mon-1-feb-foli-bristol-djembe-players-169260",
       "status": "",
       "eventPages": [
@@ -5198,7 +5178,7 @@
       ],
       "date": "2027-02-02",
       "venue": "Exchange",
-      "tickets": "£7.10 (incl. £0.55 booking fee)",
+      "tickets": "£7.65 (incl. £0.55 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-2-feb-last-days-of-sanity-168856",
       "status": "",
       "eventPages": [
@@ -5420,7 +5400,7 @@
       ],
       "date": "2027-02-04",
       "venue": "The Jam Jar",
-      "tickets": "£12.40 (incl. £0.80 booking fee)",
+      "tickets": "£13.20 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-4-feb-ch-pame-el-dedo-166762",
       "status": "",
       "eventPages": [
@@ -5619,7 +5599,7 @@
       ],
       "date": "2027-02-05",
       "venue": "The Jam Jar",
-      "tickets": "£8.80 (incl. £0.65 booking fee)",
+      "tickets": "£9.45 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-5-feb-earthly-measures-with-l-na-c-cervo-168864",
       "status": "",
       "eventPages": [
@@ -5868,7 +5848,7 @@
       ],
       "date": "2027-02-07",
       "venue": "Exchange",
-      "tickets": "£7.10 (incl. £0.55 booking fee)",
+      "tickets": "£7.65 (incl. £0.55 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-7-feb-torus-168995",
       "status": "",
       "eventPages": [
@@ -5997,7 +5977,7 @@
       ],
       "date": "2027-02-08",
       "venue": "Exchange",
-      "tickets": "£7.10 (incl. £0.55 booking fee)",
+      "tickets": "£7.65 (incl. £0.55 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-8-feb-only-up-168305",
       "status": "",
       "eventPages": [
@@ -6156,7 +6136,7 @@
       ],
       "date": "2027-02-10",
       "venue": "Strange Brew",
-      "tickets": "£13.30 (incl. £0.90 booking fee)",
+      "tickets": "£14.20 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/wed-10-feb-south-of-north-records-magic-pony-productions-elizabeth-davis-more-166758",
       "status": "",
       "eventPages": [
@@ -6313,7 +6293,7 @@
       ],
       "date": "2027-02-11",
       "venue": "Exchange",
-      "tickets": "£9.30 (incl. £0.65 booking fee)",
+      "tickets": "£9.95 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-11-feb-kino-courts-168858",
       "status": "",
       "eventPages": [
@@ -6376,7 +6356,7 @@
       ],
       "date": "2027-02-11",
       "venue": "Strange Brew",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/thu-11-feb-etn-doon-kanda-silver-waves-cement-169166",
       "status": "",
       "eventPages": [
@@ -6440,7 +6420,7 @@
       ],
       "date": "2027-02-12",
       "venue": "Exchange",
-      "tickets": "£9.30 (incl. £0.65 booking fee)",
+      "tickets": "£9.95 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-12-feb-pancho-and-inventory-161686",
       "status": "",
       "eventPages": [
@@ -6506,7 +6486,7 @@
       ],
       "date": "2027-02-12",
       "venue": "The Jam Jar",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-12-feb-tenalach-167293",
       "status": "",
       "eventPages": [
@@ -6613,7 +6593,7 @@
       ],
       "date": "2027-02-13",
       "venue": "Exchange",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-13-feb-echochamber-165371",
       "status": "",
       "eventPages": [
@@ -6644,7 +6624,7 @@
       ],
       "date": "2027-02-13",
       "venue": "Exchange",
-      "tickets": "£8.80 (incl. £0.65 booking fee)",
+      "tickets": "£9.45 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-13-feb-pleasure-principles-w-adam-curtain-ruby-ruby-residents-167815",
       "status": "",
       "eventPages": [
@@ -6708,7 +6688,7 @@
       ],
       "date": "2027-02-13",
       "venue": "The Jam Jar",
-      "tickets": "£10.60 (incl. £0.80 booking fee)",
+      "tickets": "£11.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-13-feb-carnival-with-gustavo-andrade-the-brasukas-167284",
       "status": "",
       "eventPages": [
@@ -6740,7 +6720,7 @@
       ],
       "date": "2027-02-13",
       "venue": "The Louisiana",
-      "tickets": "£8.80 (incl. £0.65 booking fee)",
+      "tickets": "£9.45 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sat-13-feb-cellar-door-kiosk-buffee-dolly-thorne-lifeloose-3-165872",
       "status": "",
       "eventPages": [
@@ -6979,7 +6959,7 @@
       ],
       "date": "2027-02-16",
       "venue": "Exchange",
-      "tickets": "£9.30 (incl. £0.65 booking fee)",
+      "tickets": "£9.95 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-16-feb-ferb-168923",
       "status": "",
       "eventPages": [
@@ -7259,7 +7239,7 @@
       ],
       "date": "2027-02-18",
       "venue": "Exchange",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-18-feb-colossal-squid-support-167126",
       "status": "",
       "eventPages": [
@@ -7291,7 +7271,7 @@
       ],
       "date": "2027-02-18",
       "venue": "Strange Brew",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/thu-18-feb-gyeongsu-june-reymour-169079",
       "status": "",
       "eventPages": [
@@ -7323,7 +7303,7 @@
       ],
       "date": "2027-02-18",
       "venue": "The Jam Jar",
-      "tickets": "£5.50 (incl. £0.50 booking fee)",
+      "tickets": "£6.00 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-18-feb-big-squeeze-bristol--168977",
       "status": "",
       "eventPages": [
@@ -7383,7 +7363,7 @@
       ],
       "date": "2027-02-19",
       "venue": "Exchange",
-      "tickets": "£7.10 (incl. £0.55 booking fee)",
+      "tickets": "£7.65 (incl. £0.55 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-19-feb-one-man-boycott-166859",
       "status": "",
       "eventPages": [
@@ -7414,7 +7394,7 @@
       ],
       "date": "2027-02-19",
       "venue": "Strange Brew",
-      "tickets": "£8.80 (incl. £0.65 booking fee)",
+      "tickets": "£9.45 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/fri-19-feb-bags-inc-presents-dj-godfather-detroit--169305",
       "status": "",
       "eventPages": [
@@ -7514,7 +7494,7 @@
       ],
       "date": "2027-02-19",
       "venue": "The Jam Jar",
-      "tickets": "£10.60 (incl. £0.80 booking fee)",
+      "tickets": "£11.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-19-feb-15-years-of-ru-robinson-168033",
       "status": "",
       "eventPages": [
@@ -7543,7 +7523,7 @@
       ],
       "date": "2027-02-19",
       "venue": "The Jam Jar",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-19-feb-shniece-run-come-down-166192",
       "status": "",
       "eventPages": [
@@ -7574,7 +7554,7 @@
       ],
       "date": "2027-02-19",
       "venue": "The Louisiana",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/fri-19-feb-long-tonic-166415",
       "status": "",
       "eventPages": [
@@ -7672,7 +7652,7 @@
       ],
       "date": "2027-02-20",
       "venue": "Exchange",
-      "tickets": "£9.30 (incl. £0.65 booking fee)",
+      "tickets": "£9.95 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-20-feb-vigilantes-167884",
       "status": "",
       "eventPages": [
@@ -7771,7 +7751,7 @@
       ],
       "date": "2027-02-20",
       "venue": "The Jam Jar",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-20-feb-st-barbe-167299",
       "status": "",
       "eventPages": [
@@ -8002,7 +7982,7 @@
       ],
       "date": "2027-02-23",
       "venue": "Exchange",
-      "tickets": "£6.00 (incl. £0.50 booking fee)",
+      "tickets": "£6.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-23-feb-yasmine-kabbara-dolby-168447",
       "status": "",
       "eventPages": [
@@ -8401,7 +8381,7 @@
       ],
       "date": "2027-02-26",
       "venue": "Exchange",
-      "tickets": "£9.30 (incl. £0.65 booking fee)",
+      "tickets": "£9.95 (incl. £0.65 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-26-feb-wildernesses-167161",
       "status": "",
       "eventPages": [
@@ -8492,7 +8472,7 @@
       ],
       "date": "2027-02-26",
       "venue": "The Jam Jar",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-26-feb-the-brass-funkeys-167571",
       "status": "",
       "eventPages": [
@@ -8559,7 +8539,7 @@
       ],
       "date": "2027-02-27",
       "venue": "Exchange",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-27-feb-asleep-at-the-helm-164240",
       "status": "",
       "eventPages": [
@@ -8590,7 +8570,7 @@
       ],
       "date": "2027-02-27",
       "venue": "Exchange",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sat-27-feb-kerrank--161176",
       "status": "",
       "eventPages": [
@@ -8655,7 +8635,7 @@
       ],
       "date": "2027-02-27",
       "venue": "Strange Brew",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/strange-brew/sat-27-feb-pts-lorenzo-senni-dj-scotch-egg-stargirlmorocco-mad-girl-167342",
       "status": "",
       "eventPages": [
@@ -8729,7 +8709,7 @@
       ],
       "date": "2027-02-28",
       "venue": "Exchange",
-      "tickets": "£8.20 (incl. £0.60 booking fee)",
+      "tickets": "£8.80 (incl. £0.60 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-28-feb-operator-single-launch-168848",
       "status": "",
       "eventPages": [
@@ -8821,7 +8801,7 @@
       ],
       "date": "2027-03-01",
       "venue": "Exchange",
-      "tickets": "£8.20 (incl. £0.60 booking fee)",
+      "tickets": "£8.80 (incl. £0.60 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-1-mar-eleusis-164503",
       "status": "",
       "eventPages": [
@@ -9102,7 +9082,7 @@
       ],
       "date": "2027-03-04",
       "venue": "Exchange",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-4-mar-night-teacher-163864",
       "status": "",
       "eventPages": [
@@ -9495,7 +9475,7 @@
       ],
       "date": "2027-03-06",
       "venue": "The Jam Jar",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-6-mar-ghanaian-independence-day-amamere-168898",
       "status": "",
       "eventPages": [
@@ -9747,7 +9727,7 @@
       ],
       "date": "2027-03-10",
       "venue": "Exchange",
-      "tickets": "£8.20 (incl. £0.60 booking fee)",
+      "tickets": "£8.80 (incl. £0.60 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-10-mar-kat-abel-leo-nathan-165032",
       "status": "",
       "eventPages": [
@@ -10016,7 +9996,7 @@
       ],
       "date": "2027-03-12",
       "venue": "Exchange",
-      "tickets": "£7.70 (incl. £0.60 booking fee)",
+      "tickets": "£8.30 (incl. £0.60 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-12-mar-the-faith-estate-168857",
       "status": "",
       "eventPages": [
@@ -10180,7 +10160,7 @@
       ],
       "date": "2027-03-12",
       "venue": "The Louisiana",
-      "tickets": "£6.00 (incl. £0.50 booking fee)",
+      "tickets": "£6.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/fri-12-mar-oliver-thomas-southline-tommy-and-the-mariners-160974",
       "status": "",
       "eventPages": [
@@ -10352,7 +10332,7 @@
       ],
       "date": "2027-03-13",
       "venue": "The Jam Jar",
-      "tickets": "£10.10 (incl. £0.80 booking fee)",
+      "tickets": "£10.90 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-13-mar-luna-marble-fire-in-her-eyes-166565",
       "status": "",
       "eventPages": [
@@ -10821,7 +10801,7 @@
       ],
       "date": "2027-03-19",
       "venue": "The Jam Jar",
-      "tickets": "£12.80 (incl. £0.90 booking fee)",
+      "tickets": "£13.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-19-mar-the-jam-jar-presents-konkolo-orchestra-167680",
       "status": "",
       "eventPages": [
@@ -11041,7 +11021,7 @@
       ],
       "date": "2027-03-21",
       "venue": "The Louisiana",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sun-21-mar-chaosbay-164926",
       "status": "",
       "eventPages": [
@@ -11196,7 +11176,7 @@
       ],
       "date": "2027-03-24",
       "venue": "Exchange",
-      "tickets": "£12.80 (incl. £0.90 booking fee)",
+      "tickets": "£13.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-24-mar-violencia-167999",
       "status": "",
       "eventPages": [
@@ -11290,7 +11270,7 @@
       ],
       "date": "2027-03-25",
       "venue": "The Jam Jar",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-25-mar-the-jam-jar-presents-lindigo-169041",
       "status": "",
       "eventPages": [
@@ -11385,7 +11365,7 @@
       ],
       "date": "2027-03-26",
       "venue": "The Jam Jar",
-      "tickets": "£5.50 (incl. £0.50 booking fee)",
+      "tickets": "£6.00 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/fri-26-mar-big-squeeze-bristol--169042",
       "status": "",
       "eventPages": [
@@ -12120,7 +12100,7 @@
       ],
       "date": "2027-04-04",
       "venue": "Exchange",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/sun-4-apr-three-for-silver-163200",
       "status": "",
       "eventPages": [
@@ -12606,7 +12586,7 @@
       ],
       "date": "2027-04-13",
       "venue": "Exchange",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-13-apr-the-parachute-testers-164312",
       "status": "",
       "eventPages": [
@@ -12799,7 +12779,7 @@
       ],
       "date": "2027-04-15",
       "venue": "Exchange",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-15-apr-lightning-bug-166899",
       "status": "",
       "eventPages": [
@@ -12862,7 +12842,7 @@
       ],
       "date": "2027-04-16",
       "venue": "Exchange",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-16-apr-bureau-de-change-167236",
       "status": "",
       "eventPages": [
@@ -13060,7 +13040,7 @@
       ],
       "date": "2027-04-17",
       "venue": "The Jam Jar",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-17-apr-total-hip-replacement-anyankofo-169104",
       "status": "",
       "eventPages": [
@@ -13093,7 +13073,7 @@
       ],
       "date": "2027-04-17",
       "venue": "The Louisiana",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-louisiana/sat-17-apr-slate-support-tbc-167670",
       "status": "",
       "eventPages": [
@@ -13312,7 +13292,7 @@
       ],
       "date": "2027-04-20",
       "venue": "The Jam Jar",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/tue-20-apr-iron-lung-sarsour-gilded-cage-byford-dolphin-incident-169157",
       "status": "",
       "eventPages": [
@@ -13474,7 +13454,7 @@
       ],
       "date": "2027-04-22",
       "venue": "The Jam Jar",
-      "tickets": "£6.00 (incl. £0.50 booking fee)",
+      "tickets": "£6.50 (incl. £0.50 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/jam-jar/thu-22-apr-big-squeeze-bristol--169043",
       "status": "",
       "eventPages": [
@@ -13566,7 +13546,7 @@
       ],
       "date": "2027-04-23",
       "venue": "Exchange",
-      "tickets": "£8.20 (incl. £0.60 booking fee)",
+      "tickets": "£8.80 (incl. £0.60 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/fri-23-apr-n-wn-is-taste-it-live-el-knight-zenobiasounds-167568",
       "status": "",
       "eventPages": [
@@ -13856,7 +13836,7 @@
       ],
       "date": "2027-04-28",
       "venue": "Exchange",
-      "tickets": "£13.80 (incl. £0.90 booking fee)",
+      "tickets": "£14.70 (incl. £0.90 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-28-apr-cheap-dirty-horse-165883",
       "status": "",
       "eventPages": [
@@ -13887,7 +13867,7 @@
       ],
       "date": "2027-04-28",
       "venue": "Exchange",
-      "tickets": "£11.60 (incl. £0.80 booking fee)",
+      "tickets": "£12.40 (incl. £0.80 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-28-apr-king-falcon-167060",
       "status": "",
       "eventPages": [
@@ -14760,7 +14740,7 @@
       ],
       "date": "2027-05-15",
       "venue": "The Cube",
-      "tickets": "£8.90 (incl. £0.60 booking fee)",
+      "tickets": "£10.10 (incl. £0.60 booking fee)",
       "url": "https://www.headfirstbristol.co.uk/whats-on/the-cube/sat-15-may-ichi-166977",
       "status": "",
       "eventPages": [
@@ -16453,12 +16433,10 @@
       "Soul"
     ]
   },
-  "refreshedAt": "2026-12-23T19:23:19.717117+00:00",
-  "sourcesChecked": 15,
-  "sourcesFailed": 1,
-  "sourceErrors": [
-    "https://www.visitbristol.info/whats-on/: HTTP Error 403: Forbidden"
-  ],
+  "refreshedAt": "2026-12-24T10:56:05.699503+00:00",
+  "sourcesChecked": 16,
+  "sourcesFailed": 0,
+  "sourceErrors": [],
   "pageDiscoveryChecked": 12,
   "pageDiscoveryAdded": 0,
   "eventsWithMultipleEventPages": 58
