@@ -346,10 +346,14 @@
         white-space: nowrap;
       }
       .facet-total {
+        display: inline-block;
+        width: 5.4em;
         margin-left: 3px;
         color: #d7e4f5;
         font-size: .82em;
         font-weight: 550;
+        font-variant-numeric: tabular-nums;
+        text-align: left;
         white-space: nowrap;
       }
       .filter-resize .genre-list {
@@ -454,8 +458,9 @@
         align-items: center;
         justify-content: flex-end;
         gap: 7px;
-        min-width: 0;
-        flex: 0 0 auto;
+        width: 82px;
+        min-width: 82px;
+        flex: 0 0 82px;
       }
       .availability-toggle {
         position: relative;
@@ -2009,11 +2014,11 @@
         const facetFiltered = !!q || lo > rangeMin || hi < rangeMax || !includeUnpriced.checked;
         const availableGenres = [...genreCounts.values()].filter(count => count > 0).length;
         const availableVenues = [...venueCounts.values()].filter(count => count > 0).length;
-        $('genreTotal').textContent = facetFiltered
-          ? `(${availableGenres} of ${genres.length})`
+        $('genreTotal').textContent = availableGenres < genres.length
+          ? `(${availableGenres}/${genres.length})`
           : `(${genres.length})`;
-        $('venueTotal').textContent = facetFiltered
-          ? `(${availableVenues} of ${venues.length})`
+        $('venueTotal').textContent = availableVenues < venues.length
+          ? `(${availableVenues}/${venues.length})`
           : `(${venues.length})`;
         for (const box of genreList.querySelectorAll('input')) {
           const count = genreCounts.get(box.value) || 0;
