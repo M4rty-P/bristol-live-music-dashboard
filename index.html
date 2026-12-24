@@ -811,7 +811,7 @@
         <div class="price-banner">
           <label>Ticket price</label>
           <span class="active" id="priceSummary"
-            >£0–£200 · unpriced events included</span>
+            >£0–£200 · unconfirmed pricing included</span>
         </div>
         <div class="price-controls">
           <div class="range-labels">
@@ -2017,7 +2017,7 @@
           '–' +
           formatPrice(hi) +
           (includeUnpriced.checked
-            ? ' · unpriced events included'
+            ? ' · unconfirmed pricing included'
             : ' · unpriced events hidden');
         $('toggleGenres').textContent =
           I.length === genres.length ? 'Deselect all' : 'Select all';
