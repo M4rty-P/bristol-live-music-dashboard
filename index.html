@@ -78,25 +78,36 @@
         align-items: center;
         gap: 8px;
       }
-      .refresh-btn {
-        border: 1px solid #ffffff70;
-        background: #ffffff18;
-        color: #fff;
-        border-radius: 8px;
-        padding: 7px 12px;
-        font: inherit;
-        font-weight: 650;
-        cursor: pointer;
+
+      .scan-line {
+        display: flex;
+        align-items: baseline;
+        gap: 9px;
+        min-width: 0;
+        margin: 4px 3px 8px;
       }
-      .refresh-btn:hover { background: #ffffff2b; }
-      .refresh-btn:disabled { opacity: .65; cursor: wait; }
       .refresh-status {
         min-height: 1.1em;
-        margin: 4px 3px 8px;
+        margin: 0;
         color: #68758a;
         font-size: .76rem;
         line-height: 1.35;
       }
+      .refresh-link {
+        flex: 0 0 auto;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        color: #1682d4;
+        font: inherit;
+        font-size: .76rem;
+        font-weight: 650;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+        cursor: pointer;
+        white-space: nowrap;
+      }
+      .refresh-link:disabled { opacity: .55; cursor: wait; }
       .filters {
         display: grid;
         grid-template-columns: 1fr 1.35fr 1.35fr;
@@ -699,14 +710,16 @@
             "
           >
             Bristol city · Live music
-          </div>            <h1>Upcoming Gigs & Concerts</h1>
+          </div>            <h1>Gigs & Concerts</h1>
         </div>
         <div class="stats">
           <div class="stat"><b id="total"></b>events</div>
-          <button class="refresh-btn" id="refresh" type="button">↻ Refresh</button>
         </div>
       </header>
-      <div class="refresh-status" id="refreshStatus" aria-live="polite"></div>
+      <div class="scan-line">
+        <div class="refresh-status" id="refreshStatus" aria-live="polite"></div>
+        <button class="refresh-link" id="refresh" type="button">Refresh</button>
+      </div>
       <div class="filters">
         <div class="control search-control">
           <div class="filter-banner">
@@ -2270,13 +2283,13 @@ function mergeEventLists(...lists) {
       async function refreshDashboard() {
         const button = $('refresh');
         button.disabled = true;
-        button.textContent = 'Please wait…';
+        button.textContent = 'Refreshing…';
         $('refreshStatus').textContent = 'Loading the latest published event scan…';
         try {
           await loadSavedEvents(true);
         } finally {
           button.disabled = false;
-          button.textContent = '↻ Refresh';
+          button.textContent = 'Refresh';
         }
       }
 
