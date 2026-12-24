@@ -364,7 +364,7 @@
       .filter-footer { position:relative; display:flex; flex:0 0 auto; align-items:center; gap:8px; min-height:34px; padding:3px 30px 3px 8px; background:#fff; border-top:1px solid #e1e6ee; }
       .filter-footer .availability-toggle { width:128px; min-width:128px; min-height:25px; padding:0; font-size:.66rem; }
       .filter-footer .availability-toggle .toggle-knob { width:17px; height:17px; left:4px; }
-      .filter-footer .availability-toggle[aria-pressed="true"] .toggle-knob { left:auto; right:4px; }
+      .filter-footer .availability-toggle[aria-pressed="true"] .toggle-knob { left:8px; right:auto; }
       .filter-footer .active { flex:1 1 auto; min-width:0; margin:0; padding:0; background:transparent; text-align:right; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
       .filter-footer .resize-reset { position:absolute; right:19px; bottom:4px; width:21px; height:21px; font-size:.82rem; }
       .resize-reset {
@@ -492,16 +492,16 @@
         transition: left .16s ease;
       }
       .availability-toggle[aria-pressed="true"] .toggle-knob {
-        left: auto;
-        right: 4px;
+        left: 8px;
+        right: auto;
       }
       .toggle-label {
         position: absolute;
         top: 50%;
-        left: 25px;
-        right: 25px;
+        left: 28px;
+        right: 6px;
         overflow: hidden;
-        text-align: center;
+        text-align: left;
         text-overflow: clip;
         transform: translateY(-50%);
       }
