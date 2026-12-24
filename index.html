@@ -2033,6 +2033,7 @@
           const control = $(id);
           control.setAttribute('aria-pressed', String(showAll));
           control.setAttribute('aria-label', showAll ? 'Show available options only' : 'Show all options');
+          control.querySelector('.toggle-label').textContent = showAll ? 'Show available' : 'Show all';
           control.title = showAll ? 'Showing all options' : 'Show options with no matching events';
         }
         $('toggleGenres').textContent = genreList.querySelectorAll('input:checked').length ? 'Deselect all' : 'Select all';
