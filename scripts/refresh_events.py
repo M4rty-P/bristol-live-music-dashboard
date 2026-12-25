@@ -1262,14 +1262,26 @@ def classify_event_genres(event, artist_genres):
     }
 
 
+def ensure_first_seen_at(event, observed_at):
+    """Set a stable first-observed timestamp without changing existing history."""
+    if not str(event.get("firstSeenAt") or "").strip():
+        event["firstSeenAt"] = observed_at
+    return event["firstSeenAt"]
+
+
 def main():
+    observation_time = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
     previous = []
     artist_genres = {}
+    first_seen_tracking_started_at = observation_time
     if OUTPUT.exists():
         try:
             previous_payload = json.loads(OUTPUT.read_text(encoding="utf-8"))
             previous = previous_payload.get("events", [])
             artist_genres = previous_payload.get("artistGenres", {}) or {}
+            first_seen_tracking_started_at = (
+                previous_payload.get("firstSeenTrackingStartedAt") or observation_time
+            )
         except Exception:
             previous = []
     if not previous:
@@ -1321,6 +1333,7 @@ def main():
             continue
         if date.isoformat() < TODAY or not event.get("name") or not event.get("venue") or not event.get("url"):
             continue
+        ensure_first_seen_at(event, observation_time)
         event["venue"] = canonical_venue(event["venue"])
         event["name"] = re.sub(r"\s+in Bristol\s*$", "", str(event.get("name") or ""), flags=re.I).strip()
         event["name"] = normalise_event_name(event["name"], event["venue"])
@@ -1575,6 +1588,7 @@ def main():
     events = sorted(merged.values(), key=lambda x: (x["date"], x["venue"], x["name"]))
     payload = {"events": events, "artistGenres": artist_genres,
                "refreshedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
+               "firstSeenTrackingStartedAt": first_seen_tracking_started_at,
                "sourcesChecked": checked, "sourcesFailed": len(failed),
                "sourceErrors": failed[:10],
                "pageDiscoveryChecked": discovery_checked,
