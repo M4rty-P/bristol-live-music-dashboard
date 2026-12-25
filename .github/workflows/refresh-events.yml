@@ -2,8 +2,8 @@ name: Refresh Bristol live music events
 
 on:
   schedule:
-    # GitHub cron uses UTC. Run at both candidate UTC times, then gate
-    # the job below so the refresh happens at 10:05 Europe/London year-round.
+    # GitHub cron is UTC. These two triggers cover 10:05 Europe/London
+    # in winter and summer; the gate permits only the local 10 o'clock run.
     - cron: "5 9,10 * * 5"
   workflow_dispatch:
   pull_request:
@@ -35,15 +35,15 @@ jobs:
     outputs:
       run_refresh: ${{ steps.gate.outputs.run_refresh }}
     steps:
-      - name: Run only at 10:05 UK local time when scheduled
+      - name: Run only during the 10 o'clock UK hour when scheduled
         id: gate
         shell: bash
         run: |
-          if [ "${{ github.event_name }}" != "schedule" ] || [ "$(TZ=Europe/London date +%H:%M)" = "10:05" ]; then
+          if [ "${{ github.event_name }}" != "schedule" ] || [ "$(TZ=Europe/London date +%H)" = "10" ]; then
             echo "run_refresh=true" >> "$GITHUB_OUTPUT"
           else
             echo "run_refresh=false" >> "$GITHUB_OUTPUT"
-            echo "This is the alternate UTC trigger; the UK-local 10:05 run will handle the refresh."
+            echo "This is the alternate UTC trigger; the UK-local 10 o'clock run will handle the refresh."
           fi
 
   test:
