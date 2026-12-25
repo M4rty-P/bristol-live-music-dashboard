@@ -20,6 +20,29 @@ from refresh_events import (
 )
 
 
+class FirstSeenTrackingTests(unittest.TestCase):
+    def test_first_seen_timestamp_is_set_for_new_observation(self):
+        from refresh_events import ensure_first_seen_at
+
+        event = {"name": "Example gig"}
+        self.assertEqual(
+            ensure_first_seen_at(event, "2026-12-25T10:05:00+00:00"),
+            "2026-12-25T10:05:00+00:00",
+        )
+
+    def test_first_seen_timestamp_is_preserved_on_later_scans(self):
+        from refresh_events import ensure_first_seen_at
+
+        event = {
+            "name": "Example gig",
+            "firstSeenAt": "2026-12-25T10:05:00+00:00",
+        }
+        self.assertEqual(
+            ensure_first_seen_at(event, "2026-12-26T18:05:00+00:00"),
+            "2026-12-25T10:05:00+00:00",
+        )
+
+
 class MultiDateEventTests(unittest.TestCase):
     def test_consecutive_performance_dates_are_extracted(self):
         self.assertEqual(
