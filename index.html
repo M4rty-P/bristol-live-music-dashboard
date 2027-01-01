@@ -2158,13 +2158,28 @@
             tr.append(td);
           }
           td = document.createElement('td');
-          const pages = Array.isArray(e.eventPages) && e.eventPages.length
+          const allPages = Array.isArray(e.eventPages) && e.eventPages.length
             ? e.eventPages
             : [{ url: e.url, type: 'listing' }];
+          // Keep one useful destination per provider and link purpose.
+          const pages = allPages.filter((page, index, list) => {
+            const host = new URL(page.url).hostname.replace(/^www\./, '');
+            const key = host + '|' + (page.type || 'event');
+            const matches = list.filter(item =>
+              new URL(item.url).hostname.replace(/^www\./, '') + '|' + (item.type || 'event') === key
+            );
+            if (matches.length === 1) return true;
+            const preferred = matches.find(item => {
+              const path = new URL(item.url).pathname;
+              return path.split('/').filter(Boolean).length > 2 &&
+                !/\/\d+\/?$/.test(path);
+            }) || matches[0];
+            return page.url === preferred.url;
+          });
           if (pages.length > 1) {
             const select = document.createElement('select');
             select.className = 'event-page-select';
-            select.setAttribute('aria-label', 'Choose event page for ' + e.name);
+            select.setAttribute('aria-label', 'Choose link for ' + e.name);
             const placeholder = document.createElement('option');
             placeholder.value = '';
             placeholder.textContent = 'Choose link…';
@@ -2173,26 +2188,18 @@
             pages.forEach(page => {
               const option = document.createElement('option');
               option.value = page.url;
-              const parsed = new URL(page.url);
-              const host = parsed.hostname.replace(/^www\./, '');
-              const parts = parsed.pathname.split('/').filter(Boolean);
-              const slug = (parts[parts.length - 1] || host)
-                .replace(/[-_]+/g, ' ')
-                .replace(/\b[a-z]/g, c => c.toUpperCase());
-              let label;
-              if (page.type === 'listing') {
-                label = parts.length <= 2
-                  ? 'Venue/listing page — ' + slug
-                  : 'Event listing — ' + slug;
-              } else if (page.type === 'ticket') {
-                label = parts.length <= 2
-                  ? 'Ticket listings — ' + slug
-                  : 'Tickets — ' + slug;
-              } else {
-                const type = ({ artist: 'Artist', promoter: 'Promoter', venue: 'Venue' })[page.type] || 'Event page';
-                label = type + ' — ' + host;
-              }
-              option.textContent = label;
+              const host = new URL(page.url).hostname.replace(/^www\./, '').replace(/^([^.]+)\..+$/, '$1');
+              const provider = host.charAt(0).toUpperCase() + host.slice(1);
+              let purpose;
+              if (page.type === 'ticket') purpose = 'Buy tickets';
+              else if (page.type === 'listing') {
+                const depth = new URL(page.url).pathname.split('/').filter(Boolean).length;
+                purpose = depth <= 2 ? 'Venue calendar' : 'Event details';
+              } else if (page.type === 'venue') purpose = 'Venue information';
+              else if (page.type === 'artist') purpose = 'Artist information';
+              else if (page.type === 'promoter') purpose = 'Promoter information';
+              else purpose = 'Event information';
+              option.textContent = purpose + ' · ' + provider;
               select.append(option);
             });
             select.addEventListener('change', () => {
