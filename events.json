@@ -706,6 +706,46 @@
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
     },
     {
+      "name": "VONJ",
+      "genres": [
+        "Jazz",
+        "Soul",
+        "Funk",
+        "Experimental"
+      ],
+      "date": "2027-01-08",
+      "venue": "The Louisiana",
+      "tickets": "£7 + booking fee",
+      "url": "https://www.thelouisiana.net/events/2027/01/vonj",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.thelouisiana.net/events/2027/01/vonj",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "VONJ"
+      ],
+      "sourceGenres": [
+        "Jazz",
+        "Soul",
+        "Funk",
+        "Experimental"
+      ],
+      "performerNames": [
+        "VONJ"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "",
+      "eventDescriptionFetched": false,
+      "eventDescriptionVersion": 6,
+      "eventDescriptionAttempts": 0,
+      "genreSourceType": "manual",
+      "firstSeenAt": "2027-01-01T11:05:00+00:00"
+    },
+    {
       "name": "Flo Breeze",
       "genres": [
         "Indie"
@@ -1203,6 +1243,46 @@
       "genreSourceType": "legacy",
       "pageDiscoveryCheckedAt": "2026-12-24T10:49:31.121119+00:00",
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
+    },
+    {
+      "name": "THE SPRINGERS & RED HOUSE",
+      "genres": [
+        "Blues",
+        "Jazz",
+        "Rock"
+      ],
+      "date": "2027-01-12",
+      "venue": "The Louisiana",
+      "tickets": "£10 + booking fee",
+      "url": "https://www.thelouisiana.net/events/2027/01/the-springers-and-red-house",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.thelouisiana.net/events/2027/01/the-springers-and-red-house",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "The Springers",
+        "Red House"
+      ],
+      "sourceGenres": [
+        "Blues",
+        "Jazz",
+        "Rock"
+      ],
+      "performerNames": [
+        "The Springers",
+        "Red House"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "",
+      "eventDescriptionFetched": false,
+      "eventDescriptionVersion": 6,
+      "eventDescriptionAttempts": 0,
+      "genreSourceType": "manual",
+      "firstSeenAt": "2027-01-01T11:05:00+00:00"
     },
     {
       "name": "Black Veil Brides",
@@ -2312,6 +2392,42 @@
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
     },
     {
+      "name": "COWBOY HUNTERS",
+      "genres": [
+        "Rock"
+      ],
+      "date": "2027-01-17",
+      "venue": "The Louisiana",
+      "tickets": "Sold out",
+      "url": "https://www.thelouisiana.net/events/2027/01/cowboy-hunters",
+      "status": "SOLD OUT",
+      "eventPages": [
+        {
+          "url": "https://www.thelouisiana.net/events/2027/01/cowboy-hunters",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Cowboy Hunters",
+        "Bad Gravy"
+      ],
+      "sourceGenres": [
+        "Rock"
+      ],
+      "performerNames": [
+        "Cowboy Hunters",
+        "Bad Gravy"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "",
+      "eventDescriptionFetched": false,
+      "eventDescriptionVersion": 6,
+      "eventDescriptionAttempts": 0,
+      "genreSourceType": "manual",
+      "firstSeenAt": "2027-01-01T11:05:00+00:00"
+    },
+    {
       "name": "Caleb Caudle",
       "genres": [
         "Indie"
@@ -2820,6 +2936,37 @@
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
     },
     {
+      "name": "dBs",
+      "genres": [
+        "Various"
+      ],
+      "date": "2027-01-21",
+      "venue": "Exchange",
+      "tickets": "£4",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-21-jan-phase-1-dbs-live-169117",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-21-jan-phase-1-dbs-live-169117",
+          "type": "listing"
+        }
+      ],
+      "artists": [
+        "dBs"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescriptionAttempts": 6,
+      "eventDescription": "Buy dBs tickets directly from their Bristol gig promoter for 0p+0p. Passes valid Thursday 21st January at Exchange in Bristol. Phase 1: dBs Live @ Exchange Real talent. Real loud. Real sound. A night of emerging talent from dBs Institute, come down and experience a taste of the sound coming from one of the UK Real talent. Real loud. Real sound. A night of emerging talent from dBs Institute A gig held at Exchange on Thursday 21st January . The event starts at 19:15 . Phase 1: dBs Live @ Exchange Real talent. Real loud. Real sound. A night of emerging talent from dBs Institute, come down and experience a taste of the sound coming from one of the UK's leading music universities. Hand-picked from auditions, these are original tracks, bold covers and sets from artists who are stepping into the music industry. Doors at 7, with 7 artists scheduled to perform. This is also the first-ever dBs Live, an exciting new event which will be returning regularly with new talent. Be there from the start. Free entry for all dBs students, please make sure you have your student ID card present upon entry. £4 for the public Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact [email protected]",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 4,
+      "genreSourceType": "legacy",
+      "pageDiscoveryCheckedAt": "2026-12-25T12:12:34.449543+00:00",
+      "firstSeenAt": "2026-12-25T12:18:24+00:00"
+    },
+    {
       "name": "RUSH Night 01 - Leo Hall & The Red Aces + SUPPORT",
       "genres": [
         "Indie"
@@ -2847,37 +2994,6 @@
       "genreEtAl": false,
       "eventDescriptionAttempts": 6,
       "eventDescription": "Buy RUSH Night 01 - Leo Hall & The Red Aces + SUPPORT tickets directly from their Bristol gig promoter for £5+50p. Passes valid Thursday 21st January at Exchange in Bristol. This is the first of a new series we RUSH! Night 01 kicks off our new live series, putting the best up-and-coming bands on one bill. Come early and be down the front from the beginning!. A gig held at Exchange on Thursday 21st January . The event starts at 19:30 . This is the first of a new series we're calling RUSH! Nights ✨ RUSH! puts on live nights for grassroots bands across Bristol and the South West. Every line-up is picked by us because we rate the bands, not because someone paid to be on it. No pay-to-play, ever. The bands on this bill get a fair share of the door, agreed before the night. These nights are for anyone who loves live music in small rooms. Maybe you already follow the local scene. Maybe you're looking for your next favourite band. Or maybe you just want a good night out that doesn't cost a fortune. Come early, catch every act, and see some bands before everyone else does. ✨ Every ticket you buy goes straight back into the scene: the bands, the venue, and the next night ✨ Here's who's playing: LEO HALL & THE RED ACES Hailing from North London, Leo’s music puts a modern, pop-affected twist on a classic ‘70s vibe. Alongside his band, The Red Aces, his live show will have you both dancing around to energetic tunes and hit in the feels by more introspective songs. He plans to release his debut EP sometime in 2027, with singles from the EP released in anticipation. A CALL FROM TOMORROW A Call From Tomorrow is a duo band based in Wiltshire and Somerset. Their dynamic sounds and vulnerable lyrics create an indie pop blend of thoughtful tracks, with a sprinkle of country. HARBOURSIDE Harbourside are a 4-piece band, creating music with wide influences such as jazz, latin beats, bossa nova and indie-pop. With beautiful guitar harmonies, intricate drumbeats and unconventional bass lines, we'd love to take you on a journey with us! A RUSH! Promotions Event",
-      "eventDescriptionFetched": true,
-      "eventDescriptionVersion": 4,
-      "genreSourceType": "legacy",
-      "pageDiscoveryCheckedAt": "2026-12-25T12:12:34.449543+00:00",
-      "firstSeenAt": "2026-12-25T12:18:24+00:00"
-    },
-    {
-      "name": "dBs",
-      "genres": [
-        "Various"
-      ],
-      "date": "2027-01-21",
-      "venue": "Exchange",
-      "tickets": "£4",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-21-jan-phase-1-dbs-live-169117",
-      "status": "",
-      "eventPages": [
-        {
-          "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-21-jan-phase-1-dbs-live-169117",
-          "type": "listing"
-        }
-      ],
-      "artists": [
-        "dBs"
-      ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false,
-      "eventDescriptionAttempts": 6,
-      "eventDescription": "Buy dBs tickets directly from their Bristol gig promoter for 0p+0p. Passes valid Thursday 21st January at Exchange in Bristol. Phase 1: dBs Live @ Exchange Real talent. Real loud. Real sound. A night of emerging talent from dBs Institute, come down and experience a taste of the sound coming from one of the UK Real talent. Real loud. Real sound. A night of emerging talent from dBs Institute A gig held at Exchange on Thursday 21st January . The event starts at 19:15 . Phase 1: dBs Live @ Exchange Real talent. Real loud. Real sound. A night of emerging talent from dBs Institute, come down and experience a taste of the sound coming from one of the UK's leading music universities. Hand-picked from auditions, these are original tracks, bold covers and sets from artists who are stepping into the music industry. Doors at 7, with 7 artists scheduled to perform. This is also the first-ever dBs Live, an exciting new event which will be returning regularly with new talent. Be there from the start. Free entry for all dBs students, please make sure you have your student ID card present upon entry. £4 for the public Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact [email protected]",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
       "genreSourceType": "legacy",
@@ -2988,6 +3104,42 @@
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00",
       "pageDiscoveryCheckedAt": "2026-12-25T12:18:46.326862+00:00"
+    },
+    {
+      "name": "BURR ISLAND",
+      "genres": [
+        "Folk",
+        "Indie"
+      ],
+      "date": "2027-01-21",
+      "venue": "The Louisiana",
+      "tickets": "£12 + booking fee",
+      "url": "https://www.thelouisiana.net/events/2027/01/burr-island",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.thelouisiana.net/events/2027/01/burr-island",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Burr Island"
+      ],
+      "sourceGenres": [
+        "Folk",
+        "Indie"
+      ],
+      "performerNames": [
+        "Burr Island"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "",
+      "eventDescriptionFetched": false,
+      "eventDescriptionVersion": 6,
+      "eventDescriptionAttempts": 0,
+      "genreSourceType": "manual",
+      "firstSeenAt": "2027-01-01T11:05:00+00:00"
     },
     {
       "name": "Too Many Zooz",
@@ -3265,6 +3417,42 @@
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00",
       "pageDiscoveryCheckedAt": "2026-12-25T12:18:46.326862+00:00"
+    },
+    {
+      "name": "DAVID RAMIREZ",
+      "genres": [
+        "Folk",
+        "Singer-songwriter"
+      ],
+      "date": "2027-01-22",
+      "venue": "The Louisiana",
+      "tickets": "£22.50 + booking fee",
+      "url": "https://www.thelouisiana.net/events/2027/01/david-ramirez",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.thelouisiana.net/events/2027/01/david-ramirez",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "David Ramirez"
+      ],
+      "sourceGenres": [
+        "Folk",
+        "Singer-songwriter"
+      ],
+      "performerNames": [
+        "David Ramirez"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "",
+      "eventDescriptionFetched": false,
+      "eventDescriptionVersion": 6,
+      "eventDescriptionAttempts": 0,
+      "genreSourceType": "manual",
+      "firstSeenAt": "2027-01-01T11:05:00+00:00"
     },
     {
       "name": "Simula pres. Dance Macabre",
@@ -4055,6 +4243,42 @@
       "pageDiscoveryCheckedAt": "2026-12-25T18:46:04.815092+00:00"
     },
     {
+      "name": "TV PRIEST",
+      "genres": [
+        "Post-punk",
+        "Alternative"
+      ],
+      "date": "2027-01-25",
+      "venue": "The Louisiana",
+      "tickets": "£14 + booking fee",
+      "url": "https://www.thelouisiana.net/events/2027/01/tv-priest",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.thelouisiana.net/events/2027/01/tv-priest",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "TV Priest"
+      ],
+      "sourceGenres": [
+        "Post-punk",
+        "Alternative"
+      ],
+      "performerNames": [
+        "TV Priest"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "",
+      "eventDescriptionFetched": false,
+      "eventDescriptionVersion": 6,
+      "eventDescriptionAttempts": 0,
+      "genreSourceType": "manual",
+      "firstSeenAt": "2027-01-01T11:05:00+00:00"
+    },
+    {
       "name": "Emeli Sandé",
       "genres": [
         "Soul"
@@ -4565,6 +4789,42 @@
       "pageDiscoveryCheckedAt": "2026-12-26T10:34:48.968911+00:00"
     },
     {
+      "name": "MIKAELA DAVIS",
+      "genres": [
+        "Folk",
+        "Indie"
+      ],
+      "date": "2027-01-28",
+      "venue": "The Louisiana",
+      "tickets": "£20 + booking fee",
+      "url": "https://www.thelouisiana.net/events/2027/01/mikaela-davis",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.thelouisiana.net/events/2027/01/mikaela-davis",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Mikaela Davis"
+      ],
+      "sourceGenres": [
+        "Folk",
+        "Indie"
+      ],
+      "performerNames": [
+        "Mikaela Davis"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "",
+      "eventDescriptionFetched": false,
+      "eventDescriptionVersion": 6,
+      "eventDescriptionAttempts": 0,
+      "genreSourceType": "manual",
+      "firstSeenAt": "2027-01-01T11:05:00+00:00"
+    },
+    {
       "name": "Keywest",
       "genres": [
         "Pop"
@@ -4730,6 +4990,46 @@
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00",
       "pageDiscoveryCheckedAt": "2026-12-26T18:40:52.591159+00:00"
+    },
+    {
+      "name": "THE SCUTTLERS",
+      "genres": [
+        "Alternative rock",
+        "Art rock"
+      ],
+      "date": "2027-01-29",
+      "venue": "The Louisiana",
+      "tickets": "£10.50 + booking fee",
+      "url": "https://www.thelouisiana.net/events/2027/01/the-scuttlers",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.thelouisiana.net/events/2027/01/the-scuttlers",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "The Scuttlers",
+        "Uncle Junior",
+        "Boxer"
+      ],
+      "sourceGenres": [
+        "Alternative rock",
+        "Art rock"
+      ],
+      "performerNames": [
+        "The Scuttlers",
+        "Uncle Junior",
+        "Boxer"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "",
+      "eventDescriptionFetched": false,
+      "eventDescriptionVersion": 6,
+      "eventDescriptionAttempts": 0,
+      "genreSourceType": "manual",
+      "firstSeenAt": "2027-01-01T11:05:00+00:00"
     },
     {
       "name": "Fujiya Miyagi",
@@ -5486,6 +5786,42 @@
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
     },
     {
+      "name": "WALT DISCO",
+      "genres": [
+        "Indie",
+        "Synth-pop"
+      ],
+      "date": "2027-01-31",
+      "venue": "The Louisiana",
+      "tickets": "£14 + booking fee",
+      "url": "https://www.thelouisiana.net/events/2027/01/walt-disco",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.thelouisiana.net/events/2027/01/walt-disco",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Walt Disco"
+      ],
+      "sourceGenres": [
+        "Indie",
+        "Synth-pop"
+      ],
+      "performerNames": [
+        "Walt Disco"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "",
+      "eventDescriptionFetched": false,
+      "eventDescriptionVersion": 6,
+      "eventDescriptionAttempts": 0,
+      "genreSourceType": "manual",
+      "firstSeenAt": "2027-01-01T11:05:00+00:00"
+    },
+    {
       "name": "Head Cloud",
       "genres": [
         "Hardcore"
@@ -5886,6 +6222,50 @@
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00",
       "pageDiscoveryCheckedAt": "2026-12-27T10:35:14.728102+00:00"
+    },
+    {
+      "name": "LOCAL MOTION II",
+      "genres": [
+        "Indie",
+        "Alternative rock",
+        "Punk"
+      ],
+      "date": "2027-02-04",
+      "venue": "The Louisiana",
+      "tickets": "£6 + booking fee",
+      "url": "https://www.thelouisiana.net/events/2027/02/local-motion-ii",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.thelouisiana.net/events/2027/02/local-motion-ii",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Mortimer",
+        "Strange Alliance",
+        "Illegal Seagull",
+        "Sawdust"
+      ],
+      "sourceGenres": [
+        "Indie",
+        "Alternative rock",
+        "Punk"
+      ],
+      "performerNames": [
+        "Mortimer",
+        "Strange Alliance",
+        "Illegal Seagull",
+        "Sawdust"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "",
+      "eventDescriptionFetched": false,
+      "eventDescriptionVersion": 6,
+      "eventDescriptionAttempts": 0,
+      "genreSourceType": "manual",
+      "firstSeenAt": "2027-01-01T11:05:00+00:00"
     },
     {
       "name": "Slow Pulp",
@@ -7215,6 +7595,44 @@
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00",
       "pageDiscoveryCheckedAt": "2026-12-28T10:53:18.426584+00:00"
+    },
+    {
+      "name": "OUR MAN IN THE FIELD",
+      "genres": [
+        "Folk",
+        "Country",
+        "Singer-songwriter"
+      ],
+      "date": "2027-02-11",
+      "venue": "The Louisiana",
+      "tickets": "£15 + booking fee",
+      "url": "https://www.thelouisiana.net/events/2027/02/our-man-in-the-field",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.thelouisiana.net/events/2027/02/our-man-in-the-field",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Our Man In The Field"
+      ],
+      "sourceGenres": [
+        "Folk",
+        "Country",
+        "Singer-songwriter"
+      ],
+      "performerNames": [
+        "Our Man In The Field"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "",
+      "eventDescriptionFetched": false,
+      "eventDescriptionVersion": 6,
+      "eventDescriptionAttempts": 0,
+      "genreSourceType": "manual",
+      "firstSeenAt": "2027-01-01T11:05:00+00:00"
     },
     {
       "name": "Show Me The Body",
@@ -8940,6 +9358,42 @@
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
     },
     {
+      "name": "AFFLECKS PALACE",
+      "genres": [
+        "Indie",
+        "Rock"
+      ],
+      "date": "2027-02-20",
+      "venue": "The Louisiana",
+      "tickets": "£16 + booking fee",
+      "url": "https://www.thelouisiana.net/events/2027/02/afflecks-palace",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.thelouisiana.net/events/2027/02/afflecks-palace",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Afflecks Palace"
+      ],
+      "sourceGenres": [
+        "Indie",
+        "Rock"
+      ],
+      "performerNames": [
+        "Afflecks Palace"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "",
+      "eventDescriptionFetched": false,
+      "eventDescriptionVersion": 6,
+      "eventDescriptionAttempts": 0,
+      "genreSourceType": "manual",
+      "firstSeenAt": "2027-01-01T11:05:00+00:00"
+    },
+    {
       "name": "Bis",
       "genres": [
         "Indie"
@@ -9726,6 +10180,44 @@
       "pageDiscoveryCheckedAt": "2026-12-30T10:46:01.928738+00:00"
     },
     {
+      "name": "REVENANT",
+      "genres": [
+        "Rock",
+        "Alternative"
+      ],
+      "date": "2027-02-26",
+      "venue": "The Louisiana",
+      "tickets": "£12.50 + booking fee",
+      "url": "https://www.thelouisiana.net/events/2027/02/revenant",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.thelouisiana.net/events/2027/02/revenant",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Revenant",
+        "Departed"
+      ],
+      "sourceGenres": [
+        "Rock",
+        "Alternative"
+      ],
+      "performerNames": [
+        "Revenant",
+        "Departed"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "",
+      "eventDescriptionFetched": false,
+      "eventDescriptionVersion": 6,
+      "eventDescriptionAttempts": 0,
+      "genreSourceType": "manual",
+      "firstSeenAt": "2027-01-01T11:05:00+00:00"
+    },
+    {
       "name": "Iceage",
       "genres": [
         "Indie"
@@ -9899,6 +10391,42 @@
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00",
       "pageDiscoveryCheckedAt": "2026-12-30T10:46:01.928738+00:00"
+    },
+    {
+      "name": "THE SLOW COUNTRY",
+      "genres": [
+        "Folk",
+        "Country"
+      ],
+      "date": "2027-02-27",
+      "venue": "The Louisiana",
+      "tickets": "£12 + booking fee",
+      "url": "https://www.thelouisiana.net/events/2027/02/the-slow-country",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.thelouisiana.net/events/2027/02/the-slow-country",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "The Slow Country"
+      ],
+      "sourceGenres": [
+        "Folk",
+        "Country"
+      ],
+      "performerNames": [
+        "The Slow Country"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "",
+      "eventDescriptionFetched": false,
+      "eventDescriptionVersion": 6,
+      "eventDescriptionAttempts": 0,
+      "genreSourceType": "manual",
+      "firstSeenAt": "2027-01-01T11:05:00+00:00"
     },
     {
       "name": "Scientist",
@@ -10402,6 +10930,42 @@
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00",
       "pageDiscoveryCheckedAt": "2026-12-30T18:48:52.027517+00:00"
+    },
+    {
+      "name": "8LANCO",
+      "genres": [
+        "Pop",
+        "Singer-songwriter"
+      ],
+      "date": "2027-03-04",
+      "venue": "The Louisiana",
+      "tickets": "£12.50 + booking fee",
+      "url": "https://www.thelouisiana.net/events/2027/03/8lanco",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.thelouisiana.net/events/2027/03/8lanco",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "8lanco"
+      ],
+      "sourceGenres": [
+        "Pop",
+        "Singer-songwriter"
+      ],
+      "performerNames": [
+        "8lanco"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "",
+      "eventDescriptionFetched": false,
+      "eventDescriptionVersion": 6,
+      "eventDescriptionAttempts": 0,
+      "genreSourceType": "manual",
+      "firstSeenAt": "2027-01-01T11:05:00+00:00"
     },
     {
       "name": "Black Water County",
@@ -11791,6 +12355,42 @@
       "eventDescriptionSourceUrl": "https://www.gigantic.com/solemn-brigham-tickets/bristol-thekla/2027-03-13-18-30",
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
+    },
+    {
+      "name": "SLOWLY SLOWLY",
+      "genres": [
+        "Alternative rock",
+        "Indie"
+      ],
+      "date": "2027-03-14",
+      "venue": "The Louisiana",
+      "tickets": "£17 + booking fee",
+      "url": "https://www.thelouisiana.net/events/2027/03/slowly-slowly",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.thelouisiana.net/events/2027/03/slowly-slowly",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Slowly Slowly"
+      ],
+      "sourceGenres": [
+        "Alternative rock",
+        "Indie"
+      ],
+      "performerNames": [
+        "Slowly Slowly"
+      ],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "",
+      "eventDescriptionFetched": false,
+      "eventDescriptionVersion": 6,
+      "eventDescriptionAttempts": 0,
+      "genreSourceType": "manual",
+      "firstSeenAt": "2027-01-01T11:05:00+00:00"
     },
     {
       "name": "Iglu & Hartly",
@@ -18056,5 +18656,10 @@
   "sourceErrors": [],
   "pageDiscoveryChecked": 12,
   "pageDiscoveryAdded": 0,
-  "eventsWithMultipleEventPages": 60
+  "eventsWithMultipleEventPages": 60,
+  "manualResearchAt": "2027-01-01T11:05:00+00:00",
+  "manualResearchSources": [
+    "https://www.thelouisiana.net/events/2027"
+  ],
+  "manualResearchEventsAdded": 16
 }
