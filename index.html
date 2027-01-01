@@ -2189,7 +2189,15 @@
               const option = document.createElement('option');
               option.value = page.url;
               const host = new URL(page.url).hostname.replace(/^www\./, '').replace(/^([^.]+)\..+$/, '$1');
-              const provider = host.charAt(0).toUpperCase() + host.slice(1);
+              const provider = ({
+                gigantic: 'Gigantic',
+                headfirstbristol: 'Headfirst',
+                dice: 'DICE',
+                skiddle: 'Skiddle',
+                ticketmaster: 'Ticketmaster',
+                seetickets: 'See Tickets',
+                eventbrite: 'Eventbrite'
+              })[host] || host.charAt(0).toUpperCase() + host.slice(1);
               let purpose;
               if (page.type === 'ticket') purpose = 'Buy tickets';
               else if (page.type === 'listing') {
