@@ -2173,9 +2173,26 @@
             pages.forEach(page => {
               const option = document.createElement('option');
               option.value = page.url;
-              const host = new URL(page.url).hostname.replace(/^www\./, '');
-              const type = ({ artist: 'Artist', promoter: 'Promoter', venue: 'Venue', ticket: 'Tickets', listing: 'Event listing' })[page.type] || 'Event page';
-              option.textContent = type + ' — ' + host;
+              const parsed = new URL(page.url);
+              const host = parsed.hostname.replace(/^www\\./, '');
+              const parts = parsed.pathname.split('/').filter(Boolean);
+              const slug = (parts[parts.length - 1] || host)
+                .replace(/[-_]+/g, ' ')
+                .replace(/\\b[a-z]/g, c => c.toUpperCase());
+              let label;
+              if (page.type === 'listing') {
+                label = parts.length <= 2
+                  ? 'Venue/listing page — ' + slug
+                  : 'Event listing — ' + slug;
+              } else if (page.type === 'ticket') {
+                label = parts.length <= 2
+                  ? 'Ticket listings — ' + slug
+                  : 'Tickets — ' + slug;
+              } else {
+                const type = ({ artist: 'Artist', promoter: 'Promoter', venue: 'Venue' })[page.type] || 'Event page';
+                label = type + ' — ' + host;
+              }
+              option.textContent = label;
               select.append(option);
             });
             select.addEventListener('change', () => {
