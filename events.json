@@ -1349,6 +1349,41 @@
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
     },
     {
+      "name": "Black Veil Brides",
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "date": "2027-01-12",
+      "venue": "The Prospect Building",
+      "tickets": "Not announced",
+      "url": "https://www.theprospectbuilding.com/all-events/black-veil-brides",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.theprospectbuilding.com/all-events/black-veil-brides",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Black Veil Brides"
+      ],
+      "sourceGenres": [
+        "Metal",
+        "Rock"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "With The Funeral Portrait and THE HOWLING.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
+    },
+    {
       "name": "BLUE TOUCH PAPER HEADLINE",
       "genres": [
         "Alternative rock"
@@ -2896,6 +2931,37 @@
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
     },
     {
+      "name": "dBs",
+      "genres": [
+        "Various"
+      ],
+      "date": "2027-01-21",
+      "venue": "Exchange",
+      "tickets": "£4",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-21-jan-phase-1-dbs-live-169117",
+      "status": "",
+      "eventPages": [
+        {
+          "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-21-jan-phase-1-dbs-live-169117",
+          "type": "listing"
+        }
+      ],
+      "artists": [
+        "dBs"
+      ],
+      "sourceGenres": [],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescriptionAttempts": 6,
+      "eventDescription": "Buy dBs tickets directly from their Bristol gig promoter for 0p+0p. Passes valid Thursday 21st January at Exchange in Bristol. Phase 1: dBs Live @ Exchange Real talent. Real loud. Real sound. A night of emerging talent from dBs Institute, come down and experience a taste of the sound coming from one of the UK Real talent. Real loud. Real sound. A night of emerging talent from dBs Institute A gig held at Exchange on Thursday 21st January . The event starts at 19:15 . Phase 1: dBs Live @ Exchange Real talent. Real loud. Real sound. A night of emerging talent from dBs Institute, come down and experience a taste of the sound coming from one of the UK's leading music universities. Hand-picked from auditions, these are original tracks, bold covers and sets from artists who are stepping into the music industry. Doors at 7, with 7 artists scheduled to perform. This is also the first-ever dBs Live, an exciting new event which will be returning regularly with new talent. Be there from the start. Free entry for all dBs students, please make sure you have your student ID card present upon entry. £4 for the public Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact [email protected]",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 4,
+      "genreSourceType": "legacy",
+      "pageDiscoveryCheckedAt": "2026-12-25T12:12:34.449543+00:00",
+      "firstSeenAt": "2026-12-25T12:18:24+00:00"
+    },
+    {
       "name": "RUSH Night 01 - Leo Hall & The Red Aces + SUPPORT",
       "genres": [
         "Indie"
@@ -2923,37 +2989,6 @@
       "genreEtAl": false,
       "eventDescriptionAttempts": 6,
       "eventDescription": "Buy RUSH Night 01 - Leo Hall & The Red Aces + SUPPORT tickets directly from their Bristol gig promoter for £5+50p. Passes valid Thursday 21st January at Exchange in Bristol. This is the first of a new series we RUSH! Night 01 kicks off our new live series, putting the best up-and-coming bands on one bill. Come early and be down the front from the beginning!. A gig held at Exchange on Thursday 21st January . The event starts at 19:30 . This is the first of a new series we're calling RUSH! Nights ✨ RUSH! puts on live nights for grassroots bands across Bristol and the South West. Every line-up is picked by us because we rate the bands, not because someone paid to be on it. No pay-to-play, ever. The bands on this bill get a fair share of the door, agreed before the night. These nights are for anyone who loves live music in small rooms. Maybe you already follow the local scene. Maybe you're looking for your next favourite band. Or maybe you just want a good night out that doesn't cost a fortune. Come early, catch every act, and see some bands before everyone else does. ✨ Every ticket you buy goes straight back into the scene: the bands, the venue, and the next night ✨ Here's who's playing: LEO HALL & THE RED ACES Hailing from North London, Leo’s music puts a modern, pop-affected twist on a classic ‘70s vibe. Alongside his band, The Red Aces, his live show will have you both dancing around to energetic tunes and hit in the feels by more introspective songs. He plans to release his debut EP sometime in 2027, with singles from the EP released in anticipation. A CALL FROM TOMORROW A Call From Tomorrow is a duo band based in Wiltshire and Somerset. Their dynamic sounds and vulnerable lyrics create an indie pop blend of thoughtful tracks, with a sprinkle of country. HARBOURSIDE Harbourside are a 4-piece band, creating music with wide influences such as jazz, latin beats, bossa nova and indie-pop. With beautiful guitar harmonies, intricate drumbeats and unconventional bass lines, we'd love to take you on a journey with us! A RUSH! Promotions Event",
-      "eventDescriptionFetched": true,
-      "eventDescriptionVersion": 4,
-      "genreSourceType": "legacy",
-      "pageDiscoveryCheckedAt": "2026-12-25T12:12:34.449543+00:00",
-      "firstSeenAt": "2026-12-25T12:18:24+00:00"
-    },
-    {
-      "name": "dBs",
-      "genres": [
-        "Various"
-      ],
-      "date": "2027-01-21",
-      "venue": "Exchange",
-      "tickets": "£4",
-      "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-21-jan-phase-1-dbs-live-169117",
-      "status": "",
-      "eventPages": [
-        {
-          "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-21-jan-phase-1-dbs-live-169117",
-          "type": "listing"
-        }
-      ],
-      "artists": [
-        "dBs"
-      ],
-      "sourceGenres": [],
-      "performerNames": [],
-      "otherGenres": [],
-      "genreEtAl": false,
-      "eventDescriptionAttempts": 6,
-      "eventDescription": "Buy dBs tickets directly from their Bristol gig promoter for 0p+0p. Passes valid Thursday 21st January at Exchange in Bristol. Phase 1: dBs Live @ Exchange Real talent. Real loud. Real sound. A night of emerging talent from dBs Institute, come down and experience a taste of the sound coming from one of the UK Real talent. Real loud. Real sound. A night of emerging talent from dBs Institute A gig held at Exchange on Thursday 21st January . The event starts at 19:15 . Phase 1: dBs Live @ Exchange Real talent. Real loud. Real sound. A night of emerging talent from dBs Institute, come down and experience a taste of the sound coming from one of the UK's leading music universities. Hand-picked from auditions, these are original tracks, bold covers and sets from artists who are stepping into the music industry. Doors at 7, with 7 artists scheduled to perform. This is also the first-ever dBs Live, an exciting new event which will be returning regularly with new talent. Be there from the start. Free entry for all dBs students, please make sure you have your student ID card present upon entry. £4 for the public Exchange has a small ramp entrance from the street. Our bar and main event space are on the ground floor with level access throughout and we have an accessible toilet. If you need any other info on accessibility, please contact [email protected]",
       "eventDescriptionFetched": true,
       "eventDescriptionVersion": 4,
       "genreSourceType": "legacy",
@@ -3101,6 +3136,41 @@
       "eventDescriptionSourceUrl": "https://www.gigantic.com/too-many-zooz-tickets/bristol-thekla/2027-01-21-19-00",
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
+    },
+    {
+      "name": "Madra Salach",
+      "genres": [
+        "Folk",
+        "Irish folk"
+      ],
+      "date": "2027-01-21",
+      "venue": "Trinity",
+      "tickets": "£31.98 + fees",
+      "url": "https://www.trinitybristol.org.uk/whats-on/2027/madra-salach",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.trinitybristol.org.uk/whats-on/2027/madra-salach",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Madra Salach"
+      ],
+      "sourceGenres": [
+        "Folk",
+        "Irish folk"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "SOLD OUT — official venue page confirms sold out. Contemporary Irish folk.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
     },
     {
       "name": "MASH ☻ Leo Alys + Marta-Liisa + Seb Waters",
@@ -3275,6 +3345,41 @@
       "pageDiscoveryCheckedAt": "2026-12-25T12:18:46.326862+00:00"
     },
     {
+      "name": "Simula pres. Dance Macabre",
+      "genres": [
+        "Drum and bass",
+        "Electronic"
+      ],
+      "date": "2027-01-22",
+      "venue": "The Prospect Building",
+      "tickets": "Not announced",
+      "url": "https://www.theprospectbuilding.com/all-events/simula",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.theprospectbuilding.com/all-events/simula",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Simula pres. Dance Macabre"
+      ],
+      "sourceGenres": [
+        "Drum and bass",
+        "Electronic"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "Crane room; drum and bass and 140 club night.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
+    },
+    {
       "name": "Mechanical Animal",
       "genres": [
         "Alternative"
@@ -3310,6 +3415,41 @@
       "eventDescriptionSourceUrl": "https://www.gigantic.com/mechanical-animal-tickets/bristol-thekla/2027-01-22-18-30",
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
+    },
+    {
+      "name": "CHVRCHES: Album Release Show",
+      "genres": [
+        "Synth-pop",
+        "Electronic"
+      ],
+      "date": "2027-01-22",
+      "venue": "Trinity",
+      "tickets": "From £28 + fees",
+      "url": "https://www.trinitybristol.org.uk/whats-on/2027/chvrches-album-release-show",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.trinitybristol.org.uk/whats-on/2027/chvrches-album-release-show",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "CHVRCHES: Album Release Show"
+      ],
+      "sourceGenres": [
+        "Synth-pop",
+        "Electronic"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "SOLD OUT — official venue page confirms sold out. Album-release performance.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
     },
     {
       "name": "A Nashville Country Experience",
@@ -4097,6 +4237,41 @@
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
     },
     {
+      "name": "Ashley Cooke",
+      "genres": [
+        "Country",
+        "Pop"
+      ],
+      "date": "2027-01-26",
+      "venue": "Trinity",
+      "tickets": "£25 + fees",
+      "url": "https://www.trinitybristol.org.uk/whats-on/2027/ashley-cooke",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.trinitybristol.org.uk/whats-on/2027/ashley-cooke",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Ashley Cooke"
+      ],
+      "sourceGenres": [
+        "Country",
+        "Pop"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "Country singer-songwriter, with support from Niamh McCrystal.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
+    },
+    {
       "name": "CEEBO",
       "genres": [
         "Hip-hop"
@@ -4633,6 +4808,41 @@
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
     },
     {
+      "name": "Dry Jan Sober Rave with Bristol Sober Spaces X Trinity",
+      "genres": [
+        "Drum and bass",
+        "Electronic"
+      ],
+      "date": "2027-01-29",
+      "venue": "Trinity",
+      "tickets": "From £6 + fees",
+      "url": "https://www.trinitybristol.org.uk/whats-on/2027/dry-jan-sober-rave-with-bristol-sober-spaces-x-trinity",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.trinitybristol.org.uk/whats-on/2027/dry-jan-sober-rave-with-bristol-sober-spaces-x-trinity",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Dry Jan Sober Rave with Bristol Sober Spaces X Trinity"
+      ],
+      "sourceGenres": [
+        "Drum and bass",
+        "Electronic"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "Sober rave; drum and bass night. Headline act TBA.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
+    },
+    {
       "name": "This Is The Kit",
       "genres": [
         "Folk"
@@ -4912,6 +5122,41 @@
       "pageDiscoveryCheckedAt": "2026-12-26T18:40:52.591159+00:00"
     },
     {
+      "name": "Shing02 + Special Guests",
+      "genres": [
+        "Hip-hop",
+        "Rap"
+      ],
+      "date": "2027-01-30",
+      "venue": "The Prospect Building",
+      "tickets": "Not announced",
+      "url": "https://www.theprospectbuilding.com/all-events/shing02",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.theprospectbuilding.com/all-events/shing02",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Shing02 + Special Guests"
+      ],
+      "sourceGenres": [
+        "Hip-hop",
+        "Rap"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "Live Luv(sic) Hexalogy Tour performance.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
+    },
+    {
       "name": "BALTHVS",
       "genres": [
         "Psychedelic"
@@ -4951,6 +5196,41 @@
       "eventDescriptionSourceUrl": "https://www.gigantic.com/balthvs-tickets/bristol-thekla/2027-01-30-18-30",
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
+    },
+    {
+      "name": "Planet Shroom: Neo Shaman & Abiotiq",
+      "genres": [
+        "Psytrance",
+        "Electronic"
+      ],
+      "date": "2027-01-30",
+      "venue": "Trinity",
+      "tickets": "£25 + fees",
+      "url": "https://www.trinitybristol.org.uk/whats-on/2027/planet-shroom-neo-shaman-abiotiq",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.trinitybristol.org.uk/whats-on/2027/planet-shroom-neo-shaman-abiotiq",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Planet Shroom: Neo Shaman & Abiotiq"
+      ],
+      "sourceGenres": [
+        "Psytrance",
+        "Electronic"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "Psytrance club night.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
     },
     {
       "name": "José González",
@@ -5621,6 +5901,41 @@
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
     },
     {
+      "name": "corto.alto",
+      "genres": [
+        "Jazz",
+        "Electronic"
+      ],
+      "date": "2027-02-04",
+      "venue": "Trinity",
+      "tickets": "£20 + fees",
+      "url": "https://www.trinitybristol.org.uk/whats-on/2027/corto.alto",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.trinitybristol.org.uk/whats-on/2027/corto.alto",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "corto.alto"
+      ],
+      "sourceGenres": [
+        "Jazz",
+        "Electronic"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "Contemporary jazz.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
+    },
+    {
       "name": "Ex-Presidents play Nirvana Unplugged + Nevermind",
       "genres": [
         "Various"
@@ -5835,6 +6150,41 @@
       "pageDiscoveryCheckedAt": "2026-12-27T10:35:14.728102+00:00"
     },
     {
+      "name": "Mozey: Cowboys In Space",
+      "genres": [
+        "Drum and bass",
+        "Electronic"
+      ],
+      "date": "2027-02-05",
+      "venue": "The Prospect Building",
+      "tickets": "Not announced",
+      "url": "https://www.theprospectbuilding.com/all-events/mozey-cowboys-in-space",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.theprospectbuilding.com/all-events/mozey-cowboys-in-space",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Mozey: Cowboys In Space"
+      ],
+      "sourceGenres": [
+        "Drum and bass",
+        "Electronic"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "Crane room club show.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
+    },
+    {
       "name": "Anthony Gomes",
       "genres": [
         "Blues"
@@ -5870,6 +6220,41 @@
       "eventDescriptionSourceUrl": "https://www.gigantic.com/anthony-gomes-tickets/bristol-thekla/2027-02-05-18-00",
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
+    },
+    {
+      "name": "Haken",
+      "genres": [
+        "Metal",
+        "Progressive rock"
+      ],
+      "date": "2027-02-05",
+      "venue": "Trinity",
+      "tickets": "£30 + fees",
+      "url": "https://www.trinitybristol.org.uk/whats-on/2027/haken",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.trinitybristol.org.uk/whats-on/2027/haken",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Haken"
+      ],
+      "sourceGenres": [
+        "Metal",
+        "Progressive rock"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "Progressive metal and rock; support from Ihlo and Black Orchid Empire.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
     },
     {
       "name": "Hey Pixies",
@@ -5938,6 +6323,41 @@
       "pageDiscoveryCheckedAt": "2026-12-27T10:35:14.728102+00:00"
     },
     {
+      "name": "Patrick Topping",
+      "genres": [
+        "Techno",
+        "House"
+      ],
+      "date": "2027-02-06",
+      "venue": "The Prospect Building",
+      "tickets": "Not announced",
+      "url": "https://www.theprospectbuilding.com/all-events/patrick-topping",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.theprospectbuilding.com/all-events/patrick-topping",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Patrick Topping"
+      ],
+      "sourceGenres": [
+        "Techno",
+        "House"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "Crane room club show; supporting line-up TBA.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
+    },
+    {
       "name": "Definitely Oasis",
       "genres": [
         "Tribute"
@@ -5983,6 +6403,41 @@
       "eventDescriptionSourceUrl": "https://www.gigantic.com/definitely-oasis-tickets/bristol-thekla/2027-02-06-18-30",
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
+    },
+    {
+      "name": "Tangerine Dream",
+      "genres": [
+        "Electronic",
+        "Ambient"
+      ],
+      "date": "2027-02-06",
+      "venue": "Trinity",
+      "tickets": "£35 + fees",
+      "url": "https://www.trinitybristol.org.uk/whats-on/2027/tangerine-dream",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.trinitybristol.org.uk/whats-on/2027/tangerine-dream",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Tangerine Dream"
+      ],
+      "sourceGenres": [
+        "Electronic",
+        "Ambient"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "Electronic band from Berlin.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
     },
     {
       "name": "Moscow Death Brigade",
@@ -6120,6 +6575,39 @@
       "pageDiscoveryCheckedAt": "2026-12-27T18:40:55.208788+00:00"
     },
     {
+      "name": "Massive Wagons & Terrorvision",
+      "genres": [
+        "Rock"
+      ],
+      "date": "2027-02-07",
+      "venue": "The Prospect Building",
+      "tickets": "Not announced",
+      "url": "https://www.theprospectbuilding.com/all-events/massive-wagons-terrorvision",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.theprospectbuilding.com/all-events/massive-wagons-terrorvision",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Massive Wagons & Terrorvision"
+      ],
+      "sourceGenres": [
+        "Rock"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "With The Virginmarys.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
+    },
+    {
       "name": "Pure Reason Revolution",
       "genres": [
         "Progressive"
@@ -6188,6 +6676,43 @@
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00",
       "pageDiscoveryCheckedAt": "2026-12-27T18:40:55.208788+00:00"
+    },
+    {
+      "name": "Remember Monday",
+      "genres": [
+        "Pop",
+        "Country",
+        "Folk"
+      ],
+      "date": "2027-02-08",
+      "venue": "Trinity",
+      "tickets": "£25 + fees",
+      "url": "https://www.trinitybristol.org.uk/whats-on/2027/remember-monday",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.trinitybristol.org.uk/whats-on/2027/remember-monday",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Remember Monday"
+      ],
+      "sourceGenres": [
+        "Pop",
+        "Country",
+        "Folk"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "Contemporary pop with country and folk influences.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
     },
     {
       "name": "Calling All Captains",
@@ -6491,6 +7016,41 @@
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
     },
     {
+      "name": "Gilla Band",
+      "genres": [
+        "Alternative rock",
+        "Post-punk"
+      ],
+      "date": "2027-02-10",
+      "venue": "Trinity",
+      "tickets": "£18 + fees",
+      "url": "https://www.trinitybristol.org.uk/whats-on/2027/gilla-band",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.trinitybristol.org.uk/whats-on/2027/gilla-band",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Gilla Band"
+      ],
+      "sourceGenres": [
+        "Alternative rock",
+        "Post-punk"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "SOLD OUT — official venue page confirms sold out. Alternative rock.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
+    },
+    {
       "name": "Kino Courts",
       "genres": [
         "Psychedelic"
@@ -6624,6 +7184,76 @@
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00",
       "pageDiscoveryCheckedAt": "2026-12-28T10:53:18.426584+00:00"
+    },
+    {
+      "name": "Show Me The Body",
+      "genres": [
+        "Hardcore",
+        "Punk"
+      ],
+      "date": "2027-02-11",
+      "venue": "The Prospect Building",
+      "tickets": "Not announced",
+      "url": "https://www.theprospectbuilding.com/all-events/show-me-the-body",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.theprospectbuilding.com/all-events/show-me-the-body",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Show Me The Body"
+      ],
+      "sourceGenres": [
+        "Hardcore",
+        "Punk"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "New York hardcore band.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
+    },
+    {
+      "name": "Hayden Thorpe",
+      "genres": [
+        "Indie",
+        "Art pop"
+      ],
+      "date": "2027-02-11",
+      "venue": "Trinity",
+      "tickets": "£27.50 + fees",
+      "url": "https://www.trinitybristol.org.uk/whats-on/2027/hayden-thorpe",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.trinitybristol.org.uk/whats-on/2027/hayden-thorpe",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Hayden Thorpe"
+      ],
+      "sourceGenres": [
+        "Indie",
+        "Art pop"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "Indie pop/rock; Trinity Fyfe Hall.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
     },
     {
       "name": "Pancho and Inventory",
@@ -6768,6 +7398,41 @@
       "eventDescriptionSourceUrl": "https://www.skiddle.com/gigs/Bristol-/",
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
+    },
+    {
+      "name": "Spanish Love Songs",
+      "genres": [
+        "Punk",
+        "Emo"
+      ],
+      "date": "2027-02-12",
+      "venue": "The Prospect Building",
+      "tickets": "Not announced",
+      "url": "https://www.theprospectbuilding.com/all-events/spanish-love-songs",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.theprospectbuilding.com/all-events/spanish-love-songs",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Spanish Love Songs"
+      ],
+      "sourceGenres": [
+        "Punk",
+        "Emo"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "Crane room live show.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
     },
     {
       "name": "Eve Appleton Band",
@@ -7113,6 +7778,41 @@
       "eventDescriptionSourceUrl": "https://www.gigantic.com/the-escape-the-internet-ii-tour-tickets/bristol-the-fleece/2027-02-14-18-30",
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
+    },
+    {
+      "name": "Basement",
+      "genres": [
+        "Alternative rock",
+        "Emo"
+      ],
+      "date": "2027-02-14",
+      "venue": "The Prospect Building",
+      "tickets": "Not announced",
+      "url": "https://www.theprospectbuilding.com/all-events/basement-2",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.theprospectbuilding.com/all-events/basement-2",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Basement"
+      ],
+      "sourceGenres": [
+        "Alternative rock",
+        "Emo"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "British alternative rock band.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
     },
     {
       "name": "As Everything Unfolds",
@@ -8140,6 +8840,41 @@
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
     },
     {
+      "name": "Planet V Bristol x RUN",
+      "genres": [
+        "Drum and bass",
+        "Jungle"
+      ],
+      "date": "2027-02-20",
+      "venue": "Trinity",
+      "tickets": "From £20 + fees",
+      "url": "https://www.trinitybristol.org.uk/whats-on/2027/planet-v-bristol-x-run",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.trinitybristol.org.uk/whats-on/2027/planet-v-bristol-x-run",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Planet V Bristol x RUN"
+      ],
+      "sourceGenres": [
+        "Drum and bass",
+        "Jungle"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "Jungle and drum and bass club night; line-up TBA.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
+    },
+    {
       "name": "The Bones of J.R. Jones",
       "genres": [
         "Punk"
@@ -8370,6 +9105,41 @@
       "eventDescriptionSourceUrl": "https://www.gigantic.com/corella-tickets/bristol-thekla/2027-02-23-18-00",
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00"
+    },
+    {
+      "name": "Elder",
+      "genres": [
+        "Metal",
+        "Stoner rock"
+      ],
+      "date": "2027-02-23",
+      "venue": "Trinity",
+      "tickets": "Not announced",
+      "url": "https://www.trinitybristol.org.uk/whats-on/2027/elder",
+      "status": "MISSED",
+      "eventPages": [
+        {
+          "url": "https://www.trinitybristol.org.uk/whats-on/2027/elder",
+          "type": "official"
+        }
+      ],
+      "artists": [
+        "Elder"
+      ],
+      "sourceGenres": [
+        "Metal",
+        "Stoner rock"
+      ],
+      "performerNames": [],
+      "otherGenres": [],
+      "genreEtAl": false,
+      "eventDescription": "Progressive metal.",
+      "eventDescriptionFetched": true,
+      "eventDescriptionVersion": 1,
+      "eventDescriptionAttempts": 1,
+      "genreSourceType": "official-event-page",
+      "firstSeenAt": "2027-01-01T10:15:49+00:00",
+      "discoveryMethod": "manual-official-research"
     },
     {
       "name": "MERCY GIRL + SUPPORT",
@@ -17124,12 +17894,18 @@
       "Soul"
     ]
   },
-  "refreshedAt": "2026-12-31T18:47:39.114996+00:00",
+  "refreshedAt": "2027-01-01T10:15:49+00:00",
   "firstSeenTrackingStartedAt": "2026-12-25T12:18:24+00:00",
   "sourcesChecked": 16,
   "sourcesFailed": 0,
   "sourceErrors": [],
   "pageDiscoveryChecked": 12,
   "pageDiscoveryAdded": 0,
-  "eventsWithMultipleEventPages": 59
+  "eventsWithMultipleEventPages": 59,
+  "manualResearchAt": "2027-01-01T10:15:49+00:00",
+  "manualResearchSources": [
+    "https://www.trinitybristol.org.uk/about/whats-on",
+    "https://www.theprospectbuilding.com/whatson"
+  ],
+  "manualResearchEventsAdded": 22
 }
