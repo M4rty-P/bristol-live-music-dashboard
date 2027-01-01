@@ -2174,11 +2174,11 @@
               const option = document.createElement('option');
               option.value = page.url;
               const parsed = new URL(page.url);
-              const host = parsed.hostname.replace(/^www\\./, '');
+              const host = parsed.hostname.replace(/^www\./, '');
               const parts = parsed.pathname.split('/').filter(Boolean);
               const slug = (parts[parts.length - 1] || host)
                 .replace(/[-_]+/g, ' ')
-                .replace(/\\b[a-z]/g, c => c.toUpperCase());
+                .replace(/\b[a-z]/g, c => c.toUpperCase());
               let label;
               if (page.type === 'listing') {
                 label = parts.length <= 2
