@@ -193,6 +193,19 @@ class EventValidationTests(unittest.TestCase):
 
 
 class GenreClassificationTests(unittest.TestCase):
+    def test_verified_single_artist_genre_overrides_conflicting_aggregator_tag(self):
+        result = classify_event_genres(
+            {
+                "name": "Original Koffee Live in Concert",
+                "artists": ["Original Koffee"],
+                "sourceGenres": ["Latin"],
+                "eventDescription": "",
+            },
+            {},
+        )
+        self.assertEqual(result["genres"], ["Reggae"])
+        self.assertEqual(result["otherGenres"], ["Dancehall"])
+
     def test_artist_named_jungle_is_not_classified_as_drum_and_bass(self):
         result = classify_event_genres(
             {"name": "Jungle", "artists": ["Jungle"], "sourceGenres": ["Electronic"]},
