@@ -2199,7 +2199,7 @@
             const fallback = (host.startsWith('www.') ? host.slice(4) : host).split('.')[0];
             const title = siteTitles[host] || fallback.replace(/[-_]/g, ' ')
               .split(' ').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
-            return host + ' - ' + title;
+            return title;
           };
           if (pages.length > 1) {
             const select = document.createElement('select');
