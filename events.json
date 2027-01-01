@@ -4994,8 +4994,7 @@
     {
       "name": "THE SCUTTLERS",
       "genres": [
-        "Alternative rock",
-        "Art rock"
+        "Alternative rock"
       ],
       "date": "2027-01-29",
       "venue": "The Louisiana",
@@ -5014,8 +5013,7 @@
         "Boxer"
       ],
       "sourceGenres": [
-        "Alternative rock",
-        "Art rock"
+        "Alternative rock"
       ],
       "performerNames": [
         "The Scuttlers",
@@ -10391,42 +10389,6 @@
       "genreSourceType": "legacy",
       "firstSeenAt": "2026-12-25T12:18:24+00:00",
       "pageDiscoveryCheckedAt": "2026-12-30T10:46:01.928738+00:00"
-    },
-    {
-      "name": "THE SLOW COUNTRY",
-      "genres": [
-        "Folk",
-        "Country"
-      ],
-      "date": "2027-02-27",
-      "venue": "The Louisiana",
-      "tickets": "£12 + booking fee",
-      "url": "https://www.thelouisiana.net/events/2027/02/the-slow-country",
-      "status": "",
-      "eventPages": [
-        {
-          "url": "https://www.thelouisiana.net/events/2027/02/the-slow-country",
-          "type": "official"
-        }
-      ],
-      "artists": [
-        "The Slow Country"
-      ],
-      "sourceGenres": [
-        "Folk",
-        "Country"
-      ],
-      "performerNames": [
-        "The Slow Country"
-      ],
-      "otherGenres": [],
-      "genreEtAl": false,
-      "eventDescription": "",
-      "eventDescriptionFetched": false,
-      "eventDescriptionVersion": 6,
-      "eventDescriptionAttempts": 0,
-      "genreSourceType": "manual",
-      "firstSeenAt": "2027-01-01T11:05:00+00:00"
     },
     {
       "name": "Scientist",
