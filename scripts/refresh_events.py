@@ -1252,8 +1252,15 @@ def classify_event_genres(event, artist_genres):
             genre for pattern, genre in EVENT_TITLE_GENRE_HINTS
             if pattern.search(title)
         ]
+        # Verified artist-level classifications outrank conflicting
+        # aggregator tags for a single-artist event. Explicit event-copy
+        # declarations above remain strongest because they describe this show,
+        # rather than the artist's general catalogue.
+        artist_override = ARTIST_GENRE_OVERRIDES.get(mb_key(acts[0]), []) if acts else []
         # A bare artist name such as "Jungle" is not a genre clue.
-        selected = source_genres or artist_tags or title_genres or ["Uncategorised"]
+        selected = source_genres if explicit_genres else (
+            artist_override or source_genres or artist_tags or title_genres or ["Uncategorised"]
+        )
 
     return {
         "genres": [selected[0]],
